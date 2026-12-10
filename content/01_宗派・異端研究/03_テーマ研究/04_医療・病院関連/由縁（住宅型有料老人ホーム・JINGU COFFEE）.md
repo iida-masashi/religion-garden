@@ -19,6 +19,8 @@ tags:
 検証日: "2026-11-29"
 evidence_type: "primary_source_based"
 confidence: 3
+group: 03_テーマ研究
+color: "#D81B60"
 ---
 
 # 由縁（住宅型有料老人ホーム・JINGU COFFEE）

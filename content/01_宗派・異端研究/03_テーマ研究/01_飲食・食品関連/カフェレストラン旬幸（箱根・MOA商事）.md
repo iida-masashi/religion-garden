@@ -8,6 +8,8 @@ tags: [飲食, レストラン, カフェ, 世界救世教系, MOA商事, オー
 検証日: "2026-11-27"
 evidence_type: primary_source_based
 confidence: 3
+group: 03_テーマ研究
+color: "#D81B60"
 ---
 
 # カフェレストラン旬幸（箱根・MOA商事）

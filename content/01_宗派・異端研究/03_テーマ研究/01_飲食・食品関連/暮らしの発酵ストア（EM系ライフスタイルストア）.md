@@ -8,6 +8,8 @@ tags: [飲食, 物販, ライフスタイルストア, EM, EM菌, EM生活, EM�
 検証日: "2026-11-27"
 evidence_type: primary_source_based
 confidence: 3
+group: 03_テーマ研究
+color: "#D81B60"
 ---
 
 # 暮らしの発酵ストア（EM系ライフスタイルストア）

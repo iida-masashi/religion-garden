@@ -10,6 +10,8 @@ tags: [宗教, 施設, 飲食店, カフェ, 仏教, 浄土真宗, 本願寺派,
 検証日: "2026-11-24"
 evidence_type: secondary_source_based
 confidence: 4
+group: 03_テーマ研究
+color: "#D81B60"
 ---
 
 # 築地本願寺カフェ Tsumugi

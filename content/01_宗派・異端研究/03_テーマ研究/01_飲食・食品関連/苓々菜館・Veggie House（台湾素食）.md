@@ -13,6 +13,8 @@ tags: [宗教, 施設, 飲食店, 台湾素食, オリエンタルベジタリ�
 検証日: "2026-11-19"
 evidence_type: secondary_source_based
 confidence: 3
+group: 03_テーマ研究
+color: "#D81B60"
 ---
 
 # 苓々菜館・Veggie House（台湾素食） 専門構造分析ノート

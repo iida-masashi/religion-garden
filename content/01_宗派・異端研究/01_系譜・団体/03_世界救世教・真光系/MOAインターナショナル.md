@@ -14,6 +14,8 @@ tags: [宗教, 関連団体, 一般社団法人, 新宗教, 世界救世教系, 
 検証日: "2026-11-27"
 evidence_type: official_and_secondary
 confidence: 3
+group: 03_世界救世教・真光系
+color: "#2E7D32"
 ---
 
 # MOAインターナショナル 専門構造分析ノート
