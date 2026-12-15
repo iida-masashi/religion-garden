@@ -94,7 +94,7 @@ Chana's Placeは、[[Chabad Lubavitch of Japan Tokyo]]の主任ラビである�
 ## 8. 関連対象・関連人物・関連概念
 
 - [[Chabad Lubavitch of Japan Tokyo]]（本店の監修元）
-- メンディ・スダケヴィッチ（監修ラビ）
+- [[メンディ・スダケヴィッチ]]（監修ラビ）
 - [[David's Deli]]（休業後の後継案内先）
 - コーシャ（ユダヤ教の食事規定）
 
