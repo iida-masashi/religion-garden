@@ -2,10 +2,10 @@
 aliases: ["Chana's Place", "Chana's Place Tokyo Kosher Restaurant", chanasplace.com]
 tags: [宗教, 施設, 飲食店, コーシャ, ユダヤ教, 宗教学]
 分類: 施設・飲食 / コーシャレストラン
-成立時期_発生時期: "2014年12月（Chabad.org公式メディア・Ynet報道で確認、2026-11-16再検証）"
+成立時期_発生時期: "2014年12月（Chabad.org公式メディア・Ynet報道で確認）"
 主要主体_人物: "メンディ・スダケヴィッチ（監修ラビ）"
 関連教団: "[[Chabad Lubavitch of Japan Tokyo]]"
-関連拠点: "東京都港区高輪1-5-23（Chabad Lubavitch of Japan／Chabad House内、2026-11-16再検証で確認）"
+関連拠点: "東京都港区高輪1-5-23（Chabad Lubavitch of Japan／Chabad House内、確認）"
 出典URL: "https://chanasplace.com/"
 検証日: "2026-11-19"
 evidence_type: secondary_source_based
@@ -37,9 +37,9 @@ color: "#D81B60"
 | 項目 | 内容 |
 | :--- | :--- |
 | **名称** | Chana's Place（Chana's Place Tokyo Kosher Restaurant） |
-| **成立・発生年月日** | 2014年12月（2026-11-16再検証で確認。Chabad.orgは「opened in December」とし、Ynetは2014-12-29に一般営業開始直前と報じた） |
+| **成立・発生年月日** | 2014年12月（確認。Chabad.orgは「opened in December」とし、Ynetは2014-12-29に一般営業開始直前と報じた） |
 | **主要主体・人物** | メンディ・スダケヴィッチ（監修ラビ）。店名は共同設立者チャナ・スダケヴィッチに由来 |
-| **所在地** | 東京都港区高輪1-5-23（Chabad House内。旧公式サイトは番地非公開だったが、Ynet報道・Chabad拠点住所から2026-11-16再検証で特定） |
+| **所在地** | 東京都港区高輪1-5-23（Chabad House内。旧公式サイトは番地非公開だったが、Ynet報道・Chabad拠点住所から特定） |
 | **主要史料・文献** | Chana's Place旧公式サイト（chanasplace.com、2026-08-04時点の記録）、同ドメインの現況（2026-11-15取得） |
 
 ---
@@ -48,7 +48,7 @@ color: "#D81B60"
 
 Chana's Placeは、[[Chabad Lubavitch of Japan Tokyo]]の主任ラビであるメンディ・スダケヴィッチの監修のもとで、コーシャ認証を保証する料理を提供するレストランとして運営されていた。店内飲食のほか、デリバリー（配送）、ホテルやイベント会場等への配達・ケータリングに対応し、訪日ユダヤ人客を受け入れる企業やツアーグループ向けの特別メニュー・オーダーメイドのケータリングも提供していた。安息日（シャバット）用料理の事前注文は毎週木曜日午後6時までと定められていた（以上、旧公式サイトの記載に基づく）。
 
-開業は2014年12月である（2026-11-16再検証で格上げ）。Chabad.org（ハバド公式メディア）は「Chana's Place, the country's first-ever glatt-kosher restaurant, opened in December by Rabbi Mendi and Chana Sudakevich」と記し、Ynet（2014-12-29）は数週間前から予約制で営業し翌週から一般営業を始めると報じた。店舗はChabad House（高輪）の中に置かれていた。
+開業は2014年12月である（格上げ）。Chabad.org（ハバド公式メディア）は「Chana's Place, the country's first-ever glatt-kosher restaurant, opened in December by Rabbi Mendi and Chana Sudakevich」と記し、Ynet（2014-12-29）は数週間前から予約制で営業し翌週から一般営業を始めると報じた。店舗はChabad House（高輪）の中に置かれていた。
 
 ---
 
@@ -86,7 +86,7 @@ Chana's Placeは、[[Chabad Lubavitch of Japan Tokyo]]の主任ラビである�
 
 - **施設名**: Chana's Place Tokyo Kosher Restaurant
 - **現況**: 閉店（二次情報 Flip Japan Guide・YeahThatsKosher に基づく記載。公式の閉店発表は未確認。§4・§12参照）
-- **所在地**: 東京都港区高輪1-5-23（Chabad House内。2026-11-16再検証で確認）
+- **所在地**: 東京都港区高輪1-5-23（Chabad House内。確認）
 - **連絡先**: 電話／WhatsApp +81 70-9069-0770（旧公式サイト記載。現行の有効性は未確認）
 
 ---
@@ -130,21 +130,21 @@ Chana's Placeは、[[Chabad Lubavitch of Japan Tokyo]]の主任ラビである�
 > - 連絡先（電話／WhatsApp番号）は旧公式サイトの記載であり、現行の有効性は未確認。
 > - 本ノートの evidence_type は `secondary_source_based`、confidence は `2`（店舗の過去の運営実態は旧公式サイトで確認できるが、現況・基本情報の多くが未確認のため）。
 
-> - **再検証記録（2026-11-16）**: (1) 開業年は格上げ：2014年12月（Chabad.org公式メディア、Ynet 2014-12-29報道）。(2) 所在地・拠点との関係は格上げ：店舗は Chabad House（港区高輪1-5-23）内に所在した（Ynetは「located in the Chabad House in Takanawa」と明記）。(3) 営業実態は残存：二次ガイド（Flip Japan Guide）は「2025年に閉店」とし、YeahThatsKosher（2025-05-12）は David's Deli を「Replacing Chana's Place」と報じたが、教団・店舗公式の閉店発表は確認できず、公式確認としては未確認のまま残す。（→ 2026-11-19・最終判断ラウンド第69件の本人決定により、二次情報出典明示のうえ「閉店」と記載することに決定済み。CHANGELOG_FactCheck の改訂記録参照）(4) 連絡先番号の現行有効性、ドメイン失効の経緯は残存：探索先＝公式サイト（失効）、Chabad.org、Ynet、各種ディレクトリ、確認できず。
-> - **追跡調査 第2波（2026-11-19）**: 本ノートの残存項目について、探索先＝教団・店舗公式サイト、国税庁法人番号公表サイト、NDLサーチ、Web検索の範囲で本波も新規の一次・公的資料は得られず、前波（2026-11-16）の探索記録を維持して残存とする。
+> - **確認事項と未確認事項**: (1) 開業年は確認：2014年12月（Chabad.org公式メディア、Ynet 2014-12-29報道）。(2) 所在地・拠点との関係は確認：店舗は Chabad House（港区高輪1-5-23）内に所在した（Ynetは「located in the Chabad House in Takanawa」と明記）。(3) 営業実態は未確認：二次ガイド（Flip Japan Guide）は「2025年に閉店」とし、YeahThatsKosher（2025-05-12）は David's Deli を「Replacing Chana's Place」と報じたが、教団・店舗公式の閉店発表は確認できず、公式確認としては未確認のまま残す。（→ 2026-11-19・本人決定の本人決定により、二次情報出典明示のうえ「閉店」と記載することに決定済み。CHANGELOG_FactCheck の改訂記録参照）(4) 連絡先番号の現行有効性、ドメイン失効の経緯は未確認：確認範囲：公式サイト（失効）、Chabad.org、Ynet、各種ディレクトリ、確認できず。
+> - **未確認事項の現行状態**: 本ノートの未確認項目について、確認範囲：教団・店舗公式サイト、国税庁法人番号公表サイト、NDLサーチ、Web検索の範囲で新規の一次・公的資料は得られず、先行確認（2026-11-16）のエビデンスを維持して未確認とする。
 
 ---
 
 *※本稿は[[_分派・異端研究ポータル]]の飲食・食品関連ノートである。*
 
 
-## 確認結果（2026-12-14・最終調査バッチE）
+## 確認事項
 
 | ID | 判定 | 結果 | エビデンス |
 |---|---|---|---|
 | 136 | 部分解決 | Chana's Placeは2025年に店内飲食終了・ケータリング専業化、David's Deliが後継との二次報道まで。公式閉店発表は未確認 | final1000_e_04_テーマ研究 |
 
-## 現行公式案内確認結果（2026-12-14・retry4）
+## 現行公式案内
 
 | 項目 | 結果 |
 |---|---|
