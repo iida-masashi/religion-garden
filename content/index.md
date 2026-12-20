@@ -4,7 +4,9 @@ title: 日本の新宗教・教団構造研究
 
 # 日本の新宗教・教団構造研究
 
-![日本の新宗教のロゴ（AI生成イメージ・各教団の実際のロゴ意匠とは異なるイメージ画像）](/static/new-religions-logos-ai.png)
+![日本の新宗教・教団構造研究。収録対象の例として、天理教、大本、生長の家、世界救世教、金光教、創価学会、エホバの証人、世界平和統一家庭連合の旧紋章、幸福の科学、新しき村、神智学協会、フリーメイソン、救世軍、バハイ教、ネーション・オブ・イスラムのロゴ・紋章・旗を分類名とともに5列×3段に並べた図。選定は特定教団の推奨・公認を示すものではない。](/static/new-religions-logos15.png)
+
+> トップ画像は、実在するロゴ・紋章・旗の出典画像を等比縮小して配置したものです。第三者再描画、旧紋章、公式象徴ではない紋章を含みます。作者・出典・ライセンス・商標上の注意は末尾の「トップ画像の出典・帰属」に明記しています。
 
 Obsidian Vault から Quartz v4 を介して公開する、**日本の新宗教・分派・異端教団に関する学術的構造分析ノート群**です。
 天理教系・大本系・世界救世教系・教派神道十三派・法華日蓮系・キリスト教系異端・手かざし系・自己啓発カルトなど、各教団の創始者・教理体系・組織構造・歴史的変遷・法廷確定判決・分派系統を客観的かつ体系的に分析・記録しています。
@@ -111,3 +113,26 @@ Obsidian Vault から Quartz v4 を介して公開する、**日本の新宗教�
 
 - **コンテンツ著作権**: 本デジタルガーデンの分析コンテンツの著作権は著者に帰属します。学術引用・参照の際は出典（本ガーデン名およびURL）の明記をお願いいたします。
 - **システム**: [Quartz v4](https://quartz.jzhao.xyz/) (Created by Jacky Zhao)
+
+### トップ画像の出典・帰属
+
+トップ画像およびOGP画像は、以下の出典画像を等比縮小し、透明余白を除去して配置し、教団名・分類を付加した合成画像です。縦横比・色・形は変更していません。継承条件のある素材を含むため、合成画像自体は [CC BY-SA 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/deed.en) で提供します。ただし、パブリックドメイン素材の地位や各ロゴ・紋章に関する商標権はこの表示によって移転しません。選定は収録対象の例であり、特定教団の推奨・公認を示すものではありません。
+
+| 対象 | 種別・留保 | 作者 | 出典 | ライセンス |
+|---|---|---|---|---|
+| 天理教 | 教紋。第三者SVG再描画 | Dennis Akihiko Tanaka | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tenrikyo_emblem.svg) | Public domain |
+| 大本 | 十曜紋と文字。第三者作成 | Gameposo | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E3%81%8A%E3%81%BB%E3%82%82%E3%81%A8.png) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) |
+| 生長の家 | 紋章。第三者SVG再描画 | Hydrocat o | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Seicho_No_Ie_logo.svg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) |
+| 世界救世教 | 教団マーク | Tiago Agua | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Imm_logo.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.en) |
+| 金光教 | 八波の紋。作者不明、1923年以前から使用と出典ページに記載 | 作者不明 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Konkokyo.png) | Public domain（米国）表示 |
+| 創価学会 | 八葉蓮華。第三者再描画 | giwa | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hachiyourenge.svg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.en)（GFDLとの選択制） |
+| エホバの証人 | 現行公式ロゴ。商標に注意 | Watch Tower Bible and Tract Society of PA | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JW_Logo.svg) | Public domain表示＋商標警告 |
+| 世界平和統一家庭連合 | 旧・統一教会の公式紋章。現行代表ロゴではない | RicHard-59 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Unification_Church_symbol.svg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.en) |
+| 幸福の科学 | ROマーク。第三者SVG再描画 | 老 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RO_symbol_of_HS.svg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) |
+| 新しき村 | 村旗。原作者不明、ベクター化はmacOS Weed | 原作者不明／macOS Weed | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atarashiki-mura_flag.svg) | Public domain（日本・旗）表示 |
+| 神智学協会 | 協会の印章。第三者SVG再描画 | Frater5 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Theosophicalseal.svg) | Public domain |
+| フリーメイソン | 直角定規とコンパスの一般的紋章。特定団体の公式ロゴではない | Filippos Fragkogiannis | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Square_and_Compasses.svg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)を選択 |
+| 救世軍 | 公式紋章。商標に注意 | The Salvation Army | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Crest_of_The_Salvation_Army.png) | Public domain表示＋商標警告 |
+| バハイ教 | 九芒星。広く使われる紋章だが教義上の公式象徴ではない | 作者情報なし | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bahai_star.svg) | Public domain（単純幾何学図形） |
+| ネーション・オブ・イスラム | 旗。第三者再描画で、意匠の変種がある | Oren neu dag | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nation_of_Islam_flag.svg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.en) |
+
