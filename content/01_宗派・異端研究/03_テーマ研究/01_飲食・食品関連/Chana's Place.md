@@ -119,6 +119,7 @@ Chana's Placeは、[[Chabad Lubavitch of Japan Tokyo]]の主任ラビである�
 - [[_分派・異端研究ポータル]]
 - [[Chabad Lubavitch of Japan Tokyo]]
 - [[David's Deli]]
+- [[日本のコーシャ認証機関]]
 
 ---
 

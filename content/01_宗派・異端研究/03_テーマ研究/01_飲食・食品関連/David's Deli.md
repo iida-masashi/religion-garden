@@ -111,6 +111,7 @@ David's Deliは、東京都港区で営業してきた中東・ユダヤ料理�
 - [[_分派・異端研究ポータル]]
 - [[Chana's Place]]
 - [[Chabad Lubavitch of Japan Tokyo]]
+- [[日本のコーシャ認証機関]]
 
 ---
 
