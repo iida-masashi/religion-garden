@@ -4,7 +4,7 @@ source: "Joseph H. Peterson (ed.), Lemegeton, Part 3: Ars Paulina, Esoteric Arch
 original_url: "https://esotericarchives.com/solomon/paulina.htm"
 license: "Transcription license CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Introduction, notes and figures copyright Joseph H. Peterson and excluded from this translation."
 translated: "2026-12-27"
-method: "Gemini機械翻訳（gemini-3.8-flash、約12,000字×4分割）による転写本文全文訳。唱え言葉・神名・天使名・固有名詞は原文を保持した。逐語照合・校正は未実施。Petersonの序論・注釈・図版はCC対象外のため訳出対象外とし、編集脚注は除外した。印章図版は再構成未実施。"
+method: "Gemini機械翻訳（gemini-3.8-flash、約12,000字×4分割）による転写本文全文訳。唱え言葉・神名・天使名・固有名詞は原文を保持した。逐語照合・校正は未実施。Petersonの序論・注釈・図版はCC対象外のため訳出対象外とし、編集脚注は除外した。印章図版は再構成未実施。時間・星座・度数の表は本文に残る範囲のみ末尾付録（2026-12-27）で表形式化した。"
 scope_note: "転写本文（Here Beginneth the 3d Part から So Endeth the second Part of the Art Pauline まで）の全文和訳である。原文約43,181字（7,853語）。"
 取得経路: "2026-12-27にoriginal_urlから直接取得し、HTMLから転写本文を抽出して和訳した。ライセンス一次確認は [[src_レメゲトン_Peterson編ライセンス一次確認_2026-12-26]]"
 ---
@@ -162,10 +162,10 @@ NWU:
 
 おお、昼の第1時を統べる、力強く偉大にして勢威ある天使Samaelよ――いと高き神の僕たる我は、万能にして不死なる万軍の主なる神、Jehovahの御名において汝を召喚し懇願せん。
 
-* Tetragrammaton、そして汝が従属するかの神の御名によりて、またハイエラルキーの頭によりて、汝がその力において知られる印章あるいは印によりて、神の御座の前に立つ7人のAngelsによりて、7つの惑星とその印章および魔符によりて、いまこの最後〔挿入：最初〕の刻限に昇りゆく第12室の星座を支配する天使によりて、願わくは汝が慈悲深くも帯を締め、汝自身を結集し、神の許しによりて世界のあらゆる地より、汝がいずこにいようとも動き来たり、我が両眼の視界へとこのCristall stoneの中に可視的かつ明瞭に現れ、明瞭にして我が理解できる声をもって語り、我がいまも、そして我が生み主と汝にとって善くかつ正法に見えるあらゆることにおいて我に教え、指示を与えるべく汝を可視の出現へと呼び出すいかなる時にも、親しき友情［friendship］と絶えざる交わり［society］を得ることができるよう、好意をもってお恵みあらんことを。おお、大いにして強力なる天使Samaelよ。我は汝を汝の階級と居住の場より、かつてあり、いまあり、永遠にある大いなる神の、これら大いにして力強く不可解にして卓越した神聖なる御名、Adonay、Zebaoth、Adonay Amioram、Hagios、Agla、On、Tetragrammatonにおいて、またこれらを通じて、可視の出現［appearance］へと祈願し、厳命し、命じ、最も力強く呼び出す。そして天の全軍勢を指揮し、汝を呼び出すのにその力と効力において最も実効的であり、我が視界へと汝の光線を可視的かつ完全に、我が両耳へと汝の声を、このCristall stoneの中において、またこれを通じて送り届けるよう汝に命じる御名Primeumatonによりて、またその中において命ず。我をして汝を明瞭に見せしめ、汝が我に語りかけるのを完全に聞かしめんがためなり。それゆえ動け、おお、力強く祝福された天使Samaelよ。大いなる神Jehovahのこの力ある御名において、またその至高の尊厳によりて
+* Tetragrammaton、そして汝が従属するかの神の御名によりて、またハイエラルキーの頭によりて、汝がその力において知られる印章あるいは印によりて、神の御座の前に立つ7人の天使たちによりて、7つの惑星とその印章および魔符によりて、いまこの最後〔挿入：最初〕の刻限に昇りゆく第12室の星座を支配する天使によりて、願わくは汝が慈悲深くも帯を締め、汝自身を結集し、神の許しによりて世界のあらゆる地より、汝がいずこにいようとも動き来たり、我が両眼の視界へとこの水晶石の中に可視的かつ明瞭に現れ、明瞭にして我が理解できる声をもって語り、我がいまも、そして我が生み主と汝にとって善くかつ正法に見えるあらゆることにおいて我に教え、指示を与えるべく汝を可視の出現へと呼び出すいかなる時にも、親しき友情［friendship］と絶えざる交わり［society］を得ることができるよう、好意をもってお恵みあらんことを。おお、大いにして強力なる天使Samaelよ。我は汝を汝の階級と居住の場より、かつてあり、いまあり、永遠にある大いなる神の、これら大いにして力強く不可解にして卓越した神聖なる御名、Adonay、Zebaoth、Adonay Amioram、Hagios、Agla、On、Tetragrammatonにおいて、またこれらを通じて、可視の出現［appearance］へと祈願し、厳命し、命じ、最も力強く呼び出す。そして天の全軍勢を指揮し、汝を呼び出すのにその力と効力において最も実効的であり、我が視界へと汝の光線を可視的かつ完全に、我が両耳へと汝の声を、この水晶石の中において、またこれを通じて送り届けるよう汝に命じる御名Primeumatonによりて、またその中において命ず。我をして汝を明瞭に見せしめ、汝が我に語りかけるのを完全に聞かしめんがためなり。それゆえ動け、おお、力強く祝福された天使Samaelよ。大いなる神Jehovahのこの力ある御名において、またその至高の尊厳によりて
 
 [141r] 
-下り来たりて、我が両眼の視界へと、このCristall stoneの中において我が前に快く美しき姿にて可視的かつ完全に自らを現し、明瞭にして我が理解しうる声をもって語り、本件において、また全能の神――すべての善き賜物の与え手――の御前において正しく合法的であるいかなる真理あるいは事柄において我が生み主に乞い求める我がすべての望みを、示し、宣言し、成就せよ。我はその神が我に慈悲深く恵みを与えんことを乞う者なり。おお、慈愛の従僕Samaelよ、それゆえ我に対して親愛であれ。そして神が汝に果たすべき職務の権能を与えたる限りにおいて、至高なる［most high］神の僕のためにするように、我のために行え。我はそのために汝を力と臨在において現れ出るよう促すものであり、我をしてその聖なる天使たちとともにOmappa-la-man, Hallelujah, Amenと歌わしめんがためなり。
+下り来たりて、我が両眼の視界へと、この水晶石の中において我が前に快く美しき姿にて可視的かつ完全に自らを現し、明瞭にして我が理解しうる声をもって語り、本件において、また全能の神――すべての善き賜物の与え手――の御前において正しく合法的であるいかなる真理あるいは事柄において我が生み主に乞い求める我がすべての望みを、示し、宣言し、成就せよ。我はその神が我に慈悲深く恵みを与えんことを乞う者なり。おお、慈愛の従僕Samaelよ、それゆえ我に対して親愛であれ。そして神が汝に果たすべき職務の権能を与えたる限りにおいて、至高なる［most high］神の僕のためにするように、我のために行え。我はそのために汝を力と臨在において現れ出るよう促すものであり、我をしてその聖なる天使たちとともにOmappa-la-man, Hallelujah, Amenと歌わしめんがためなり。
 
 されど汝がいずれの王子たちや公爵たちを呼ぶよりも前に、汝はその昼あるいは夜の刻限を統治する主たる支配天使を、次のごとく召喚せねばならぬ。
 
@@ -452,7 +452,7 @@ Zavael Chazael Tachiel Jatael Cajael
 
 [144v] 
 
-このように、汝の生誕の宮と度数〔degree〕を司るAngellを知り、前述の通りその宮と度数に適した護符を準備し終えたならば、次に汝は彼がいかなる階級に属し、いかなる君主のもとにあるかを理解せねばならない。それは後述の以下の部分に示される通りである。
+このように、汝の生誕の宮と度数〔degree〕を司る天使を知り、前述の通りその宮と度数に適した護符を準備し終えたならば、次に汝は彼がいかなる階級に属し、いかなる君主のもとにあるかを理解せねばならない。それは後述の以下の部分に示される通りである。
 
 第一に、〔白羊宮〕、〔獅子宮〕、および〔人馬宮〕に帰せられるそれらのgeniiは火の領域に属し、南に向いている神の大いなる使者のひとりである大天使Michaelによって統治されている。それゆえ、これらのgeniiは日曜日の第1刻と第8刻、また夜の第3刻と第10刻に、汝自身をその方角へ向けて観取されるべきである。彼らは王の衣をまとい、手に笏を持ち、しばしば獅子または雄鶏に乗って現れる。彼らの衣は赤色とサフラン色であり、きわめて見目麗しい、冠を戴いた女王の姿を最も一般的にとる。云々。
 
@@ -487,3 +487,163 @@ Zavael Chazael Tachiel Jatael Cajael
 これを数回唱え終えたとき、汝はついに石の中に奇妙な光景と変遷〔passages〕を見ることになり、最後には汝のgeniusを見ることになろう。そのとき、以前に指示された通りに彼を温かくもてなし、汝の心境と、彼に何をなしてもらいたいかを告げよ。云々。
 
 かくしてArt Paulineの第二部を終える。
+
+## 付録（2026-12-27）数表の表形式化
+
+> 本付録はOCR・外部資料・推測を用いず、本ファイル内に残っている数値・名称のみをMarkdown表に整形したものである。本文に残っていないセル・字形・対応関係は補っていない。欠けている箇所は「未残存」「未記載」と明記した。
+
+### 表1 昼夜24時間の天使（第一部の本文記載より、24行）
+
+従僕数等の対象（各公爵あたりか言及分全体か）は本文の書き方が一定しないため、本文記載のまま要約し、単位の換算や合計は行っていない。昼の第1時の時間名は本文に残っていない。
+
+| 昼夜 | 時 | 時間名 | 支配する天使 | 公爵・従僕数（本文記載） |
+|---|---:|---|---|---|
+| 昼 | 1 | 未記載 | Samuel〔*Samael〕 | 主たる公爵8人を言及、各公爵に仕える従僕444人ずつ |
+| 昼 | 2 | Cevorym | Anael | 主たる公爵20〔70〕人・下位の公爵100人、言及は9人、各従僕330人 |
+| 昼 | 3 | Dansor | Vequaniel | 主たる公爵20人・下位の公爵200人、言及は主4人＋下位8人、従僕1760人 |
+| 昼 | 4 | Elechym | Vathmiel | 主たる公爵10人・下位の公爵100人、言及は主5人＋下位10人、従僕1550人 |
+| 昼 | 5 | Fealech | Sasquiel | 主たる公爵10人・下位の公爵100人、言及は主5人＋下位10人、従僕5550人 |
+| 昼 | 6 | Genapherim | Saniel | 主たる公爵10人・下位の公爵100人、言及は主5人＋下位10人、従僕5550人 |
+| 昼 | 7 | Hamarym | Barquiel | 主たる公爵10人・下位の公爵100人、言及は主5人＋下位10人、従僕600人 |
+| 昼 | 8 | Jafanym | Osmadiel | 主たる公爵100〔10〕人・下位の公爵100人、言及は主5人＋下位10人、従僕1100人 |
+| 昼 | 9 | Karron | Quabriel | 上位の公爵10人・下位の公爵100人（従僕19万2980人、10階級）、言及は主5人＋下位10人、主たる従僕650人 |
+| 昼 | 10 | Lamarhon | Oriel | 公爵・従僕5600霊（10階級）、言及は主5人＋下位10人、従僕1100人 |
+| 昼 | 11 | Maneloym | Bariel | 総数5600（10部隊）、言及は第1位階5人＋第2位階10人、召使い1100人 |
+| 昼 | 12 | Nahalon | Beratiel | 総勢3700霊（12階級）、言及は主要5人＋下位10人、召使い1100人 |
+| 夜 | 1 | Omalharien | Sabrathan | 公爵等1540人（10位階）、言及は主要5人＋下位10人、召使い2000人 |
+| 夜 | 2 | Panezur | Tartys | 仕える者101550人（12階級）、言及は第1位階6人＋次ぐ12人、召使い1320人 |
+| 夜 | 3 | Quabrion | Serquanich | 公爵・召使い101550人（12階級）、言及は第1位階6人＋第2位階12人、召使い1320人 |
+| 夜 | 4 | Ramersy | Jefischa | 公爵等101550人（12位階）、言及は主要6人＋第2位階12人、召使い7260人 |
+| 夜 | 5 | Sanayfar | Abasdarhon | 公爵等101550人（12階級）、言及は第1位階12人＋第2位階12人、召使い3200人 |
+| 夜 | 6 | Thaazaron | Zaazenach | 公爵等101550人（12部隊）、言及は第1位階12人＋第2位階6人、召使い2400人 |
+| 夜 | 7 | Venaydor | Mendrion | 公爵等101550人（12位階）、言及は主要12人＋下位6人、召使い1860人 |
+| 夜 | 8 | Xymalim | Narcoriel | 公爵等101550人（12階級）、言及は第1位階12人＋次の位階6人 |
+| 夜 | 9 | Zeschar | Pamyel | 公爵等101550人（12部隊）、言及は主要18人、召使い1320人 |
+| 夜 | 10 | Malcho | Iassuarim | 主要な公爵100人・下位の公爵100人、言及は第1位階3人＋第2位階3人、召使い1620人 |
+| 夜 | 11 | Aalacho | Dardariel | 言及は主要14人＋下位7人、召使い420人 |
+| 夜 | 12 | Xephan | Sarandiel | 言及は第1位階14人＋第2位階7人、召使い420人 |
+
+### 表2 黄道12宮の天使（第二部の本文記載より、12行）
+
+本文の表頭には「惑星」の行があるが、その値は残っていない。
+
+| 星座 | 性質 | 天使 | 惑星 |
+|---|---|---|---|
+| Aries | 火 | Aiel | 未残存 |
+| Taurus | 土 | Tual | 未残存 |
+| Gemini | 風 | Giel | 未残存 |
+| Cancer | 水 | Cael | 未残存 |
+| Leo | 火 | Ol | 未残存 |
+| Virgo | 土 | voil | 未残存 |
+| Libra | 風 | Jael | 未残存 |
+| Scorpio | 水 | Josel [Sosol] | 未残存 |
+| Sagittarius | 火 | Suiajasel | 未残存 |
+| Capricornus | 土 | Casujojah [Casuijah] | 未残存 |
+| Aquarius | 風 | Ausiul [Ansuil] | 未残存 |
+| Pisces | 水 | Pasil [Pasiel] | 未残存 |
+
+### 表3 各星座の各度数の天使（第二部の本文記載より、6ブロック）
+
+度数21–25と26–30のブロックは星座名が本文に残っていないため「未記載」とし、行順から星座を推測していない。度数16–20ではScorpioとSagittarius、CapricornusとAquariusがそれぞれ1行に併記されている（本文のまま）。
+
+#### 度数 1–5（12行）
+
+| 星座（本文記載） | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Aries | Biael | Gesiel | Hael | Vaniel | Zaciel |
+| Taurus | Latiel | Nujael | Sachiel | Gneliel | Panael |
+| Gemini | Latiel | Nagael | Sachael | Gnaliel | Paniel |
+| Cancer | Sachiel | Metiel | Asel | Sachiel | Mihel |
+| Leo | Mechiel | Satiel | Ajel | Mechiel | Sahel |
+| Virgo | Celiel | Senael | Nasael | Sangiel | Gnaphiel |
+| Libra | Ibajah | Chaiel | Sahael | Naviel | Saziel |
+| Scorpio | Teliel | Jeniel | Cesiel | Lengael | Naphael |
+| Sagittarius | Taliel | Janiel | Casiel | Langael | Naphael |
+| Capricornus | Chushel | Temael | Jaajah | Cashiel | Lamajah |
+| Aquarius | Chamiel | Tesael | Jaajeh | Camiel | Lashiel |
+| Pisces | Lachiel | Neliel | Sanael | Gnasiel | Pangael |
+
+#### 度数 6–10（12行）
+
+| 星座（本文記載） | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|
+| Aries | Cegnel | Taphael | Itael | Cakiel | Lariel |
+| Taurus | Jezisiel | Kingael | Raphiel | Tezael | Gnakiel |
+| Gemini | Tzisiel | Kingael | Raphiel | Gnetiel | Bakiel |
+| Cancer | Aniel | Sasael | Magnael | Aphiel | Sersael |
+| Leo | Aniel | Masiel | Sengael | Aphiel | Metziel |
+| Virgo | Parziel | Tzakiel | Kriel | Rathiel | Tangiel |
+| Libra | Gnachiel | Patiel | Trajael | Kachiel | Baliel |
+| Scorpio | Satziel | Gnakiel | Periel | Tzathiel | Kingiel |
+| Sagittarius | Satziel | Gnakiel | Periel | Tzangiel | Jebiel |
+| Capricornus | Naajah | Sasajah | Gnamiel | Paajah | Izashiel |
+| Aquarius | Naajah | Samiel | Gnashiel | Paajah | Tzamiel |
+| Pisces | Tzopheal | Kphiel | Ratziel | Tarajah | Gnathiel |
+
+#### 度数 11–15（12行）
+
+| 星座（本文記載） | 11 | 12 | 13 | 14 | 15 |
+|---|---|---|---|---|---|
+| Aries | Natheel | Sagnel | Gabiel | Pegiel | Gadiel |
+| Taurus | Beriel | Gethiel | Dagnel | Vabiel | Zegiel |
+| Gemini | Geriel | Dathiel | Hegnel | Vabiel | Zagiel |
+| Cancer | Makael | Ariel | Sethiel | Magnael | Abiel |
+| Leo | Sekiel | Ariel | Gnethiel | Sagiel | Abiel |
+| Virgo | Gnasiel | Bagiel | Gediel | Dahiel | Hevael |
+| Libra | Tamael | Gnamiel | Bangiel | Gepheel | Datziel |
+| Scorpio | Rebiel | Tagiel | Gnadiel | Bevael | Geziel |
+| Sagittarius | Regael | Tediel | Gnaheel | Bevael | Geziel |
+| Capricornus | Kmiel | Riajah | Tashiel | Gnamiel | Baajah |
+| Aquarius | Kshiel | Raajah | Tamiel | Gnashiel | Baajah |
+| Pisces | Bengiel | Gebiel | Dagiel | Hadiel | Vahajah |
+
+#### 度数 16–20（10行）
+
+| 星座（本文記載） | 16 | 17 | 18 | 19 | 20 |
+|---|---|---|---|---|---|
+| Aries | Kheel | Leviel | Hezael | Geciel | Betiel |
+| Taurus | Chadiel | Tahiel | Javiel | Chazael | Bachiel |
+| Gemini | Chadiel | Taheel | Javiel | Chazael | Bachiel |
+| Cancer | Sagel | Madiel | Athiel | Savael | Maziel |
+| Leo | Magiel | Sadiel | Athiel | Muviel | Saviel |
+| Virgo | Vaziel | Zachiel | Chetiel | Tiiel | Jechiel |
+| Libra | Hekiel | Variel | Zethiel | Chengiel | Tibiel |
+| Scorpio, Sagittarius | Dachiel | Hephiel | Vagael | Zackiel | Chabiel |
+| Capricornus, Aquarius | Gashiel | Dashiel | Haajah | Vashiel | Zamiel |
+| Pisces | Zavael | Chazael | Tachael | Jatael | Cajaiel |
+
+#### 度数 21–25（9行）
+
+| 星座（本文記載） | 21 | 22 | 23 | 24 | 25 |
+|---|---|---|---|---|---|
+| 未記載 | Giel | Dachael | Habiel | Vagel | Zadiel |
+| 未記載 | Getiel | Dajiel | Hachael | Vabiel | Zagiel |
+| 未記載 | Achiel | Setiel | Maiel | Achael | Sabiel |
+| 未記載 | Achiel | Metiel | Siel | Achael | Mabiel |
+| 未記載 | Cabiel | Bagiel | Gediel | Dahiel | Hoviel |
+| 未記載 | Jagiel | Cediel | Behel | Gevael | Daziel |
+| 未記載 | Tagiel | Jadiel | Cahael | Baviel | Gezael |
+| 未記載 | Chael | Tashiel | Jashiel | Ciajah | Beshael |
+| 未記載 | Bachiel | Gabiel | Dagiel | Hediel | Vahejah |
+
+#### 度数 26–30（9行）
+
+| 星座（本文記載） | 26 | 27 | 28 | 29 | 30 |
+|---|---|---|---|---|---|
+| 未記載 | Chahel | Tavael | Jezel | Cechiel | Hetiel |
+| 未記載 | Chadiel | Tahiel | Javael | Chaziel | Sachael |
+| 未記載 | Magiel | Adiel | Sahiel | Meviel | Aziel |
+| 未記載 | Sagiel | Adiel | Mahiel | Savael | Aziel |
+| 未記載 | Vaziel | Zachiel | Chetivel | Tajael | Jachiel |
+| 未記載 | Heckiel | Vatiel | Zajel | Chechiel | Tehiel |
+| 未記載 | Dachael | Hatiel | Vajael | Zachiel | Chasiel |
+| 未記載 | Gamael | Daael | Heshael | Vamiel | Zaajah |
+| 未記載 | Zavael | Chazael | Tachiel | Jatael | Cajael |
+
+### 未実施（読み取れないもの）
+
+| 対象 | 理由 |
+|---|---|
+| 24時間の印章図、実践の祭壇の図、12星座の印章図 | 図版はCC対象外として訳出対象外であり、本ファイルに図形が残っていない |
+| 度数21–30の星座対応 | 上表の注のとおり星座名が残っていない |
+| 表2の惑星の行 | 表頭のみ残り値が残っていない |
