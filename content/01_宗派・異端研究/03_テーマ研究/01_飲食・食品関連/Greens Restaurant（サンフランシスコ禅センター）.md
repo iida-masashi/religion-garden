@@ -1,4 +1,5 @@
 ---
+description: "Greens Restaurant（グリーンズ）は、米国カリフォルニア州サンフランシスコのフォートメイソン・センターにあるベジタリアン・レストランで、サンフランシスコ禅センター（SFZC）が1979年に開設した（Wikipedia「Greens Restaurant」）。"
 aliases: ["Greens Restaurant", "グリーンズ・レストラン", "SF禅センターレストラン", "Greens Restaurant San Francisco", "Greens"]
 tags: [宗教, 施設, 飲食店, 禅, 仏教, 曹洞宗, オーガニック, ベジタリアン, ファームトゥテーブル, 宗教学, 文化人類学]
 分類: 施設・拠点 / 飲食店 / 宗教的食文化実践

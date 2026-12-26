@@ -1,4 +1,5 @@
 ---
+description: "ゴヴィンダス（Govinda's）船堀店は、クリシュナ意識国際協会（ISKCON）東京寺院「ISKCON New Gaya Japan」（東京都江戸川区船堀2-23-4）に併設・隣接するベジタリアンのインド料理レストランである。"
 aliases: ["Govinda's", "ゴヴィンダス", "Govinda's Tokyo", "ゴヴィンダス船堀店"]
 tags: [宗教, 施設, 飲食店, クリシュナ意識国際協会, ISKCON, ヒンドゥー教, 宗教学]
 分類: 施設・飲食店専門ノート

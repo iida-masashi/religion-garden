@@ -1,4 +1,5 @@
 ---
+description: "GEN（Global Ecovillage Network）のプロフィールによれば、Nusatoは2023年設立と登録され、北海道幌加内町郊外の農村集落にある一軒の家を拠点とする形成途上の共同体である。"
 aliases: ["Nusato", "ぬさと"]
 tags: [共同体, エコビレッジ, コミューン]
 分類: エコビレッジ・形成途上

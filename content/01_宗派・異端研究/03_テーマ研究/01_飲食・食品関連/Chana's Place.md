@@ -1,4 +1,5 @@
 ---
+description: "Chana's Place（Chana's Place Tokyo Kosher Restaurant）は、Chabad Lubavitch of Japan Tokyo（港区高輪）のラビ・メンディ・スダケヴィッチの監修のもとで運営されていたコーシャ（ユダヤ教の食事規定に適合した）料理のレストランである。"
 aliases: ["Chana's Place", "Chana's Place Tokyo Kosher Restaurant", chanasplace.com]
 tags: [宗教, 施設, 飲食店, コーシャ, ユダヤ教, 宗教学]
 分類: 施設・飲食 / コーシャレストラン

@@ -10533,3 +10533,15 @@ alias個別判断のうち人物・概念3種（人間甘露台、小山美秀�
 - トップページ正本をvault側 `_work/seo/index.md` に移し、同期スクリプトのMIRROR_FILESで `content/index.md` へ同期するようにした。frontmatterに `description`（専門ノート約630件・根拠資料3,100件超、2026-12-26実測の概数）を追加し、本文の収録件数表記も概数へ更新した。従来はdescription未設定のため、meta descriptionがトップ画像の説明文から自動生成されていた。
 - ハブ3件（_分派・異端研究ポータル、_天理教ポータル、系統別分類カタログ）にfrontmatter `description` を追加した。専門ノート629件中description設定はこの3件のみで、全件付与は生成スクリプト `_work/seo/add_descriptions.py`（dry-run既定、候補622件・候補なし4件）を用意し、適用は未実施。
 - 現状確認：sitemap.xml（3,762 URL）とRSSは生成済み、OGP・favicon・Google Analytics設定あり。robots.txtはプロジェクトサイト配下では検索エンジンに読まれないため未設置のまま。canonicalタグなし、構造化データなし（Quartz標準）。Quartz設定（quartz.config.ts）とSearch Console登録はgarden側・本人作業として提案に分けた。
+
+### 2026-12-26: 専門ノート全件へdescriptionを適用（SEO）
+
+<!-- vault-entry-id: seo-description-apply-2026-12-26 -->
+
+SEO改善の一環として、専門ノート全件へfrontmatter `description` を適用した。対象は `01_宗派・異端研究` 配下の専門ノート629件で、既にdescriptionがあったハブ3件を除く626件へ新規に付与し、全629件にdescriptionが入った状態になった。
+
+抽出は `_work/seo/add_descriptions.py` による本文要旨・冒頭文からの機械抽出のみで、新たな事実主張は作っていない。適用前に抽出ルールを改善した。要旨（summary）calloutを優先し、warning等のcallout・出典リスト行・「以下のとおり」等の導入文・系譜等のラベル行・留保のみの文を除外し、wikilink・Markdownリンク・URL・太字記号を除去した。文単位で最大160字まで保持し、途中切断は「…」を付けた。改善前は候補622件・候補なし4件だったが、太字始まり・箇条書きの要旨を拾えるようになり候補626件・候補なし0件となった。
+
+適用後の検証では、全626件でYAML frontmatterの構文が正常、BOMなし、変更はdescription1行の追加のみであることをバックアップとの差分で確認した。descriptionの長さは最小23字・中央値111字・平均106.7字・最大160字。系統的サンプル21件の品質確認で見つけた途中切断・短すぎる27件は抽出上限を140字から160字へ上げて再抽出した。audit_linksは未解決50件・placeholder 6件で作業前と同数、audit_publicationは索引言及漏れ0件だった。
+
+ローカル変更のみで未Push。Push時は専門ノート626ファイル＋スクリプト＋CHANGELOGの変更となり、ファイル数が大きいため、他の未Push分（GEMF、18_魔術・オカルト系、SEOトップページ等）とは分けて扱う必要がある。作業記録とバックアップはワークスペース `religion-seo-desc-2026-12-26/` にある。

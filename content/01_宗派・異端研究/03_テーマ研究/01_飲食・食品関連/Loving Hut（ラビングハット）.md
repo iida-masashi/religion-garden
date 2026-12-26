@@ -1,4 +1,5 @@
 ---
+description: "Loving Hut（ラビングハット）は、台湾の霊的指導者チン・ハイ（清海無上師、Supreme Master Ching Hai）のコンセプトによる国際的なヴィーガン・レストランチェーンである。"
 aliases: ["Loving Hut", "ラビングハット", "LovingHut", "ラヴィングハット", "Loving Hut Tokyo"]
 tags: [宗教, 施設, 飲食店, 新宗教, ヴィーガン, スピリチュアル, 宗教学, 文化人類学]
 分類: 施設・拠点 / 飲食店 / 宗教的食文化実践

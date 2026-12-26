@@ -1,4 +1,5 @@
 ---
+description: "EM菌（Effective Microorganisms、有用微生物群）は、1994年から株式会社EM研究機構と関連会社が販売する微生物資材の通称であり、日本語版Wikipediaは「疑似科学的理論に基づいた」資材と明記している。命名者は琉球大学教授・比嘉照夫。"
 aliases: [EM菌, 有用微生物群, Effective Microorganisms, EM]
 tags: [世界救世教, 教理, 概念, EM菌, 自然農法, 比嘉照夫, 疑似科学, 宗教学]
 分類: 教理関連・外部技術概念ノート

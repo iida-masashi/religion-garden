@@ -1,4 +1,5 @@
 ---
+description: "摂理（正式名称：キリスト教福音宣教会、英語表記 Christian Gospel Mission、通称 JMS）は、韓国忠清南道錦山郡珍山面月明洞に本部を置く韓国発のキリスト教系新宗教団体である。"
 aliases: [摂理, JMS, キリスト教福音宣教会, CGM, 鄭明析, Providence, Christian Gospel Mission]
 tags: [宗教, 教団, 新宗教, 分派, 韓国系キリスト教異端, 事件_不祥事, カルト, 宗教学]
 分類: 教団 / 新宗教 / 韓国系キリスト教異端（原理運動系統・教祖性犯罪確定教団）

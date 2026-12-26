@@ -1,4 +1,5 @@
 ---
+description: "Chabad Lubavitch of Japan Tokyo（Chabad.jp）は、ラビ・メンディ・スダケヴィッチと妻チャナが2000年7月に来日し、国際的なハシディズム運動「ハバッド・ルバヴィッチ」の特派使節（エミサリー）として東京に設立した拠点である。"
 aliases: [Chabad Lubavitch of Japan Tokyo, Chabad Japan, ハバド・ジャパン, chabad.jp]
 tags: [宗教, 教団, ユダヤ教, ハバッド・ルバヴィッチ, 正統派ユダヤ教, 宗教学]
 分類: 正統派ユダヤ教（ハシディズム・ハバッド・ルバヴィッチ派の国際公式使節拠点）

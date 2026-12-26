@@ -1,4 +1,5 @@
 ---
+description: "JCC Japan（Jewish Community of Japan, JCJ、日本ユダヤ教団）は、1953年に正式な憲章（Charter）が制定された、日本で最も歴史のある非派閥・包括的なユダヤ人コミュニティ組織である。"
 aliases: [JCC Japan, JCC, Jewish Community of Japan, JCJ, 日本ユダヤ教団, 日本ユダヤコミュニティ, jccjapan.jp]
 tags: [宗教, 教団, ユダヤ教, 非派閥, 宗教学]
 分類: 正統派・保守派・改革派を包括する非派閥ユダヤ教コミュニティ組織

@@ -1,4 +1,5 @@
 ---
+description: "レストラン明世・MeiseiCafeは、霊友会の本部施設（東京都港区麻布台）周辺に所在する2つの飲食店である。"
 aliases: ["レストラン明世", "MeiseiCafe", "MEISEI CAFE", meisei-restaurant.com]
 tags: [宗教, 施設, 飲食店, 霊友会, 宗教学]
 分類: 施設・拠点 / 飲食店（教団本部施設周辺）

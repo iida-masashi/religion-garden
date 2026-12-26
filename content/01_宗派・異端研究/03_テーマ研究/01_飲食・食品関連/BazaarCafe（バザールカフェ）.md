@@ -1,4 +1,5 @@
 ---
+description: "BazaarCafe（バザールカフェ）は、京都市上京区の同志社大学近くにある、ヴォーリズ建築の旧宣教師館「クラッパードイン」を拠点とするコミュニティカフェである。"
 aliases: ["BazaarCafe", "バザールカフェ", "Bazaar Café Project", bazaarcafe.org]
 tags: [宗教, 施設, 飲食店, キリスト教, 社会福祉, 宗教学]
 分類: 施設・飲食 / コミュニティカフェ / 社会福祉実践
