@@ -2,7 +2,7 @@
 原典URL: https://jjar.huji.ac.il/sites/default/files/jjar/files/jjar4_art-02_vainstub_2023-03-25_01_compressed.pdf
 取得日: 2026-12-27
 取得経路: convMD
-エビデンス水準: 学術論文原文（Jerusalem Journal of Archaeology 4: 42-68、ヘブライ大学）。Parallelフォールバック経由
+エビデンス水準: "学術論文原文（Jerusalem Journal of Archaeology 4: 42-68、ヘブライ大学）。Parallelフォールバック経由"
 ---
 
 > convMD取得テキストであり、原典そのものではない。
