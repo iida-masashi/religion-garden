@@ -46,5 +46,5 @@ evidence_flags: "既存evidence_type: primary_source_based；同一source URLの
 - [[神慈秀明会]]（分析ノート）
 - [[世界救世教]]
 - [[岡田茂吉]]
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

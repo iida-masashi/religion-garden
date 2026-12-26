@@ -38,5 +38,5 @@ evidence_flags: "既存evidence_type: primary_source_based；同一source URLの
 - [[神道天行居]]（分析ノート）
 - [[友清歓真]]
 - [[大本]]
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

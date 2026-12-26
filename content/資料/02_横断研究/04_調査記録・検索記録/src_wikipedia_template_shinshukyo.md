@@ -50,5 +50,5 @@ evidence_flags: "既存evidence_type: webfetch_summary_unverified"
 - [[src_wikipedia_omoto_full]]
 - [[大本]]
 - [[古神道仙法教]]
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

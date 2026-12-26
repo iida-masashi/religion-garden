@@ -113,5 +113,5 @@ evidence_flags: "既存evidence_type: unverified"
 
 ## 関連ノート (Vault内)
 
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

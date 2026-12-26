@@ -46,5 +46,5 @@ evidence_flags: "既存evidence_type: primary_source_based；同一source URLの
 - [[出口王仁三郎]]（分析ノート）
 - [[大本]]
 - [[src_wikipedia_omoto]]
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

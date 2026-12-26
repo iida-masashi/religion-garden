@@ -49,5 +49,5 @@ evidence_flags: "既存evidence_type: primary_source_based"
 - [[岡田茂吉]]
 - [[東方之光]]
 - [[世界メシア教]]
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

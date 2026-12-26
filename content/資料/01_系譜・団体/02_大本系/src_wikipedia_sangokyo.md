@@ -43,5 +43,5 @@ evidence_flags: "既存evidence_type: primary_source_based；同一source URLの
 - [[中野与之助]]
 - [[友清歓真]]
 - [[大本]]
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

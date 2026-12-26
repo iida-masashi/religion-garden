@@ -37,5 +37,5 @@ evidence_flags: "既存evidence_type: primary_source_based；同一source URLの
 
 - [[東方之光]]（分析ノート）
 - [[世界救世教]]
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

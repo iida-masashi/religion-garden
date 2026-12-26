@@ -85,5 +85,5 @@ evidence_flags: "既存evidence_type: unverified"
 - [[天理三輪講]]
 - [[src_wikipedia_tenrikyo_bunpa_ichiran]]
 - [[src_rendaico_nakayamamiki_index]]
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

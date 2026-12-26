@@ -68,5 +68,5 @@ evidence_flags: "既存evidence_type: primary_source_based；同一source URLの
 - [[大西愛治郎]]
 - [[大西玉]]
 - 大西泰彦（未作成。現教主、ノート化候補）
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

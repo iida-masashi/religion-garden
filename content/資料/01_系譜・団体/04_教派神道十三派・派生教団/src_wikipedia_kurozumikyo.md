@@ -40,5 +40,5 @@ evidence_flags: "既存evidence_type: primary_source_based；同一source URLの
 - [[黒住教]]
 - [[金光教]]
 - [[天理教]]
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

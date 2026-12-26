@@ -38,5 +38,5 @@ evidence_flags: "既存evidence_type: primary_source_based；同一source URLの
 - [[岸一太]]（分析ノート）
 - [[明道会・惟神会]]
 - [[大本]]
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

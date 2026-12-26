@@ -43,5 +43,5 @@ evidence_flags: "既存evidence_type: primary_source_based；同一source URLの
 - [[谷口雅春]]
 - [[大本]]
 - [[出口王仁三郎]]
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 

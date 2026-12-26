@@ -54,5 +54,5 @@ evidence_flags: "既存evidence_type: primary_source_based；同一source URLの
 - [[src_wikipedia_deguchi_onisaburo]]
 - [[岡田茂吉]]（元大本幹部として世界救世教を創始）
 - [[世界救世教]]
-- [[_分派・異端研究ポータル]]
+- [[宗教・宗派研究ポータル]]
 
