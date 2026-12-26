@@ -55,3 +55,5 @@ PCICはPrime Certification And Inspection Company Ltdの略である。2020年10
 
 > [!warning] 留保
 > 認定の有効期間は保存した認定証の範囲で記し、現行認定とは読まない。evidence_type: mixed_primary_secondary、confidence: 3。
+- [[日本のイスラム関係団体一覧]]
+

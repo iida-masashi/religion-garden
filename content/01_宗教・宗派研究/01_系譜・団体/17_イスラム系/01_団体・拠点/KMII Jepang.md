@@ -74,3 +74,5 @@ KMII連携モスク41か所という自己申告（2025年10月、Channel9.id報
 
 > [!warning] 留保
 > 公式サイト本文の多くはParallel経由テキストであり原典ではない。開所経緯は二次報道による。設立年・会員数・財務・権利関係は未確認のままである。evidence_type: mixed_primary_secondary、confidence: 3。
+- [[横浜アッソーリヒーンマスジド]]
+

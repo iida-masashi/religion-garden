@@ -23,7 +23,7 @@ Title
     1. The Beta Israel (Falasha) in Ethiopia : from earliest times to the twentieth century / Steven Kaplan.
 
 Author
-    1. [Kaplan, Steven](https://www.nypl.org/research/research-catalog/browse/author-title/Kaplan%2C%20Steven) - Browse in author index(https://www.nypl.org/research/research-catalog/browse/authors?q=Kaplan%2C%20Steven&search_scope=starts_with)
+    1. [Kaplan, Steven](https://www.nypl.org/research/research-catalog/browse/author-title/Kaplan%2C%20Steven) - [Browse in author index](https://www.nypl.org/research/research-catalog/browse/authors?q=Kaplan%2C%20Steven&search_scope=starts_with)
 
 Published by
     1. New York : New York University Press, c1992.
@@ -60,9 +60,9 @@ Uniform title
     1. [Project Muse UPCC books](https://www.nypl.org/research/research-catalog/search?filters\[uniformTitle\]\[0\]=Project%20Muse%20UPCC%20books)
 
 Subject
-    1. [Jews, Ethiopian -- History.](https://www.nypl.org/research/research-catalog/browse/subjects/Jews%2C%20Ethiopian%20--%20History.) - Browse in subject index(https://www.nypl.org/research/research-catalog/browse?q=Jews%2C%20Ethiopian%20--%20History%2E&search_scope=starts_with)
-2. [Ethiopia -- Ethnic relations.](https://www.nypl.org/research/research-catalog/browse/subjects/Ethiopia%20--%20Ethnic%20relations.) - Browse in subject index(https://www.nypl.org/research/research-catalog/browse?q=Ethiopia%20--%20Ethnic%20relations%2E&search_scope=starts_with)
-3. [Jews -- Ethiopia -- History.](https://www.nypl.org/research/research-catalog/browse/subjects/Jews%20--%20Ethiopia%20--%20History.) - Browse in subject index(https://www.nypl.org/research/research-catalog/browse?q=Jews%20--%20Ethiopia%20--%20History%2E&search_scope=starts_with)
+    1. [Jews, Ethiopian -- History.](https://www.nypl.org/research/research-catalog/browse/subjects/Jews%2C%20Ethiopian%20--%20History.) - [Browse in subject index](https://www.nypl.org/research/research-catalog/browse?q=Jews%2C%20Ethiopian%20--%20History%2E&search_scope=starts_with)
+2. [Ethiopia -- Ethnic relations.](https://www.nypl.org/research/research-catalog/browse/subjects/Ethiopia%20--%20Ethnic%20relations.) - [Browse in subject index](https://www.nypl.org/research/research-catalog/browse?q=Ethiopia%20--%20Ethnic%20relations%2E&search_scope=starts_with)
+3. [Jews -- Ethiopia -- History.](https://www.nypl.org/research/research-catalog/browse/subjects/Jews%20--%20Ethiopia%20--%20History.) - [Browse in subject index](https://www.nypl.org/research/research-catalog/browse?q=Jews%20--%20Ethiopia%20--%20History%2E&search_scope=starts_with)
 
 Genre/form
     1. [History](https://www.nypl.org/research/research-catalog/search?filters\[genreForm\]\[0\]=History)

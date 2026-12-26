@@ -46,7 +46,7 @@ Bird, Nancy ; (2023)
 Investigating the impact of environmental, cultural and historical factors on African genomes.
 Doctoral thesis (Ph.D), UCL (University College London). Green open access
 
-|thumbnail of UCL_PhD_Thesis_0505_corrected_redacted.pdf(https://discovery.ucl.ac.uk/10171268/2/UCL_PhD_Thesis_0505_corrected_redacted.pdf)
+|[thumbnail of UCL_PhD_Thesis_0505_corrected_redacted.pdf](https://discovery.ucl.ac.uk/10171268/2/UCL_PhD_Thesis_0505_corrected_redacted.pdf)
 
 Preview |Text  
 UCL\_PhD\_Thesis\_0505\_corrected\_redacted.pdf \- Other  

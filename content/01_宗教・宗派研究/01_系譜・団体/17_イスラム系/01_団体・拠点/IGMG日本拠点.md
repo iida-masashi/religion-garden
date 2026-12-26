@@ -77,3 +77,5 @@ IGMG（Islamische Gemeinschaft Millî Görüş、イスラーム共同体ミッ�
 
 > [!warning] 留保
 > 本ノートは報道と海外公的機関の評価に基づく。日本側一次資料（登記・公式サイト）は未取得であり、法人格・資金・規模は未確認のままである。ドイツでの観察対象であることは、日本国内での違法性やテロ組織性を意味しない。evidence_type: mixed_primary_secondary、confidence: 3。
+- [[ザ・ジャパン・モスク]]
+

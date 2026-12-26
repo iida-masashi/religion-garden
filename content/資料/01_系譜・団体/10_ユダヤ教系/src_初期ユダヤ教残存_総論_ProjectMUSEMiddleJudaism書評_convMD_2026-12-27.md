@@ -22,7 +22,7 @@ evidence_note: "Parallel web_fetch経由（原典ではない）"
 
 > Parallel web_fetch経由（原典ではない）。原典URL: https://muse.jhu.edu/article/247352/summary
 
-Skip to main content()
+[Skip to main content]()
 
 institution icon
 

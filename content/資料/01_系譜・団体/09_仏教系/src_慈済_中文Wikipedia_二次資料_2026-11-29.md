@@ -407,7 +407,7 @@ evidence_level: "二次資料（Wikipedia）。版（oldid）未記録、取得�
 
 ### 現任會員組織
 
-截至2016年 (2016-Missing required parameter 1=*month*!)update(https://zh.wikipedia.org/w/index.php?title=%E6%85%88%E6%BF%9F%E5%9F%BA%E9%87%91%E6%9C%83&action=edit)，慈濟基金會已於55個國家與地區設有分會，其中丹麥於2016年撤銷，表列如下：
+截至2016年 (2016-Missing required parameter 1=*month*!)[update](https://zh.wikipedia.org/w/index.php?title=%E6%85%88%E6%BF%9F%E5%9F%BA%E9%87%91%E6%9C%83&action=edit)，慈濟基金會已於55個國家與地區設有分會，其中丹麥於2016年撤銷，表列如下：
 
 | **亞洲**（20國與地區） | **美洲**（18國與地區） | **歐洲**（7國） | **非洲**（8國） | **大洋洲**（2國） |
 | --- | --- | --- | --- | --- |
@@ -530,7 +530,7 @@ evidence_level: "二次資料（Wikipedia）。版（oldid）未記録、取得�
 14. **[^](#cite_ref-14)** 何日生. [大愛，做為海峽兩岸和諧的基石──慈濟大陸慈善工作紀要](https://web.archive.org/web/20160927141803/http://longquanzs.com/cywh/dhyjl/19812.htm). 2009-04-01  [2009-04-01]. （[原始内容](http://longquanzs.com/cywh/dhyjl/19812.htm)存档于2016-09-27）.
 15. **[^](#cite_ref-15)** 魏怡嘉. [同血源易「配對」慈濟捐髓70％供陸](https://www.chinatimes.com/newspapers/20170927000342-260108). 中時新聞網. 2017-09-27  [2025-05-16]. （原始内容[存档](https://web.archive.org/web/20250516123635/https://www.chinatimes.com/newspapers/20170927000342-260108)于2025-05-16） （中文（臺灣））.
 16. **[^](#cite_ref-16)** [大愛感恩科技緣起](http://www.daait.com/index.php/tc/aboutus/2012-05-25-07-42-47). DA.AI TECHNOLOGY CO.,LTD.  [2015-05-07]. （原始内容[存档](https://web.archive.org/web/20150512035543/http://www.daait.com/index.php/tc/aboutus/2012-05-25-07-42-47)于2015-05-12） （中文）.
-17. **[^](#cite_ref-17)** 1(http://web.tzuchiculture.org.tw/?mp=3249#.VpyH__l94Z8) （[页面存档备份](//web.archive.org/web/20160405235319/http://web.tzuchiculture.org.tw/?mp=3249#.VpyH__l94Z8)，存于[互联网档案馆](/wiki/%E4%BA%92%E8%81%94%E7%BD%91%E6%A1%A3%E6%A1%88%E9%A6%86 "互联网档案馆")） 特戰退伍老兵的人道遠征, 撰文:葉子豪
+17. **[^](#cite_ref-17)** [1](http://web.tzuchiculture.org.tw/?mp=3249#.VpyH__l94Z8) （[页面存档备份](//web.archive.org/web/20160405235319/http://web.tzuchiculture.org.tw/?mp=3249#.VpyH__l94Z8)，存于[互联网档案馆](/wiki/%E4%BA%92%E8%81%94%E7%BD%91%E6%A1%A3%E6%A1%88%E9%A6%86 "互联网档案馆")） 特戰退伍老兵的人道遠征, 撰文:葉子豪
 18. **[^](#cite_ref-18)** [市民社會的浮現或是傳統民間社會的再生產？——以台灣佛教慈濟功德會的社會實踐模式為焦點](http://idv.sinica.edu.tw/jcting/essay/16-1.pdf) (PDF).  [2014-10-22]. （原始内容[存档](https://web.archive.org/web/20160304105158/http://idv.sinica.edu.tw/jcting/essay/16-1.pdf) (PDF)于2016-03-04）.
 19. **[^](#cite_ref-19)** [2023 財報報表及工作報告](https://web.archive.org/web/20250113112708/https://tw.tzuchi.org/financial/2023financial/2023financialreport.pdf) (PDF). 慈濟全球資訊網.  [2025-01-06]. （[原始内容](https://tw.tzuchi.org/financial/2023financial/2023financialreport.pdf) (PDF)存档于2025-01-13）.
 20. **[^](#cite_ref-20)** [慈濟團體](https://web.archive.org/web/20170912003053/http://www.tzuchi.org.tw/index.php?option=com_content&view=section&layout=blog&id=41&Itemid=344&lang=zh).  [2017-09-13]. （[原始内容](http://www.tzuchi.org.tw/index.php?option=com_content&view=section&layout=blog&id=41&Itemid=344&lang=zh)存档于2017-09-12）.
