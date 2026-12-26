@@ -17,7 +17,7 @@ const config: QuartzConfig = {
       tagId: "G-KM0FFVL99X",
     },
     locale: "ja-JP",
-    baseUrl: "iida-masashi.github.io/religion-garden",
+    baseUrl: "religion.neetbsd.org",
     ignorePatterns: [
       "private",
       "templates",
