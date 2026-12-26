@@ -9,7 +9,7 @@ import * as Plugin from "./quartz/plugins"
 const config: QuartzConfig = {
   configuration: {
     pageTitle: "日本の新宗教研究",
-    pageTitleSuffix: "",
+    pageTitleSuffix: " | 日本の新宗教研究",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
@@ -96,6 +96,7 @@ const config: QuartzConfig = {
       Plugin.Static(),
       Plugin.Favicon(),
       Plugin.NotFoundPage(),
+      Plugin.GoogleVerification(),
       // Disabled: emoji codepoint issues (codepoint 2049-fe0e not found) + slow build
       // 再有効化には絵文字除去のカスタム imageStructure が必要（2026-06-03 再検証で同問題を確認）
       // Plugin.CustomOgImages(),
