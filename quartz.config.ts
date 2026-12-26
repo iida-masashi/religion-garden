@@ -8,8 +8,8 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "日本の新宗教研究",
-    pageTitleSuffix: " | 日本の新宗教研究",
+    pageTitle: "宗教・宗派研究",
+    pageTitleSuffix: " | 宗教・宗派研究",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
