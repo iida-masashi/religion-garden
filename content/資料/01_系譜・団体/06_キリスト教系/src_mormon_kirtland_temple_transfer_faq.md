@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_mormon_kirtland_temple_transfer_faq"]
 title: "Frequently Asked Questions Clarify the Transfer of Sacred Sites and Historic Do"
 source: "https://newsroom.churchofjesuschrist.org/article/frequently-asked-questions-clarify-the-transfer-of-sacred-sites-and-historic-documents"
 created_at: "2026-11-26T06:50:38Z"

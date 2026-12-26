@@ -1,6 +1,6 @@
 ---
 description: "ラトビアのバルト系再興宗教Dievturībaとその団体Latvijas Dievturu sadraudzeの専門ノート。2025年に団体法が可決・施行された活動中の団体である。"
-aliases: [Dievturība, Latvijas Dievturu sadraudze]
+aliases: [Dievturība, Latvijas Dievturu sadraudze, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/09_バルト系/Dievturība"]
 tags: [魔術, オカルト, 現代団体, 海外団体, バルト系]
 分類: 魔術・オカルト系 / バルト系（ラトビア）
 系統: "バルト系（ラトビア）"

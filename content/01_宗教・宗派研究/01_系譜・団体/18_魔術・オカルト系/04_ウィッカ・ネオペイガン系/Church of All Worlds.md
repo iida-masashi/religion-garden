@@ -1,6 +1,6 @@
 ---
 description: "1962年の水の共有を起源とする米国ネオペイガン教会Church of All Worldsの専門ノート。2025年のBeltaine祭と2026年の理事会決議を公式ページで確認できる。"
-aliases: [Church of All Worlds, CAW]
+aliases: [Church of All Worlds, CAW, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/04_ウィッカ・ネオペイガン系/Church of All Worlds"]
 tags: [魔術, オカルト, 現代団体, 海外団体, ネオペイガン]
 分類: 魔術・オカルト系 / ウィッカ・ネオペイガン系（米国）
 系統: "ウィッカ・ネオペイガン系（米国）"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_ヨハン東京キリスト教会_教会週報"]
 title: "src_ヨハン東京キリスト教会_教会週報（原title「WR20260118.pdf」）"
 source: "https://waseda.yohan.or.jp/wp/wp-content/uploads/2026/01/WR20260118.pdf"
 created_at: "2026-11-15T13:49:11Z"

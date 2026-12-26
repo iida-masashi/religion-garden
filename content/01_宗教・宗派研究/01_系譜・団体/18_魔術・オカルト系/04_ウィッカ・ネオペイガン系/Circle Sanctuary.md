@@ -1,6 +1,6 @@
 ---
 description: "1974年にセリーナ・フォックスが創設した米国ウィッカ教会Circle Sanctuaryの専門ノート。2026年の通年行事暦を確認できる活動中の団体である。"
-aliases: [Circle Sanctuary]
+aliases: [Circle Sanctuary, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/04_ウィッカ・ネオペイガン系/Circle Sanctuary"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / ウィッカ教会・フェローシップ
 系統: "ウィッカ教会・フェローシップ"

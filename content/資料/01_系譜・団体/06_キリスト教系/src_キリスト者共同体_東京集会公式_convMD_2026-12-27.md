@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_キリスト者共同体_東京集会公式_convMD_2026-12-27"]
 title: "東京集会の行事案内"
 source: "https://www.kirisutoshakyodotai.org/tokyo.html"
 created_at: "2026-12-26T20:47:49Z"

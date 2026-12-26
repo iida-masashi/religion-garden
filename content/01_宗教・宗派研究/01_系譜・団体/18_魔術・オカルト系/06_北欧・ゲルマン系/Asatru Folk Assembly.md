@@ -1,6 +1,6 @@
 ---
 description: "北欧・ゲルマンの神々を中心とするAsatru Folk Assemblyの専門ノート。2025年の新規ホフ開設を確認できる活動中の団体で、会員資格と評価をめぐる対立は両論併記する。"
-aliases: [Asatru Folk Assembly, AFA]
+aliases: [Asatru Folk Assembly, AFA, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/06_北欧・ゲルマン系/Asatru Folk Assembly"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / Asatru／ヒースンリー
 系統: "Asatru／ヒースンリー"

@@ -1,6 +1,6 @@
 ---
 description: "1924年にディオン・フォーチュンが創設したと主張するSociety of the Inner Lightの専門ノート。公式課程の現行提示に加え、英国Charity Commission・Companies Houseに2025〜2026年の提出記録があり法人としての活動継続を公的記録で確認できる。公式サイトの日付入り行事は未確認である。"
-aliases: [Society of the Inner Light]
+aliases: [Society of the Inner Light, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/01_黄金の夜明け系/Society of the Inner Light"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / 西洋神秘伝統の学校
 系統: "西洋神秘伝統の学校"

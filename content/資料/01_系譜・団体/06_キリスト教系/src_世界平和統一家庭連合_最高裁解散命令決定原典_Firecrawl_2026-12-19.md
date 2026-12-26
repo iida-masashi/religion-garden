@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_世界平和統一家庭連合_最高裁解散命令決定原典_Firecrawl_2026-12-19"]
 title: "最高裁判所第三小法廷令和8年6月22日決定（宗教法人解散命令申立事件）決定文PDF"
 source_url: "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-96677.pdf"
 retrieved_via: "Firecrawl scrape/search (api.firecrawl.dev/v2)"

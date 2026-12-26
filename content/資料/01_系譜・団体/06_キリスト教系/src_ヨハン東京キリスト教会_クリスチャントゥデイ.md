@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_ヨハン東京キリスト教会_クリスチャントゥデイ"]
 title: "ヨハン教会、金圭東牧師の事件で教界へお詫び 一連の経緯を説明"
 source: "https://www.christiantoday.co.jp/articles/14919/20141227/yohan-church-kim-kyudong.htm"
 created_at: "2026-11-15T13:47:35Z"

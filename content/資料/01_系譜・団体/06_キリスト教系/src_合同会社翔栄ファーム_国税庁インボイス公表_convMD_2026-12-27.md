@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_合同会社翔栄ファーム_国税庁インボイス公表_convMD_2026-12-27"]
 title: "合同会社翔栄ファームの情報"
 source: "https://www.invoice-kohyo.nta.go.jp/regno-search/detail?selRegNo=5011103006721"
 created_at: "2026-12-26T21:00:22Z"

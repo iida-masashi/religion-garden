@@ -1,6 +1,6 @@
 ---
 description: "W.E.バトラーらが1964年に開始したServants of the Lightの専門ノート。ディオン・フォーチュン系譜を主張し、2026年の公式ニュースとオンライン課程を確認できる活動中の団体である。"
-aliases: [Servants of the Light, SOL]
+aliases: [Servants of the Light, SOL, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/01_黄金の夜明け系/Servants of the Light"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / 西洋神秘伝統の学校
 系統: "西洋神秘伝統の学校"

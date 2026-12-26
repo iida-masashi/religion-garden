@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_救援派_Wikipedia韓国語版"]
 title: "구원파"
 source: "https://ko.wikipedia.org/wiki/%EA%B5%AC%EC%9B%90%ED%8C%8C"
 created_at: "2026-11-15T13:49:29Z"

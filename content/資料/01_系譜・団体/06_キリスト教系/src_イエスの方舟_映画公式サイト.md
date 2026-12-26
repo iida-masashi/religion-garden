@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_イエスの方舟_映画公式サイト"]
 title: "映画『方舟にのって～イエスの方舟45年目の真実～』"
 source: "https://hakobune-movie.jp/"
 created_at: "2026-11-15T13:46:20Z"

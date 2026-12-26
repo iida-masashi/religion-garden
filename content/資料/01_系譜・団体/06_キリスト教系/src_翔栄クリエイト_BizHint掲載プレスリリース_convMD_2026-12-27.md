@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_翔栄クリエイト_BizHint掲載プレスリリース_convMD_2026-12-27"]
 title: "Release_20240227_SC.pdf"
 source: "https://syouei-corp.net/wp-content/uploads/2024/03/Release_20240227_SC.pdf"
 created_at: "2026-12-26T21:00:37Z"

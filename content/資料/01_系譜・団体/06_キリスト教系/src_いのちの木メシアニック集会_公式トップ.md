@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_いのちの木メシアニック集会_公式トップ"]
 title: "ホーム -Tree of Life Japan Messianic"
 source: "https://tol-japan.org/ja/"
 created_at: "2026-11-15T13:51:44Z"

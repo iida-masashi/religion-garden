@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_神様の教会_日本公式_convMD_2026-12-27"]
 title: "神様の教会 世界福音宣教協会 | 日本"
 source: "https://japanwmscog.org/"
 created_at: "2026-12-26T20:47:05Z"

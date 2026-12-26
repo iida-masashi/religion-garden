@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_いのちの木メシアニック集会_内山メリッサエッセイ"]
 title: "On Being Jewish in Tokyo - by Melissa Uchiyama"
 source: "https://onbeingjewishnow.substack.com/p/on-being-jewish-in-tokyo"
 created_at: "2026-11-15T13:52:00Z"

@@ -1,6 +1,6 @@
 ---
 description: "1897年の再活性化を主張するOrdo Aurum Solisの専門ノート。公式サイトに2026年版Pronaos課程の募集があり、選考は2025年初めから強化と明記する。ブログ最新は2024年6月のままで停滞と募集現行が併存する。"
-aliases: [Ordo Aurum Solis, Aurum Solis]
+aliases: [Ordo Aurum Solis, Aurum Solis, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/03_薔薇十字・ヘルメス系/Ordo Aurum Solis"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / 西洋神秘伝統の学校
 系統: "西洋神秘伝統の学校"

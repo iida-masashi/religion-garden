@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_イグレシア・ニ・クリスト_公式東京足立_convMD_2026-12-27"]
 title: "Tokyo Congregation establishes Adachi Extension"
 source: "https://iglesianicristo.net/tokyo-congregation-establishes-adachi-extension/"
 created_at: "2026-12-26T20:47:43Z"

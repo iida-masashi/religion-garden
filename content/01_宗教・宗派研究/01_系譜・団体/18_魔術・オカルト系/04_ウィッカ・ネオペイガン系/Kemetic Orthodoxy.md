@@ -1,6 +1,6 @@
 ---
 description: "エジプト再興系宗教Kemetic Orthodoxy（House of Netjer）の専門ノート。2025〜2026年の入門クラス募集を公式サイトで確認できる活動中の団体である。"
-aliases: [Kemetic Orthodoxy, House of Netjer]
+aliases: [Kemetic Orthodoxy, House of Netjer, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/04_ウィッカ・ネオペイガン系/Kemetic Orthodoxy"]
 tags: [魔術, オカルト, 現代団体, 海外団体, エジプト再興系]
 分類: 魔術・オカルト系 / ウィッカ・ネオペイガン系（エジプト再興）
 系統: "ウィッカ・ネオペイガン系（エジプト再興）"

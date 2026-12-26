@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_salvation_army_wikipedia_ja"]
 title: "救世軍"
 source: "https://ja.wikipedia.org/wiki/救世軍"
 created_at: "2026-11-26T06:57:01Z"

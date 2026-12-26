@@ -1,6 +1,6 @@
 ---
 description: "1982年頃にポール・A・クラークが創設したFraternity of the Hidden Lightの専門ノート。公式入会受付が現行の活動中の団体である。"
-aliases: [Fraternity of the Hidden Light, F.L.O.]
+aliases: [Fraternity of the Hidden Light, F.L.O., "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/01_黄金の夜明け系/Fraternity of the Hidden Light"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / 黄金の夜明け団系・学校
 系統: "黄金の夜明け団系・学校"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_mormon_facts_statistics_japan"]
 title: "The Church of Jesus Christ of Latter-day Saints in Japan"
 source: "https://newsroom.churchofjesuschrist.org/facts-and-statistics/country/japan"
 created_at: "2026-11-26T06:49:07Z"

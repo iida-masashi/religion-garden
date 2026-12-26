@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_mormon_book_of_mormon_dna"]
 title: "Book of Mormon and DNA Studies"
 source: "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-and-dna-studies?lang=eng"
 created_at: "2026-11-26T06:49:04Z"

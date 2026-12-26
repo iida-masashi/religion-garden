@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_イグレシア・ニ・クリスト_公式日本物件_convMD_2026-12-27"]
 title: "Three New Properties Acquired by INC in Japan"
 source: "https://incmedia.org/three-new-properties-acquired-by-inc-in-japan/"
 created_at: "2026-12-26T20:47:45Z"

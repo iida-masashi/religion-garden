@@ -1,6 +1,6 @@
 ---
 description: "LCJE日本支部（ローザンヌ・ユダヤ人伝道協議会日本支部）は、大阪市中央区北浜に拠点を置くユダヤ人伝道団体の情報交換ネットワークである。"
-aliases: [LCJE日本支部, ローザンヌ・ユダヤ人伝道協議会日本支部, Lausanne Consultation on Jewish Evangelism Japan]
+aliases: [LCJE日本支部, ローザンヌ・ユダヤ人伝道協議会日本支部, Lausanne Consultation on Jewish Evangelism Japan, "01_宗派・異端研究/01_系譜・団体/06_キリスト教系・異端/01_メシアニック・ユダヤ人伝道・親イスラエル系/LCJE日本支部"]
 tags: [宗教, キリスト教, ユダヤ人伝道, メシアニック関連, 大阪]
 分類: ユダヤ人伝道団体の情報交換ネットワーク。LCJE（ローザンヌ運動）の日本支部
 社格_法格: "未確認"

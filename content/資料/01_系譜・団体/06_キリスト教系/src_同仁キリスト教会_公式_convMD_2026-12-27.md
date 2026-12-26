@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_同仁キリスト教会_公式_convMD_2026-12-27"]
 title: "同仁キリスト教会"
 source: "https://doujin-midori.ed.jp/church/"
 created_at: "2026-12-26T20:47:48Z"

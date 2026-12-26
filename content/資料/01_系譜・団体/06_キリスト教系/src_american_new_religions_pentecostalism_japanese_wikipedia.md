@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_american_new_religions_pentecostalism_japanese_wikipedia"]
 title: "ペンテコステ派"
 source: "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%B3%E3%83%86%E3%82%B3%E3%82%B9%E3%83%86%E6%B4%BE"
 created_at: "2026-11-26T06:56:35Z"

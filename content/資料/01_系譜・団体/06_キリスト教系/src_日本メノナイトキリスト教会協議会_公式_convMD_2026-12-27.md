@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_日本メノナイトキリスト教会協議会_公式_convMD_2026-12-27"]
 title: "キタメノ"
 source: "http://www.mennonite.jp/"
 created_at: "2026-12-26T20:47:32Z"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_キリストの幕屋_公式"]
 title: "キリストの幕屋 - 『生命の光』“Light of Life”"
 source: "https://www.makuya.or.jp/"
 created_at: "2026-11-15T13:41:51Z"

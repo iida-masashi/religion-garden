@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_イムマヌエル綜合伝道団_公式_convMD_2026-12-27"]
 title: "イムマヌエル綜合伝道団公式サイト"
 source: "https://www.immanuel.or.jp/"
 created_at: "2026-12-26T20:47:25Z"

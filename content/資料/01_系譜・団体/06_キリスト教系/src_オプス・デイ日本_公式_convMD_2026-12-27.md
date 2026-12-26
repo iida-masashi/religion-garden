@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_オプス・デイ日本_公式_convMD_2026-12-27"]
 title: "オプス・デイ - 日常生活の中で神と出会う"
 source: "https://opusdei.org/ja-jp/"
 created_at: "2026-12-26T20:47:39Z"

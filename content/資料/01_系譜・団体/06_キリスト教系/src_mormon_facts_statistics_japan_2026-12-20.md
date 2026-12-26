@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_mormon_facts_statistics_japan_2026-12-20"]
 title: "Statistics and Church Facts | Total Church Membership"
 source: "https://news-uk.churchofjesuschrist.org/facts-and-statistics/country/japan"
 created_at: "2026-12-20T08:15:53Z"

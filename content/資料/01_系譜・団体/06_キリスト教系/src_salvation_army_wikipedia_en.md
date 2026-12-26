@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_salvation_army_wikipedia_en"]
 title: "The Salvation Army"
 source: "https://en.wikipedia.org/wiki/The_Salvation_Army"
 created_at: "2026-11-26T06:56:45Z"

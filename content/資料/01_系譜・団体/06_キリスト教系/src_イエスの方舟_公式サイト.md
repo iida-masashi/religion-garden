@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_イエスの方舟_公式サイト"]
 title: "福岡県古賀市 手作り料理＆ショーの店 イエスの方舟シオンの娘(Zion's daughter)"
 source: "https://hakobune-sion.com/"
 created_at: "2026-11-15T13:45:26Z"

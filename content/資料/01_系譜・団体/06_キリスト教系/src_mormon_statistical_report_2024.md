@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_mormon_statistical_report_2024"]
 title: "Statistical Report, 2024"
 source: "https://www.churchofjesuschrist.org/study/liahona/2025/05/statistical-report-2024?lang=eng"
 created_at: "2026-11-26T06:49:33Z"

@@ -1,6 +1,6 @@
 ---
 description: "1971年に設立された英国のペイガン擁護団体Pagan Federationの専門ノート。2025〜2026年次報告を公表している活動中の団体である。"
-aliases: [Pagan Federation, PF]
+aliases: [Pagan Federation, PF, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/04_ウィッカ・ネオペイガン系/Pagan Federation"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / ネオペイガン擁護
 系統: "ネオペイガン擁護"

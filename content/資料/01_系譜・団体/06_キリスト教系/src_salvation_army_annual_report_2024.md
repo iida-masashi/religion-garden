@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_salvation_army_annual_report_2024"]
 title: "Annual Report 2024.pdf"
 source: "https://www.salvationarmy.org/sites/default/files/2025-06/Annual%20Report%202024.pdf"
 created_at: "2026-11-26T06:57:27Z"

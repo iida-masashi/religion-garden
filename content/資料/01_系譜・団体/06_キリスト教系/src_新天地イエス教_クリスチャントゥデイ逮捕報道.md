@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_新天地イエス教_クリスチャントゥデイ逮捕報道"]
 title: "韓国異端「新天地」の李萬熙総会長を逮捕、信者５万６千人を政党に強制入党させた疑い"
 source: "https://www.christiantoday.co.jp/articles/36044/20260625/shincheonji-lee-man-hee-arrested.htm"
 created_at: "2026-11-15T13:45:15Z"

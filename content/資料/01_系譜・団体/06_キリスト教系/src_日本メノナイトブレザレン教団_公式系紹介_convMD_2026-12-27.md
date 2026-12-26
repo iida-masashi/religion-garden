@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_日本メノナイトブレザレン教団_公式系紹介_convMD_2026-12-27"]
 title: "日本メノナイトブレザレン教団について"
 source: "https://nosegawa.japan-mb.com/en/jmbc/"
 created_at: "2026-12-26T20:47:36Z"

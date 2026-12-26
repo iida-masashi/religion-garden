@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_神様の教会_公式歴史_convMD_2026-12-27"]
 title: "教会の歴史 - 神様の教会世界福音宣教協会"
 source: "https://watv.org/ja/history/"
 created_at: "2026-12-26T20:47:12Z"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_世界平和統一家庭連合_Wikipedia"]
 title: "世界平和統一家庭連合"
 source: "https://ja.wikipedia.org/wiki/世界平和統一家庭連合"
 created_at: "2026-11-15T13:39:48Z"

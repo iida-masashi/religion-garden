@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_mormon_becoming_like_god"]
 title: "Becoming Like God"
 source: "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/becoming-like-god?lang=eng"
 created_at: "2026-11-26T06:49:32Z"

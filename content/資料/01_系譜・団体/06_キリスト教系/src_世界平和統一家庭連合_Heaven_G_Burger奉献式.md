@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_世界平和統一家庭連合_Heaven_G_Burger奉献式"]
 title: "src_世界平和統一家庭連合_Heaven_G_Burger奉献式"
 evidence_level: "水準・原典URL未記録（要約・所在調査・スタブのいずれかを含む。確定根拠にしない）"
 evidence_flags: "原典URL未記録（未確認）"

@@ -1,6 +1,6 @@
 ---
 description: "Chabad of Takayama は、岐阜県高山市のハバッド拠点である。ハバッド本部は2019年にヴァイスフィッシェ夫妻が移住してセンターを開設したと報じ、本部一覧には桐生町3-173と掲載される。ただし使節の氏名掲載はなく、本部系サイトの一時閉鎖案内が二次転載されている。"
-aliases: [Chabad of Takayama, Chabad Takayama, ハバッド高山]
+aliases: [Chabad of Takayama, Chabad Takayama, ハバッド高山, "01_宗派・異端研究/01_系譜・団体/10_ユダヤ教系/Chabad of Takayama"]
 tags: [宗教, 教団, ユダヤ教, ハバッド, 高山]
 分類: 高山のハバッド拠点。本部系開設報道とエデリー師系の過越祭セダーが重なり、帰属は未確定
 社格_法格: "未確認"

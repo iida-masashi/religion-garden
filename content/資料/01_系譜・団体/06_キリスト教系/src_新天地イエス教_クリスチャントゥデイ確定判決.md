@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_新天地イエス教_クリスチャントゥデイ確定判決"]
 title: "韓国異端「新天地」教祖の李萬熙氏 コロナ防疫妨害は無罪、横領と業務妨害は有罪が確定"
 source: "https://www.christiantoday.co.jp/articles/31302/20220812/shincheonji-lee-man-hee.htm"
 created_at: "2026-11-15T13:44:48Z"

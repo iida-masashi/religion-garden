@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_摂理_AFPBB追加判決"]
 title: "韓国JMS総裁、女性信者16人への性犯罪で懲役33年…判決不服で控訴"
 source: "https://www.afpbb.com/articles/-/3659408"
 created_at: "2026-11-15T13:40:22Z"

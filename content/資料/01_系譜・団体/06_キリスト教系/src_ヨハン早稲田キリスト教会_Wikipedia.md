@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_ヨハン早稲田キリスト教会_Wikipedia"]
 title: "ヨハン早稲田キリスト教会"
 source: "https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%8F%E3%83%B3%E6%97%A9%E7%A8%B2%E7%94%B0%E3%82%AD%E3%83%AA%E3%82%B9%E3%83%88%E6%95%99%E4%BC%9A"
 created_at: "2026-11-15T13:47:17Z"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_真イエス教会_公式十大信条_convMD_2026-12-27"]
 title: "真イエス教会"
 source: "https://www.tjc.or.jp/churchBelieve"
 created_at: "2026-12-26T20:47:09Z"

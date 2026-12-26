@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_american_new_religions_christian_science_mary_baker_eddy"]
 title: "Mary Baker Eddy"
 source: "https://en.wikipedia.org/wiki/Mary_Baker_Eddy"
 created_at: "2026-11-26T06:55:32Z"

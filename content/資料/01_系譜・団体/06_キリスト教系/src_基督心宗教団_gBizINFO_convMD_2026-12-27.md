@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_基督心宗教団_gBizINFO_convMD_2026-12-27"]
 title: "Gビズインフォ"
 source: "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6010005000336"
 created_at: "2026-12-26T20:48:28Z"

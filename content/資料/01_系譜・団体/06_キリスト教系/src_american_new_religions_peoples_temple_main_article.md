@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_american_new_religions_peoples_temple_main_article"]
 title: "Peoples Temple"
 source: "https://en.wikipedia.org/wiki/Peoples_Temple"
 created_at: "2026-11-26T07:00:02Z"

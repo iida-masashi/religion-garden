@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_村井ジュン_Wikipedia"]
 title: "村井ジュン"
 source: "https://ja.wikipedia.org/wiki/村井ジュン"
 created_at: "2026-11-15T13:39:47Z"

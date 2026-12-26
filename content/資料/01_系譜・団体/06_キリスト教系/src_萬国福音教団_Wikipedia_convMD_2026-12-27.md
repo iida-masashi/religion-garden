@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_萬国福音教団_Wikipedia_convMD_2026-12-27"]
 title: "萬国福音教団"
 source: "http://ja.wikipedia.org/wiki/萬国福音教団"
 created_at: "2026-12-26T20:48:25Z"

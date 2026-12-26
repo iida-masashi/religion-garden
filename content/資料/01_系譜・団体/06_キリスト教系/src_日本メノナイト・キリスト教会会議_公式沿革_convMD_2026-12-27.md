@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_日本メノナイト・キリスト教会会議_公式沿革_convMD_2026-12-27"]
 title: "日本メノナイト・キリスト教会会議"
 source: "https://mennonite.jpn.org/history.html"
 created_at: "2026-12-26T20:47:32Z"

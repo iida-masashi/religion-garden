@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_mormon_plural_marriage_kirtland_nauvoo"]
 title: "Plural Marriage in Kirtland and Nauvoo"
 source: "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/plural-marriage-in-kirtland-and-nauvoo?lang=eng"
 created_at: "2026-11-26T06:49:32Z"

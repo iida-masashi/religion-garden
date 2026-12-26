@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_聖神中央教会事件_Wikipedia"]
 title: "聖神中央教会事件"
 source: "https://ja.wikipedia.org/wiki/聖神中央教会事件"
 created_at: "2026-11-15T13:39:39Z"

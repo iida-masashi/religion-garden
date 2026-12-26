@@ -1,6 +1,6 @@
 ---
 description: "アセナス・メイソンを中心人物とするドラコニック／ルシファー系団体Temple of Ascending Flameの専門ノート。2025年の団体名義出版を確認できる活動中の団体である。"
-aliases: [Temple of Ascending Flame, ToAF]
+aliases: [Temple of Ascending Flame, ToAF, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/07_左道・ドラコニック系/Temple of Ascending Flame"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / ドラコニック／ルシファー系
 系統: "ドラコニック／ルシファー系"

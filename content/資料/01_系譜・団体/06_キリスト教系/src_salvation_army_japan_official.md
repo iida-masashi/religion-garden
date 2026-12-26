@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_salvation_army_japan_official"]
 title: "救世軍 - The Salvation Army Japan -"
 source: "https://www.salvationarmy.or.jp/"
 created_at: "2026-11-26T06:57:10Z"

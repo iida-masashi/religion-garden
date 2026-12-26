@@ -1,6 +1,6 @@
 ---
 description: "1975年に設立された米国ウィッカの統括・擁護連盟Covenant of the Goddessの専門ノート。2026年のオンライン行事案内を確認できる活動中の団体である。"
-aliases: [Covenant of the Goddess, CoG]
+aliases: [Covenant of the Goddess, CoG, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/04_ウィッカ・ネオペイガン系/Covenant of the Goddess"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / ウィッカ統括・擁護
 系統: "ウィッカ統括・擁護"

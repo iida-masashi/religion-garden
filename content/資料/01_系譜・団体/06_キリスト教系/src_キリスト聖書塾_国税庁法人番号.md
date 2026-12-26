@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_キリスト聖書塾_国税庁法人番号"]
 title: "（法人名）の情報｜国税庁法人番号公表サイト"
 source: "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3330005000463"
 created_at: "2026-11-15T13:38:53Z"

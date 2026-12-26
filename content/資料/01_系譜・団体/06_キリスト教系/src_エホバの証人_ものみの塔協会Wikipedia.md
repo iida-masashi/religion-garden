@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_エホバの証人_ものみの塔協会Wikipedia"]
 title: "ものみの塔聖書冊子協会"
 source: "https://ja.wikipedia.org/wiki/ものみの塔聖書冊子協会"
 created_at: "2026-11-15T13:51:08Z"

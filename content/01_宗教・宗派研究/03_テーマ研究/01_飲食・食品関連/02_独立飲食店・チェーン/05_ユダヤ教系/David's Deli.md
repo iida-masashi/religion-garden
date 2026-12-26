@@ -1,6 +1,6 @@
 ---
 description: "David's Deli（David's Deli Kosher）は、東京都港区で営業するグラット・コーシャ認証のユダヤ・中東料理レストランである。"
-aliases: ["David's Deli", "David's Deli Kosher", ddkosher.jp, DAVID'S DELI KOSHER]
+aliases: ["David's Deli", "David's Deli Kosher", ddkosher.jp, DAVID'S DELI KOSHER, "01_宗派・異端研究/03_テーマ研究/01_飲食・食品関連/02_独立飲食店・チェーン/David's Deli"]
 tags: [宗教, 施設, 飲食店, コーシャ, ユダヤ教, 宗教学]
 分類: 施設・飲食 / コーシャレストラン
 成立時期_発生時期: "未確認（開業年不明。ウェブサイトの著作権表記は2025年）"

@@ -1,6 +1,6 @@
 ---
 description: "Chabad House of Japan（Chabad of Tokyo Japan）は、ラビ・ビニョミン・エデリーが1999年12月に来日して設立した、ハシディズム・ハバッド・ルバヴィッチ派の思想に基づく東京の拠点である。"
-aliases: [Chabad House of Japan, Chabad of Tokyo Japan, ハバッドハウス・オブ・ジャパン, chabadjapan.org]
+aliases: [Chabad House of Japan, Chabad of Tokyo Japan, ハバッドハウス・オブ・ジャパン, chabadjapan.org, "01_宗派・異端研究/01_系譜・団体/10_ユダヤ教系/Chabad House of Japan"]
 tags: [宗教, 教団, ユダヤ教, ハバッド・ルバヴィッチ, 正統派ユダヤ教, 宗教学]
 分類: 正統派ユダヤ教（ハシディズム・ハバッド派の思想に基づく独立系拠点）
 社格_法格: "一般社団法人Chabad House of Japan（法人番号3010805001420。経済産業省gBizINFOで再照合）"

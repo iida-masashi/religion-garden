@@ -1,6 +1,6 @@
 ---
 description: "1976年にアイルランドで創設されたFellowship of Isisの専門ノート。2013年の創設者死後に分裂し、Foundation Centre系とFOI Central系の双方が2025年以降も活動している。正統性は判定せず両論併記する。"
-aliases: [Fellowship of Isis, FOI]
+aliases: [Fellowship of Isis, FOI, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/04_ウィッカ・ネオペイガン系/Fellowship of Isis"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / 女神崇拝フェローシップ
 系統: "女神崇拝フェローシップ"

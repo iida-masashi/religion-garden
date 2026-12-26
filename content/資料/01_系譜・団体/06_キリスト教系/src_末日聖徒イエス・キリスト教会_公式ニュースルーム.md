@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_末日聖徒イエス・キリスト教会_公式ニュースルーム"]
 title: "ダリン・H・オークス、末日聖徒イエス・キリスト教会の第18代大管長として任命される"
 source: "http://news-jp.churchofjesuschrist.org/article/dallin-h--oaks-named-18th-president-of-the-church-of-jesus-christ-of-latter-day-saints-"
 created_at: "2026-11-15T13:45:01Z"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_ビセットプラザ_店舗情報_convMD_2026-12-27"]
 title: "店舗情報｜中野区で自然食品ならビセットプラザ（東中野）"
 source: "https://beset-plaza.net/shop-info/"
 created_at: "2026-12-26T21:00:18Z"

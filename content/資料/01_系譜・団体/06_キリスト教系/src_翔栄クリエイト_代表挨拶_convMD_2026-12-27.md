@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_翔栄クリエイト_代表挨拶_convMD_2026-12-27"]
 title: "代表挨拶／翔栄クリエイト"
 source: "https://syouei-corp.net/greeting/"
 created_at: "2026-12-26T21:00:20Z"

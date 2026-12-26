@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_地方教会・召会_東京に在る教会公式_convMD_2026-12-27"]
 title: "東京に在る教会ホームページへようこそ"
 source: "https://church-in-tokyo.com"
 created_at: "2026-12-26T20:47:08Z"

@@ -1,6 +1,6 @@
 ---
 description: "1922年にポール・フォスター・ケースが創設した通信教育の神秘学校Builders of the Adytumの専門ノート。2026年末から2027年初の説明会日程を提示している活動中の団体である。"
-aliases: [Builders of the Adytum, B.O.T.A., BOTA]
+aliases: [Builders of the Adytum, B.O.T.A., BOTA, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/01_黄金の夜明け系/Builders of the Adytum"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / 西洋神秘伝統の学校
 系統: "西洋神秘伝統の学校"

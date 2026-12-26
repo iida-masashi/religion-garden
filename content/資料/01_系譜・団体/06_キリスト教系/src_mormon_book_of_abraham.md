@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_mormon_book_of_abraham"]
 title: "Translation and Historicity of the Book of Abraham"
 source: "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/translation-and-historicity-of-the-book-of-abraham?lang=eng"
 created_at: "2026-11-26T06:49:04Z"

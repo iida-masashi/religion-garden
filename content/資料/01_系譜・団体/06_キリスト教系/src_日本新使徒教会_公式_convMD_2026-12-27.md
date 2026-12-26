@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_日本新使徒教会_公式_convMD_2026-12-27"]
 title: "日本新使徒教会 / New Apostolic Church Japan"
 source: "https://nac-japan.org/en/home"
 created_at: "2026-12-26T20:47:42Z"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_十二部族_公式京都店_convMD_2026-12-27"]
 title: "The Yellow Deli in Kyoto"
 source: "https://www.twelvetribes.org/deli/kyoto"
 created_at: "2026-12-26T20:47:25Z"

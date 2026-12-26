@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_american_new_religions_sda_history_seventh_day_adventist_church"]
 title: "History of the Seventh-day Adventist Church"
 source: "https://en.wikipedia.org/wiki/History_of_the_Seventh-day_Adventist_Church"
 created_at: "2026-11-26T06:55:09Z"

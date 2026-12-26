@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_翔栄ファーム_代表挨拶_convMD_2026-12-27"]
 title: "代表挨拶"
 source: "https://syouei-farm.net/greeting/"
 created_at: "2026-12-26T21:00:15Z"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_ファミリー・インターナショナル_Wikipedia英語版"]
 title: "The Family International"
 source: "https://en.wikipedia.org/wiki/The_Family_International"
 created_at: "2026-11-15T13:44:31Z"

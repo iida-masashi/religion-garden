@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_京都イエス之御霊教会_公式"]
 title: "はじめての方へ - 京都イエス之御霊教会"
 source: "https://kyoto-imk.com/first/"
 created_at: "2026-11-15T13:40:13Z"

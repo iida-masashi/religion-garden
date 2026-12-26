@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_聖ピオ十世会日本_公式_convMD_2026-12-27"]
 title: "聖ピオ十世会 日本"
 source: "https://fsspx.jp/ja/"
 created_at: "2026-12-26T20:47:51Z"

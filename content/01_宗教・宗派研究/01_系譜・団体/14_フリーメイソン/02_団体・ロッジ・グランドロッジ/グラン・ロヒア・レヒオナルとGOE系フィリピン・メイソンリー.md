@@ -1,6 +1,6 @@
 ---
 description: "グラン・ロヒア・レヒオナルは、スペインのGrande Oriente Español傘下でフィリピン人ロッジを束ねた組織で、1893年のGran Consejo Regional、1906年のGran Logia Regional、1919年の再建組織は別団体として区別する必要がある。"
-aliases: [グラン・ロヒア・レヒオナル, Gran Logia Regional de Filipinas, GOE系フィリピン]
+aliases: [グラン・ロヒア・レヒオナル, Gran Logia Regional de Filipinas, GOE系フィリピン, "01_宗派・異端研究/01_系譜・団体/14_フリーメイソン/02_団体・ロッジ・グランドロッジ/グラン・ロヒア・レヒオナルとGOE系フィリピン・メイソンリー"]
 tags: [宗教, 秘密結社, フリーメイソン, フィリピン, スペイン]
 分類: グランドロッジ系組織
 検証日: "2026-12-27"

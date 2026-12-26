@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_日本自由宗教連盟_CiNii書誌_convMD_2026-12-27"]
 title: "\n    講演 日本のユニテリアンの盛衰の歴史を語る（於：2005年4月1日同志社大学人文科学研究所） | CiNii Research\n"
 source: "https://cir.nii.ac.jp/crid/1050564287346456448"
 created_at: "2026-12-26T20:48:31Z"

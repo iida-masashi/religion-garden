@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_american_new_religions_sda_ellen_g_white"]
 title: "Ellen G. White"
 source: "https://en.wikipedia.org/wiki/Ellen_G._White"
 created_at: "2026-11-26T06:55:18Z"

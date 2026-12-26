@@ -1,6 +1,6 @@
 ---
 description: "Ordo Templi Orientis（O.T.O.、東方聖堂騎士団）は、セレマを指導原理とするイニシエーション型の魔術結社である。現代組織の形成は1895年のヨーロッパでの初期会議にたどられ、憲法は1906年に公表された。"
-aliases: [Ordo Templi Orientis, O.T.O., OTO, 東方聖堂騎士団]
+aliases: [Ordo Templi Orientis, O.T.O., OTO, 東方聖堂騎士団, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/02_セレマ・O.T.O.系/Ordo Templi Orientis"]
 tags: [魔術, オカルト, セレマ, クロウリー, 儀式魔術]
 分類: 魔術・オカルト系 / セレマ系魔術結社
 正式名称: "Ordo Templi Orientis（O.T.O.）"

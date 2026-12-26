@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_十二部族_公式信仰_convMD_2026-12-27"]
 title: "What We Believe"
 source: "https://twelvetribes.org/beliefs"
 created_at: "2026-12-26T20:47:30Z"

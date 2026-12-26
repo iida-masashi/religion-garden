@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_救援派_Wikipedia"]
 title: "救援派"
 source: "https://ja.wikipedia.org/wiki/%E6%95%91%E6%8F%B4%E6%B4%BE"
 created_at: "2026-11-15T13:49:22Z"

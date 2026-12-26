@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_万民中央教会_李載祿Wikipedia"]
 title: "李載祿"
 source: "https://ja.wikipedia.org/wiki/李載祿"
 created_at: "2026-11-15T13:48:04Z"

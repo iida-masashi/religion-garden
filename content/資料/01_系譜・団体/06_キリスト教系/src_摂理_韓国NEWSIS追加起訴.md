@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_摂理_韓国NEWSIS追加起訴"]
 title: "검찰, JMS 정명석 여신도 준강제추행 혐의 추가 기소"
 source: "https://www.newsis.com/view/NISX20260514_0003629960"
 created_at: "2026-11-15T13:42:40Z"

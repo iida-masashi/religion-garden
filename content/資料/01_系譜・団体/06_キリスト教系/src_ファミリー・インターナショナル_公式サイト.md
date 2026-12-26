@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_ファミリー・インターナショナル_公式サイト"]
 title: "HOME"
 source: "https://www.thefamilyinternational.org/ja/"
 created_at: "2026-11-15T13:43:04Z"

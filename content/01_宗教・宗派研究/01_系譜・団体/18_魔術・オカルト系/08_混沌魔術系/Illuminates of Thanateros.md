@@ -1,6 +1,6 @@
 ---
 description: "混沌魔術の組織Illuminates of Thanaterosの専門ノート。2026年2月の公式セクション発信を確認できる活動中の団体である。"
-aliases: [Illuminates of Thanateros, IOT]
+aliases: [Illuminates of Thanateros, IOT, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/08_混沌魔術系/Illuminates of Thanateros"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / 混沌魔術
 系統: "混沌魔術"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_末日聖徒イエス・キリスト教会_Wikipedia"]
 title: "末日聖徒イエス・キリスト教会"
 source: "https://ja.wikipedia.org/wiki/末日聖徒イエス・キリスト教会"
 created_at: "2026-11-15T13:40:26Z"

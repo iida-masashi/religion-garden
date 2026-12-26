@@ -1,6 +1,6 @@
 ---
 description: "シセロ系の黄金の夜明け団Hermetic Order of the Golden Dawn, Inc.の専門ノート。1977年にテンプルを再活性化し1988年にフロリダで法人化した。2025年の公式イベント告知を確認できる活動中の団体である。"
-aliases: [Hermetic Order of the Golden Dawn, Inc., H.O.G.D. Inc., シセロ系黄金の夜明け団]
+aliases: [Hermetic Order of the Golden Dawn, Inc., H.O.G.D. Inc., シセロ系黄金の夜明け団, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/01_黄金の夜明け系/Hermetic Order of the Golden Dawn Inc（シセロ系）"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / 黄金の夜明け団系
 系統: "黄金の夜明け団系"

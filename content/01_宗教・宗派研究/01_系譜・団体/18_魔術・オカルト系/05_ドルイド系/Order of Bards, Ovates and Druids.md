@@ -1,6 +1,6 @@
 ---
 description: "1964年に設立されたドルイドリー訓練団体Order of Bards, Ovates and Druidsの専門ノート。2025年次レビューと2026年行事を確認できる活動中の団体である。"
-aliases: [Order of Bards, Ovates and Druids, OBOD]
+aliases: [Order of Bards, Ovates and Druids, OBOD, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/05_ドルイド系/Order of Bards, Ovates and Druids"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / ドルイドリー訓練
 系統: "ドルイドリー訓練"

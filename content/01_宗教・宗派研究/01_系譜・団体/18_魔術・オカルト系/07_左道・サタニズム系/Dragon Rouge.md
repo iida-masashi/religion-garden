@@ -1,6 +1,6 @@
 ---
 description: "1989年にスウェーデンで設立されたドラコニック左道団体Dragon Rougeの専門ノート。公式が活動中と明記し、2026年の会員向け会合告知を確認できる。"
-aliases: [Dragon Rouge, Ordo Draconis et Atri Adamantis]
+aliases: [Dragon Rouge, Ordo Draconis et Atri Adamantis, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/07_左道・ドラコニック系/Dragon Rouge"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / ドラコニック／左道
 系統: "ドラコニック／左道"

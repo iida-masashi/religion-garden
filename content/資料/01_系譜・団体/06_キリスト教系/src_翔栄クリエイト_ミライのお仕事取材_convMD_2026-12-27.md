@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_翔栄クリエイト_ミライのお仕事取材_convMD_2026-12-27"]
 title: "株式会社翔栄クリエイト：本質的な社会課題解決に挑む持続可能なビジネスモデル"
 source: "https://morejob.co.jp/mirai/syouei-corp/"
 created_at: "2026-12-26T21:00:40Z"

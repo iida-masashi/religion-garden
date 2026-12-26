@@ -1,6 +1,6 @@
 ---
 description: "2001年に設立されたOrder of the Golden Dawnの専門ノート。2026年に教会部門Ecclesia Auroraeを設置したと公式に明記しており、活動中の団体である。"
-aliases: [Order of the Golden Dawn, O.G.D., Ecclesia Aurorae]
+aliases: [Order of the Golden Dawn, O.G.D., Ecclesia Aurorae, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/01_黄金の夜明け系/Order of the Golden Dawn"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / 黄金の夜明け団系
 系統: "黄金の夜明け団系"

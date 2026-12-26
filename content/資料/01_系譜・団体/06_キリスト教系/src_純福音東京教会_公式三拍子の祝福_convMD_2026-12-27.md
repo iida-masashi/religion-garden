@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_純福音東京教会_公式三拍子の祝福_convMD_2026-12-27"]
 title: "三拍子の祝福"
 source: "https://www.fgtc.jp/fullgospelmeaning/sfgmean3/"
 created_at: "2026-12-26T20:47:31Z"

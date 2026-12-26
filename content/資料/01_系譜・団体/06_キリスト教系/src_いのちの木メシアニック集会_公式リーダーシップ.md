@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_いのちの木メシアニック集会_公式リーダーシップ"]
 title: "リーダーシップ -Tree of Life Japan メシアニック"
 source: "https://tol-japan.org/ja/home/about/leadership-2/"
 created_at: "2026-11-15T13:43:11Z"

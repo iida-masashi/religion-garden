@@ -1,6 +1,6 @@
 ---
 description: "リトアニアのバルト系再興宗教団体Romuvaの専門ノート。2024年12月に国家認可を受け、2025年の行事を公式記事で確認できる活動中の団体である。"
-aliases: [Romuva, Senovės baltų religinė bendrija Romuva]
+aliases: [Romuva, Senovės baltų religinė bendrija Romuva, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/09_バルト系/Romuva"]
 tags: [魔術, オカルト, 現代団体, 海外団体, バルト系]
 分類: 魔術・オカルト系 / バルト系（リトアニア）
 系統: "バルト系（リトアニア）"

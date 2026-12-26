@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_american_new_religions_pentecostalism_charles_fox_parham"]
 title: "Charles Fox Parham"
 source: "https://en.wikipedia.org/wiki/Charles_Fox_Parham"
 created_at: "2026-11-26T06:55:31Z"

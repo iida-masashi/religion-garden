@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_日本聖公会_公式系紹介_convMD_2026-12-27"]
 title: "日本聖公会とは | 日本聖公会 広島復活教会---NipponSei Kou Kai Diocese of Kobe"
 source: "https://hrc-nskk.jp/about_nskk"
 created_at: "2026-12-26T20:47:40Z"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_american_new_religions_sda_seventh_day_adventist_church"]
 title: "Seventh-day Adventist Church"
 source: "https://en.wikipedia.org/wiki/Seventh-day_Adventist_Church"
 created_at: "2026-11-26T06:54:19Z"

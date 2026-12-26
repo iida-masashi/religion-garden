@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_全能神教会_英語版Wikipedia"]
 title: "Eastern Lightning"
 source: "https://en.wikipedia.org/wiki/Eastern_Lightning"
 created_at: "2026-11-15T13:46:20Z"

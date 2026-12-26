@@ -1,6 +1,6 @@
 ---
 description: "1992年設立、浅草モスクを本部とする非民族的・非宗派的を自称する団体。公式は常設モスク11か所と主張するが内訳の整合は未照合である。一般社団法人ISLAMIC CIRCLE OF JAPAN WAQFとの法的関係は未確認である。"
-aliases: [ICOJ, イスラミックサークルオブジャパン]
+aliases: [ICOJ, イスラミックサークルオブジャパン, "01_宗派・異端研究/01_系譜・団体/17_イスラム系/01_団体・拠点/Islamic Circle of Japan"]
 tags: [宗教, イスラム, 団体]
 分類: 系譜・団体 / イスラム系
 核心対象: "Islamic Circle of Japan（ICOJ）"

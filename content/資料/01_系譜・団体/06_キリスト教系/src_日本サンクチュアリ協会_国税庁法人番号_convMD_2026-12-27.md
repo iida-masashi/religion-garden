@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_日本サンクチュアリ協会_国税庁法人番号_convMD_2026-12-27"]
 title: "（法人名）の情報｜国税庁法人番号公表サイト"
 source: "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6010005026125"
 created_at: "2026-12-26T20:48:25Z"

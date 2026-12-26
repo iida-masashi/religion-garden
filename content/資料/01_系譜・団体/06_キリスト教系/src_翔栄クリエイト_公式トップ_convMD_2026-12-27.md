@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_翔栄クリエイト_公式トップ_convMD_2026-12-27"]
 title: "コーポレートサイト"
 source: "https://syouei-corp.net/"
 created_at: "2026-12-26T21:00:57Z"

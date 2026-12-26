@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_salvation_army_christmas_kettle"]
 title: "Christmas Kettle"
 source: "https://en.wikipedia.org/wiki/Christmas_Kettle"
 created_at: "2026-11-26T06:58:16Z"

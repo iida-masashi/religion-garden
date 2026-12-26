@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_american_new_religions_pentecostalism_oneness_pentecostalism"]
 title: "Oneness Pentecostalism"
 source: "https://en.wikipedia.org/wiki/Oneness_Pentecostalism"
 created_at: "2026-11-26T06:54:51Z"

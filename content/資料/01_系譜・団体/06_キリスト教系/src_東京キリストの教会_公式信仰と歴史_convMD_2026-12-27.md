@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_東京キリストの教会_公式信仰と歴史_convMD_2026-12-27"]
 title: "信仰と歴史｜信仰の土台や教会の歩みを紹介"
 source: "https://tccnet.org/history/"
 created_at: "2026-12-26T20:47:14Z"

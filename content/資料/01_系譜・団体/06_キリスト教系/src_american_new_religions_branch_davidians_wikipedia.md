@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_american_new_religions_branch_davidians_wikipedia"]
 title: "Branch Davidians"
 source: "https://en.wikipedia.org/wiki/Branch_Davidians"
 created_at: "2026-11-26T07:00:14Z"

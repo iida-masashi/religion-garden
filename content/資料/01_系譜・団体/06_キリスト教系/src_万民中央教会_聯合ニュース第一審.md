@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_万民中央教会_聯合ニュース第一審"]
 title: "Pastor gets 15 years in prison for sexual assaults | Yonhap News Agency"
 source: "https://en.yna.co.kr/view/AEN20181122005000315"
 created_at: "2026-11-15T13:48:29Z"

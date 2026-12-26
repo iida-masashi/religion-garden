@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_エホバの証人_国税庁法人番号エラー"]
 title: "src_エホバの証人_国税庁法人番号エラー（原title「エラー情報」）"
 source: "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=1021005005872"
 created_at: "2026-11-15T13:42:45Z"

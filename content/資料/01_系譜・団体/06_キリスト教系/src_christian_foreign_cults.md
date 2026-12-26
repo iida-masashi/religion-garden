@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_christian_foreign_cults"]
 source_type: official_court_and_academic_database
 title: キリスト教系・海外発祥カルト・終末論運動 史料記録
 collected_at: "2026-08-15"

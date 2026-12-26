@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_日本ハリストス正教会_公式リンク_convMD_2026-12-27"]
 title: "国内・海外正教会関連サイト｜日本正教会｜ハリストス正教会 The Orthodox Church in Japan"
 source: "https://www.orthodoxjapan.jp/link.html"
 created_at: "2026-12-26T20:47:33Z"

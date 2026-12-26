@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_摂理_櫻井義秀論文"]
 title: "src_摂理_櫻井義秀論文（原title「No1501.pdf」）"
 source: "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/33015/1/No1501.pdf"
 created_at: "2026-11-15T13:41:59Z"

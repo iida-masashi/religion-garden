@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_american_new_religions_tfi_the_family_international"]
 title: "The Family International"
 source: "https://en.wikipedia.org/wiki/The_Family_International"
 created_at: "2026-11-26T07:00:03Z"

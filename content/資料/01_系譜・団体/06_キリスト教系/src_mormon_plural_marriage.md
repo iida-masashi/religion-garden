@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_mormon_plural_marriage"]
 title: "Plural Marriage in The Church of Jesus Christ of Latter-day Saints"
 source: "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/plural-marriage-in-the-church-of-jesus-christ-of-latter-day-saints?lang=eng"
 created_at: "2026-11-26T06:49:05Z"

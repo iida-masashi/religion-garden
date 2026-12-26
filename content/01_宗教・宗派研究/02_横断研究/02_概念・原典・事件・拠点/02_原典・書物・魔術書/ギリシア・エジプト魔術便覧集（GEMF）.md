@@ -1,6 +1,6 @@
 ---
 description: "『Greek and Egyptian Magical Formularies: Text and Translation, Volume I』は、プトレマイオス朝・ローマ期エジプトに由来するギリシア語・デモティックの魔術便覧（formularies、術者の手引書）の校訂と英訳である。"
-aliases: [ギリシア・エジプト魔術便覧集（GEMF）, Greek and Egyptian Magical Formularies, GEMF, ギリシア魔術パピルス]
+aliases: [ギリシア・エジプト魔術便覧集（GEMF）, Greek and Egyptian Magical Formularies, GEMF, ギリシア魔術パピルス, "01_宗派・異端研究/02_横断研究/02_概念・原典・事件・拠点/02_原典・書物・魔術書/ギリシア・エジプト魔術便覧集（GEMF）"]
 tags: [原典, 魔術パピルス, PGM, 古代魔術, エジプト, ギリシア語, デモティック]
 分類: 原典・校訂本 / 古代魔術
 正式名称: "Greek and Egyptian Magical Formularies: Text and Translation, Volume I"

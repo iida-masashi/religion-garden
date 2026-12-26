@@ -1,6 +1,6 @@
 ---
 description: "1995年に公開会員組織化された英国のChildren of Artemisの専門ノート。Witchfest International 2025と2026年行事一覧を確認できる活動中の団体である。"
-aliases: [Children of Artemis, Witchfest]
+aliases: [Children of Artemis, Witchfest, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/04_ウィッカ・ネオペイガン系/Children of Artemis"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / ウィッカ・フェローシップ／行事
 系統: "ウィッカ・フェローシップ／行事"

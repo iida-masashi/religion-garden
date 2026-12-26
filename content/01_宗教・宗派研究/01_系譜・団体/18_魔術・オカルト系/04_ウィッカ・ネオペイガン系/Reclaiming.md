@@ -1,6 +1,6 @@
 ---
 description: "1979年頃にサンフランシスコで始まったReclaiming伝統の専門ノート。元の集合体は現存する単一組織ではなく、地域コミュニティとクラス、Witchcampのネットワークとして2025〜2026年も活動している。"
-aliases: [Reclaiming, Reclaiming Collective]
+aliases: [Reclaiming, Reclaiming Collective, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/04_ウィッカ・ネオペイガン系/Reclaiming"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / ウィッチクラフト伝統・ネットワーク
 系統: "ウィッチクラフト伝統・ネットワーク"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_Britannica_PeoplesTemple_2026-12-14"]
 title: "Peoples Temple | Jim Jones, Jonestown, Cult, Mass Suicide, Massacre, Beliefs, & Development | Britannica"
 source: "https://britannica.com/topic/Peoples-Temple"
 created_at: "2026-12-14"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_全能神教会_Wikipedia"]
 title: "全能神"
 source: "https://ja.wikipedia.org/wiki/全能神"
 created_at: "2026-11-15T13:46:33Z"

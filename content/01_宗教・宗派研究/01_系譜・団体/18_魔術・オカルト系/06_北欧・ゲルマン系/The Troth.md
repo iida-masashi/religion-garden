@@ -1,6 +1,6 @@
 ---
 description: "1987年に設立された包括的ヒースンリー団体The Trothの専門ノート。2026年の定款批准と講座を確認できる活動中の団体である。"
-aliases: [The Troth, Ring of Troth]
+aliases: [The Troth, Ring of Troth, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/06_北欧・ゲルマン系/The Troth"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / ヒースンリー
 系統: "ヒースンリー"

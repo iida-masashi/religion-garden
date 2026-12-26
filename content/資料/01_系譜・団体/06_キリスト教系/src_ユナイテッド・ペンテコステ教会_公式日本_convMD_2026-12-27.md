@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_ユナイテッド・ペンテコステ教会_公式日本_convMD_2026-12-27"]
 title: "Japan – Global Council"
 source: "https://www.upcworldconnect.com/japan/"
 created_at: "2026-12-26T20:47:47Z"

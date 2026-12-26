@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_日本イエス・キリスト教団_東京教会公式紹介_convMD_2026-12-27"]
 title: "教会の紹介"
 source: "https://tokyo.jccj.or.jp/information/"
 created_at: "2026-12-26T20:47:23Z"

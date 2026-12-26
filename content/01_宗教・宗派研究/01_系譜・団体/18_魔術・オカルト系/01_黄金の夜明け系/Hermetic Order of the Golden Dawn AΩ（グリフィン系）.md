@@ -1,6 +1,6 @@
 ---
 description: "グリフィン系の黄金の夜明け団Hermetic Order of the Golden Dawn AΩの専門ノート。1888年創設と1906年の継続を主張し、自己入門課程の入会受付を提示している活動中の団体である。"
-aliases: [Hermetic Order of the Golden Dawn AΩ, グリフィン系黄金の夜明け団, Alpha Omega Mystery School]
+aliases: [Hermetic Order of the Golden Dawn AΩ, グリフィン系黄金の夜明け団, Alpha Omega Mystery School, "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/01_黄金の夜明け系/Hermetic Order of the Golden Dawn AΩ（グリフィン系）"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / 黄金の夜明け団系
 系統: "黄金の夜明け団系"

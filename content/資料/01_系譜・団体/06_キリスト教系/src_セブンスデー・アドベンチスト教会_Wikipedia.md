@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_セブンスデー・アドベンチスト教会_Wikipedia"]
 title: "セブンスデー・アドベンチスト教会"
 source: "https://ja.wikipedia.org/wiki/セブンスデー・アドベンチスト教会"
 created_at: "2026-11-15T13:40:59Z"

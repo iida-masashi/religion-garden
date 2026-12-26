@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_mormon_oaks_named_president"]
 title: "Dallin H. Oaks Named 18th President of the Church of Jesus Christ"
 source: "https://newsroom.churchofjesuschrist.org/article/president-oaks-new-first-presidency"
 created_at: "2026-11-26T06:50:39Z"

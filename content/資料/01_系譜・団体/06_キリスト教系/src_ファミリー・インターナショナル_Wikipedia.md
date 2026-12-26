@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_ファミリー・インターナショナル_Wikipedia"]
 title: "ファミリー・インターナショナル"
 source: "http://ja.wikipedia.org/wiki/ファミリー・インターナショナル"
 created_at: "2026-11-15T13:42:27Z"

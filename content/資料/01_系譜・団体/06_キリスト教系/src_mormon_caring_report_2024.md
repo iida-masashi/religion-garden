@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_mormon_caring_report_2024"]
 title: "2024 Report on Caring for Those in Need"
 source: "https://www.churchofjesuschrist.org/study/manual/caring-for-those-in-need-annual-report-2021/04-report2024?lang=eng"
 created_at: "2026-11-26T06:50:34Z"

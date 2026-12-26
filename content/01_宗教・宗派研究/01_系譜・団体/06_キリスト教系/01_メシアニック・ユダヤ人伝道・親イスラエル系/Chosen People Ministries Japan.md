@@ -1,6 +1,6 @@
 ---
 description: "Chosen People Ministries Japan（CPM日本支部）は、2022年に設立されたユダヤ人伝道団体であり、メシアニック・ジューの会衆ではない。"
-aliases: [Chosen People Ministries Japan, CPM日本支部, CPM Japan, Beit Hikari]
+aliases: [Chosen People Ministries Japan, CPM日本支部, CPM Japan, Beit Hikari, "01_宗派・異端研究/01_系譜・団体/06_キリスト教系・異端/01_メシアニック・ユダヤ人伝道・親イスラエル系/Chosen People Ministries Japan"]
 tags: [宗教, 教団, キリスト教, ユダヤ人伝道, メシアニック関連]
 分類: ユダヤ人伝道団体（メシアニック会衆ではない）。米国Chosen People Ministriesの日本支部
 社格_法格: "未確認（日本法人の有無は未確認）"

@@ -1,4 +1,5 @@
 ---
+aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_早稲田奉仕園_公式"]
 title: "公益財団法人 早稲田奉仕園"
 source: "https://www.hoshien.or.jp/"
 created_at: "2026-11-15T13:44:51Z"

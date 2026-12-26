@@ -1,6 +1,6 @@
 ---
 description: "セレマ系の教育・入門機関College of Thelemaと、その一部であるTemple of Thelemaの専門ノート。1973年と1987年にフィリス・セックラーらが創設し、2026年時点で公式サイト刷新と2027年行事告知を確認できる活動中の団体である。"
-aliases: [College of Thelema, Temple of Thelema, C.O.T., T.O.T.]
+aliases: [College of Thelema, Temple of Thelema, C.O.T., T.O.T., "01_宗派・異端研究/01_系譜・団体/18_魔術・オカルト系/02_セレマ・O.T.O.系/College of Thelema・Temple of Thelema"]
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / セレマ／A∴A∴系
 系統: "セレマ／A∴A∴系"
