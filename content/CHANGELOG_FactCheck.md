@@ -11430,3 +11430,9 @@ SEO改善の一環として、専門ノート全件へfrontmatter `description` 
 - 旧公開状態（PR #68時点）と現行ツリーを照合し、フォルダ改名・再編で公開URLが変わったフォルダ108件（01_宗派・異端研究→01_宗教・宗派研究、06_キリスト教系・異端→06_キリスト教系、07_左道・ドラコニック系→07_左道・サタニズム系、資料配下1件を含む）の対応表を作成した。
 - ファイル単位の旧パスalias（PR #73、967件）では仮想生成のフォルダページ旧URLを拾えないため、同期スクリプト `_work/_sync_to_quartz_religion.py` に対応表を埋め込み、同期時に `content/old-folder-redirects.json` を書き出す方式にした。garden側 AliasRedirects emitter が各旧フォルダの index.html（meta refresh、noindex）を生成する。
 - 仮Vault・仮contentで同期スクリプトの実働テスト済み（孤児削除後にJSON108件を書き出し、sanitizeで消えないことを確認）。audit_links は未解決2件（意図的な未作成リンクのみ）・placeholder 6件で増加なし。CHANGELOG分未解決2件は本人決定により無視対象。
+
+### 2026-12-27: フォルダ概要ページ（案D）を主要フォルダへ実装
+
+<!-- vault-entry-id: folder-overview-2026-12-27 -->
+
+フォルダURLを開くと一覧だけが表示されていたため、概要文と表形式一覧を表示する方式（案D）を主要フォルダへ実装した。概要文の正本は `_work/folder_overviews/` に置き（系譜・団体直下15件、横断研究直下3件、テーマ研究直下4件、上位3件の計25件）、同期スクリプト `_work/_sync_to_quartz_religion.py` がサブフォルダ別件数表と収録ノート一覧表（名称・分類・confidence・検証日・要旨）をfrontmatterから生成して `content/<フォルダ>/index.md` を書き出す。件数が120件を超える上位フォルダはサブフォルダ別件数表のみとする。garden側は `folderTable: true` のフォルダページで標準PageListの重複表示を止める。概要文は収録範囲・系統分け・入口リンクのみとし、判定は既存総覧へリンクする。専門ノート件数・カタログ・ポータル・README・Vault MCP索引には数えない。awa・cpgへは移植していない。
