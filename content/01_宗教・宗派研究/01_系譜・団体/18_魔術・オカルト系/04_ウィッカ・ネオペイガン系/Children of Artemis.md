@@ -4,7 +4,7 @@ aliases: [Children of Artemis, Witchfest, "01_宗派・異端研究/01_系譜・
 tags: [魔術, オカルト, 現代団体, 海外団体]
 分類: 魔術・オカルト系 / ウィッカ・フェローシップ／行事
 系統: "ウィッカ・フェローシップ／行事"
-検証日: "2026-12-26"
+検証日: "2026-12-27"
 evidence_type: mixed
 confidence: 2
 group: 18_魔術・オカルト系
@@ -33,15 +33,27 @@ color: "#4A148C"
 
 Witchfest International 2025（2025年11月22日、Kempton Park）と2026年の各地行事一覧を公表している（公式検索抜粋）。活動中と判定する。
 
-## 3. 未確認事項
+## 3. 詳細
+
+| 項目 | 内容 | 水準 |
+|---|---|---|
+| 性格の公式定義 | 公式Aboutは、Children of ArtemisとWitchfestを英国の非営利組織とし、全員ボランティア運営と明記する。年2回のデジタル誌『Witchcraft & Wicca』を発行し、Artemis GatheringとWitchfest Internationalを主催する | 公式本文（convMD保存） |
+| VIP会員 | Witchfest VIPは支援会員制で、年2回のデジタル誌、早期チケット案内、行事・ワークショップの割引、月1回までのメール案内が特典とされる。VIPページは「30年以上ペイガンコミュニティに奉仕してきた」と記すが、会費額は公式ページに明記がなく未確認である | 公式本文（convMD保存、Parallel経由分は原典そのものではない） |
+| 活動 | 行事一覧にはWitchfest Markets（Lewes 2026、Frome 2027等）とWild Witchcraft Conference 2027が並ぶ。Witchfestは公式トップで「24年、2002〜2026年」の歴史書を掲げる | 公式本文（同上） |
+| 日本接点 | 公式ページに日本の支部・窓口の記載なし。未確認 | 未確認 |
+
+
+## 4. 未確認事項
 
 会員数、VIP会費額、本部住所。
 
-## 4. 出典
+## 5. 出典
 
 根拠とエビデンス水準（公式本文／公式検索抜粋／二次資料）は[[src_海外魔術団体B_ウィッカ・ネオペイガン_2026-12-26]]に記録した。取得日は2026-12-26、取得経路はbrowser.searchおよびbrowser.openで、検索抜粋は原典そのものではない。逐語照合は未実施である。
 
-## 5. 関連ノート
+根拠は[[src_ChildrenOfArtemis_公式About_convMD_2026-12-27]]（公式About、convMD保存）、[[src_ChildrenOfArtemis_公式Witchfestトップ_convMD_2026-12-27]]・[[src_ChildrenOfArtemis_公式行事一覧_convMD_2026-12-27]]・[[src_ChildrenOfArtemis_公式VIP会員_convMD_2026-12-27]]（いずれもconvMD保存、Parallel経由分は原典そのものではない）による。取得日は2026-12-27である。
+
+## 6. 関連ノート
 
 - [[現代の魔術団体総覧]]：系統別一覧の入口
 - [[日本の現代魔術・魔女文化]]：日本国内の団体と現代魔女文化
