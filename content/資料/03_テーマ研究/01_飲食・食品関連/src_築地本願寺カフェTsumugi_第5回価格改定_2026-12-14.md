@@ -9,7 +9,7 @@ evidence_flags: "原典URL未記録（未確認）；スタブ候補（1KB未満
 
 # src_築地本願寺カフェTsumugi_第5回価格改定_2026-12-14
 
-- 対象ノート: [[01_宗教・宗派研究/03_テーマ研究/01_飲食・食品関連/01_教団・寺社・施設併設飲食/02_仏教系/築地本願寺カフェ Tsumugi|築地本願寺カフェ Tsumugi]]
+- 対象ノート: 築地本願寺カフェ Tsumugi
 - 対象項目: 価格改定のお知らせ（未取得）・現行価格
 - 原典URL: https://dev.redorbit.com/gourmet/tsukijihonganjikafe-tsumugi-menyuu-96181/
 - 取得日: 2026-12-14
