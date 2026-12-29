@@ -5,7 +5,7 @@ created_at: "2026-12-29"
 evidence_level: "公式ページ本文（convMD抽出）"
 ---
 
-> エビデンス水準: 公式ページ本文（convMD抽出）。原典URL: https://jccjapan.jp/access/。取得日: 2026-12-29。取得経路: convMD。対象ノート: [[JCC Japan]]。
+> エビデンス水準: 公式ページ本文（convMD抽出）。原典URL: https://jccjapan.jp/access/。取得日: 2026-12-29。取得経路: convMD。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/JCC Japan|JCC Japan]]。
 
 
 # Visiting the JCJ

@@ -9,7 +9,7 @@ evidence_flags: "原典URL未記録（未確認）；スタブ候補（1KB未満
 
 # src_BazaarCafe_第5回開店年_2026-12-14
 
-- 対象ノート: [[BazaarCafe（バザールカフェ）]]
+- 対象ノート: [[01_宗教・宗派研究/03_テーマ研究/01_飲食・食品関連/01_教団・寺社・施設併設飲食/03_キリスト教系/BazaarCafe（バザールカフェ）|BazaarCafe（バザールカフェ）]]
 - 対象項目: 開店年（1997年／1998年）
 - 原典URL: https://kyoto-irodoru.city.kyoto.lg.jp/mobile/kamigyo/bazaarcafe.html / https://kwansei.repo.nii.ac.jp/record/26946/files/5.pdf
 - 取得日: 2026-12-14

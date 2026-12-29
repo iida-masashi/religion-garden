@@ -6,7 +6,7 @@ tags: [エビデンス, ユダヤ教・メシアニック関連]
 
 # src_Chabad京都高山_本部・エデリー系_2026-12-25
 
-対象ノート: [[Chabad of Kyoto]]、[[Chabad of Takayama]]
+対象ノート: [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad of Kyoto|Chabad of Kyoto]]、[[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad of Takayama|Chabad of Takayama]]
 
 | 出典 | 原典URL | エビデンス水準 | 確認できた内容 |
 | :--- | :--- | :--- | :--- |

@@ -9,7 +9,7 @@ tags:
 published_at: "2019-09-23"
 ---
 
-> エビデンス水準: convMD取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 convMD。原典URLはfrontmatterのsource欄。画像参照は保存対象外のため除去した。対象ノート: [[クリスタデルフィアン]]
+> エビデンス水準: convMD取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 convMD。原典URLはfrontmatterのsource欄。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/04_米国回復主義・ニューソート系/クリスタデルフィアン|クリスタデルフィアン]]
 
 A highlight of this last year was the first study weekend in the Japanese language, held in Nagoya in November 2018. Studies were led by Brethren Peter Evans (Tokyo), Jonathan Prins (Fukuoka) and Andrew Culver (Simi Hills). The studies were well supported by international brothers and sisters and those locally from Sapporo in the east to Fukuoka in the west. Some translation was provided into English, but the primary purpose was for the local brothers and sisters to hear the Scriptures explained in their own language.
 

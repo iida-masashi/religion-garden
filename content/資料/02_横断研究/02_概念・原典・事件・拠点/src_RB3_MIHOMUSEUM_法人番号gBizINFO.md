@@ -9,7 +9,7 @@ evidence_flags: "原典URL未記録（未確認）"
 
 # src_RB3_MIHOMUSEUM_法人番号gBizINFO
 
-- 対象ノート: [[MIHO MUSEUM]]
+- 対象ノート: [[01_宗教・宗派研究/02_横断研究/02_概念・原典・事件・拠点/04_拠点・施設・聖地/MIHO MUSEUM|MIHO MUSEUM]]
 - 取得日: 2026-11-16（RB3再検証）
 
 ## 出典: gBizINFO（経済産業省）法人情報ページ

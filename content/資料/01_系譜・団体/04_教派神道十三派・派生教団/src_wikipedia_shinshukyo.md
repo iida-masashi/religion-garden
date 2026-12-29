@@ -52,6 +52,6 @@ evidence_flags: "既存evidence_type: primary_source_based"
 ## 関連ノート (Vault内)
 
 - [[src_wikipedia_tenrikyo_bunpa_ichiran]]（天輪王明誠教団が神習教傘下だった経緯の関連史料）
-- [[天輪王明誠教団]]（未作成。ノート化候補、詳細は`project_tenri_vault`メモリ参照）
+- [[01_宗教・宗派研究/01_系譜・団体/01_天理教系/03_分派・独立教団/天輪王明誠教団|天輪王明誠教団]]（未作成。ノート化候補、詳細は`project_tenri_vault`メモリ参照）
 - [[宗教・宗派研究ポータル]]
 

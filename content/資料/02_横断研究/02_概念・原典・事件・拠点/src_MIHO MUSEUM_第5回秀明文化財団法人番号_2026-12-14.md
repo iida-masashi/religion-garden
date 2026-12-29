@@ -9,7 +9,7 @@ evidence_flags: "原典URL未記録（未確認）；スタブ候補（1KB未満
 
 # src_MIHO MUSEUM_第5回秀明文化財団法人番号_2026-12-14
 
-- 対象ノート: [[MIHO MUSEUM]]
+- 対象ノート: [[01_宗教・宗派研究/02_横断研究/02_概念・原典・事件・拠点/04_拠点・施設・聖地/MIHO MUSEUM|MIHO MUSEUM]]
 - 対象項目: 運営法人・公益財団法人秀明文化財団の法人番号
 - 原典URL: https://www.kyodoshiga.jp/file_box/files/page/file_1492_4f30001eda33f52954cb9e1676064c14.pdf
 - 取得日: 2026-12-14

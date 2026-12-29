@@ -10,7 +10,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> エビデンス水準: convMD取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 convMD。原典URLはfrontmatterのsource欄。画像参照は保存対象外のため除去した。対象ノート: [[オプス・デイ日本]]
+> エビデンス水準: convMD取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 convMD。原典URLはfrontmatterのsource欄。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/10_カトリック系・伝統主義系/オプス・デイ日本|オプス・デイ日本]]
 
 > Parallel web_fetch経由（原典ではない）。原典URL: https://opusdei.org/ja-jp/
 

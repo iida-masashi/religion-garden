@@ -9,7 +9,7 @@ evidence_flags: "原典URL未記録（未確認）"
 
 # Chabad Lubavitch of Japan Tokyo 第4回調査エビデンス（2026-12-14）
 
-- 対象ノート: [[Chabad Lubavitch of Japan Tokyo]]
+- 対象ノート: [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad Lubavitch of Japan Tokyo|Chabad Lubavitch of Japan Tokyo]]
 - 判定: 部分解決
 - 取得日: 2026-12-14
 - 取得方法: Parallel MCPとbrowser.searchで照合。

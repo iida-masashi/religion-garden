@@ -13,7 +13,7 @@ evidence_flags: "原典URL未記録（未確認）；スタブ候補（1KB未満
 - 原典URL: https://hamoni.jp/shop/89GBoaSHab62BQe5EtFt
 - 取得日: 2026-12-14
 - 取得方法: Parallel MCP web_search／web_fetch（Parallel経由テキストは原典ではない。原典URLで再確認すること）
-- 反映先: [[クリシュナ意識国際協会]]
+- 反映先: [[01_宗教・宗派研究/01_系譜・団体/11_ヒンドゥー系/クリシュナ意識国際協会|クリシュナ意識国際協会]]
 
 ## 確認内容
 

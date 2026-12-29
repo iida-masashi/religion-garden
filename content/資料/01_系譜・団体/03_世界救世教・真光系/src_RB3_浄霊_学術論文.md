@@ -9,7 +9,7 @@ evidence_flags: "原典URL未記録（未確認）"
 
 # src_RB3_浄霊_学術論文
 
-- 対象ノート: [[浄霊]]
+- 対象ノート: [[01_宗教・宗派研究/01_系譜・団体/03_世界救世教・真光系/04_教理・概念・実践/浄霊|浄霊]]
 - 取得日: 2026-11-16（RB3再検証）
 
 ## 出典: Ichiro Nakamura「Mokichi Okada and Johrei Healing」（学術誌『Ultimate Reality and Meaning』掲載論文）

@@ -48,7 +48,7 @@ evidence_flags: "既存evidence_type: webfetch_summary_unverified"
 ## 関連ノート (Vault内)
 
 - [[src_wikipedia_omoto_full]]
-- [[大本]]
-- [[古神道仙法教]]
+- [[01_宗教・宗派研究/01_系譜・団体/02_大本系/大本|大本]]
+- [[01_宗教・宗派研究/01_系譜・団体/08_神道系/02_古史古伝・古神道系/古神道仙法教|古神道仙法教]]
 - [[宗教・宗派研究ポータル]]
 

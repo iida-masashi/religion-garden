@@ -8,7 +8,7 @@ tags:
 published_at: "2026-01-01"
 ---
 
-> エビデンス水準: convMD取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 convMD。原典URLはfrontmatterのsource欄（ない場合は本文・ノート出典表参照）。画像参照は保存対象外のため除去した。対象ノート: [[Community of Christ日本]]
+> エビデンス水準: convMD取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 convMD。原典URLはfrontmatterのsource欄（ない場合は本文・ノート出典表参照）。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/04_米国回復主義・ニューソート系/Community of Christ日本|Community of Christ日本]]
 
 ### Our Story
 

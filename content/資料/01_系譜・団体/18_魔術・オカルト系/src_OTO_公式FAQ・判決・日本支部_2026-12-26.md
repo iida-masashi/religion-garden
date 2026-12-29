@@ -8,7 +8,7 @@ evidence_type: mixed
 
 # Ordo Templi Orientis 公式FAQ・判決・日本支部 確認記録（2026-12-26）
 
-専門ノート[[Ordo Templi Orientis]]の根拠記録である。逐語照合は公式FAQ本文の範囲で行い、判決と日本支部は検索抜粋水準である。
+専門ノート[[01_宗教・宗派研究/01_系譜・団体/18_魔術・オカルト系/02_セレマ・O.T.O.系/Ordo Templi Orientis|Ordo Templi Orientis]]の根拠記録である。逐語照合は公式FAQ本文の範囲で行い、判決と日本支部は検索抜粋水準である。
 
 ## 1. O.T.O. U.S. Grand Lodge 公式FAQ（本文取得）
 

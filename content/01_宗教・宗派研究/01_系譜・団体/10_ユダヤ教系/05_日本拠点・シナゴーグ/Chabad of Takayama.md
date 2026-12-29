@@ -40,7 +40,7 @@ color: "#283593"
 | **記録** | 2019年開設報道、本部一覧掲載 | 2018〜2025年のセダー開催記録 |
 | **担い手** | ヴァイスフィッシェ夫妻（2019年時点） | エデリー師監督（2018年記録） |
 | **現行活動** | 一時閉鎖の案内が二次転載される | 公式サイトでセダー登録案内を掲載 |
-| **関係先** | ハバッド本部 | [[Chabad House of Japan]] |
+| **関係先** | ハバッド本部 | [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad House of Japan\|Chabad House of Japan]] |
 
 ---
 
@@ -105,12 +105,12 @@ color: "#283593"
 ## 8. 関連教団・関連人物・関連概念
 
 ### 関連教団
-- [[Chabad House of Japan]]（大森。エデリー師系）
-- [[Chabad Lubavitch of Japan Tokyo]]（高輪。本部系）
-- [[Chabad of Kyoto]]（京都）
+- [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad House of Japan|Chabad House of Japan]]（大森。エデリー師系）
+- [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad Lubavitch of Japan Tokyo|Chabad Lubavitch of Japan Tokyo]]（高輪。本部系）
+- [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad of Kyoto|Chabad of Kyoto]]（京都）
 
 ### 関連人物
-- [[ビニョミン・エデリー]]（2018年セダーの監督者）
+- [[01_宗教・宗派研究/02_横断研究/01_人物/10_ユダヤ教系/ビニョミン・エデリー|ビニョミン・エデリー]]（2018年セダーの監督者）
 - ラビ・シャローム・ドゥベル・ヴァイスフィッシェ（本部系、2019年時点）
 
 ### 関連教理・概念
@@ -135,9 +135,9 @@ color: "#283593"
 
 ## 11. 関連ノート (Vault内)
 
-- [[Chabad House of Japan]]
-- [[Chabad Lubavitch of Japan Tokyo]]
-- [[Chabad of Kyoto]]
+- [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad House of Japan|Chabad House of Japan]]
+- [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad Lubavitch of Japan Tokyo|Chabad Lubavitch of Japan Tokyo]]
+- [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad of Kyoto|Chabad of Kyoto]]
 
 ---
 
