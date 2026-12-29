@@ -17,21 +17,21 @@ tags: [宗教, 教団, ユダヤ教, ハバッド・ルバヴィッチ, 正統�
 経典_機関紙: "該当なし（独自経典なし。ユダヤ教のトーラー・タルムード等を用いる）"
 事件_不祥事: false
 出典URL: "https://chabadjapan.org/ja/ ; https://chabadjapan.org/about/ ; https://chabadjapan.org/what-is-chabad-japan-tokyo/ ; https://chabadinfo.com/news/rabbi-edery-appointed-chief-rabbi-of-japan/ ; src_Chabad House of Japan_震災支援公式記録"
-検証日: "2026-11-16"
+検証日: "2026-12-29"
 evidence_type: primary_source_based
 confidence: 3
 group: 10_ユダヤ教系
 color: "#283593"
 ---
 
-# Chabad House of Japan 専門構造分析ノート
+# Chabad House of Japan
 
 > [!summary] 要旨
 > Chabad House of Japan（Chabad of Tokyo Japan）は、ラビ・ビニョミン・エデリーが1999年12月に来日して設立した、ハシディズム・ハバッド・ルバヴィッチ派の思想に基づく東京の拠点である。東京都大田区山王1-25-18に本拠を構え、京都・高山にも関連活動を持つとされる。国際ハバッド本部（ニューヨーク）の公式使節ネットワークに属する港区高輪の[[Chabad Lubavitch of Japan Tokyo]]とは組織上別の、独立した団体である。創設者はイスラエル首席ラビ庁から「日本主席ラビ（Chief Rabbi of Japan）」に任命されたと主張し（団体側の公表）、独自のコーシャ認証機関「Kosher Japan（KJ）」の運営や東日本大震災での支援活動等でも知られる。
 
 ---
 
-## 1. 命題の構造（通説・正統本部 vs 本教団・自説）
+## 1. 位置づけ・比較（通説・正統本部 vs 本教団・自説）
 
 本拠点をめぐる中心的な論点は、「ハバッド・ルバヴィッチの日本拠点」を名乗る団体が2つ併存し、どちらが国際本部の公式な代表かという点にある。Wikipedia「History of the Jews in Japan」は、Chabad-Lubavitchには東京に1つの公式センター（official center）があり、それとは別にラビ・エデリーの率いるハバッドハウスが存在する、という整理をしている。本拠点は公式使節（シュリアッハ）ネットワークの外で独立して運営される一方、「日本で最初のハバッドハウス」であることと「日本主席ラビ」の称号を自団体の正統性の根拠として掲げる。
 
@@ -87,7 +87,7 @@ color: "#283593"
 
 ---
 
-## 5. 教理・儀礼・神観の深層解剖
+## 5. 教理・儀礼・神観
 
 ハシディズム・ハバッド・ルバヴィッチ派の伝統的な教義・実践に基づき、安息日（シャバット）礼拝、ユダヤ教の主要祝祭日（ロシュ・ハシャナ、ヨム・キプール、スッコト等）の礼拝・集会、コーシャ食品の提供・認証活動を中心とする。拠点にはコーシャキッチンがあり、要望に応じた食事提供・ケータリングを行う（公式サイト）。
 
@@ -129,15 +129,22 @@ color: "#283593"
 
 ---
 
-## 9. 史料・一次資料 (convMD)
+## 9. 出典表（保存資料）
 
-- [[src_Chabad House of Japan_公式About]] — 公式サイト「About us」（来日の経緯・1999年12月来日を記載）
-- [[src_Chabad House of Japan_主席ラビ任命報道]] — Chabadinfo「Rabbi Edery Appointed Chief Rabbi of Japan」（団体発表の転載。Kosher Japan設立・主席ラビ任命の主張を含む）
-- [[src_Chabad House of Japan_震災支援公式記録]] — 公式サイトの震災支援記録ページ群
+| 資料 | 水準 | 原典URL | 取得日 | 取得経路 |
+| :--- | :--- | :--- | :--- | :--- |
+| [[src_Chabad House of Japan_公式About]]（公式サイト「About us」（来日の経緯・1999年12月来日を記載） | Webクリップ（取得経路未記録。原典ではない） | https://chabadjapan.org/about/ | 2026-11-15 | 資料MD保存（取得経路未記録） |
+| [[src_Chabad House of Japan_主席ラビ任命報道]]（Chabadinfo「Rabbi Edery Appointed Chief Rabbi of Japan」（団体発表の転載。Kosher Japan設立・主席ラビ任命の主張を含む） | Webクリップ（取得経路未記録。原典ではない） | https://chabadinfo.com/news/rabbi-edery-appointed-chief-rabbi-of-japan/ | 2026-11-15 | 資料MD保存（取得経路未記録） |
+| [[src_Chabad House of Japan_震災支援公式記録]]（公式サイトの震災支援記録ページ群） | 水準・原典URL未記録（要約・所在調査・スタブのいずれかを含む。確定根拠にしない） | 未記録 | 2026-11-16 | 資料MD保存（取得経路未記録） |
+| [[src_ユダヤ教系6ノート_未確認追跡_2026-12-25]]（法人格・法人番号のgBizINFO再照合、コーシャ認証の公表範囲、信者数と徒歩分数の到達範囲） | 未記録 | https://jewishkobeosaka.com/our-services/services/<br>https://www.chabad.org/jewish-centers/2647491/Kobe/Synagogue/Chabad-of-Kansai | 未記録 | 資料MD保存（取得経路未記録） |
+| [[src_Chabad House of Japan_現行確認_2026-12-29]]（2026-12-29現行確認） | 公式ページ本文（convMD抽出） | https://chabadjapan.org/about/ | 2026-12-29 | convMD |
+
 - 公式サイト「What is Chabad Japan/Tokyo」（所在地・電話番号を確認。convMD保存はせず直接閲覧で照合）
-- [[src_ユダヤ教系6ノート_未確認追跡_2026-12-25]] — 法人格・法人番号のgBizINFO再照合、コーシャ認証の公表範囲、信者数と徒歩分数の到達範囲
 
 ---
+
+---
+
 
 ## 10. 参考文献・学術論文
 
@@ -164,13 +171,11 @@ color: "#283593"
 > 4. **高山の活動帰属**: 高山については本拠点系の過越祭セダー（2019年以降、団体ニュースレター）と、公式使節系の拠点開設を伝える報道の双方があり、現行の拠点帰属は未確定。
 > 5. **未確認事項**: 信者数と大森駅からの徒歩分数は未確認である。法人格は一般社団法人Chabad House of Japan、法人番号は3010805001420で、gBizINFOで再照合できた。信者数の現行公式公表はなく、2017年にエデリー師が会衆を数百人と述べた記録があるにとどまる。徒歩分数の公式明記は確認できず、近隣のコーシャジャパン株式会社（山王1-26-27）まで徒歩10分ほどとする報道を本体の値として流用しない。所在地表記も公式サイト内に1-25-18と1-25-21が併存する。
 > 6. **震災支援活動（再検証 2026-11-16 で確認）**: 公式サイトの記録ページ（Tohoku Relief Project／Yakiimo Project／Distribution Centers、2021年公開・2011年の活動記録）で活動詳細を確認した。団体自身の記録であり、第三者報道による傍証は New York Jewish Travel Guide の創設者インタビューの範囲である
-> 8. **エデリーの人物専門ノート**は [[ビニョミン・エデリー]] 参照。
+> 8. **エデリーの人物ノート**は [[ビニョミン・エデリー]] 参照。
 
 - **留保**: Japan Times 2009年9月19日記事「Tokyo rabbi gives unconditionally」が Edery を "chief rabbi at Chabad House in Tokyo" と呼び、2016年12月22日記事が "the chief rabbi of Japan" と呼ぶことを確認し、記事の所在を特定した。ただしこれは呼称の使用例であり、主席ラビ任命そのものの独立裏付けではない（任命の出典は Chabad Info が中心）。→ [[src_Chabad_JapanTimes_Edery記事2026-11-18]]
 
 ---
-
-*※本稿は[[宗教・宗派研究ポータル]]の個別教団分析ノートである。*
 
 ## 確認事項
 
@@ -182,7 +187,6 @@ color: "#283593"
 | Kosher Japanの運営主体・代表・設立 | 公式によりコーシャジャパン株式会社、代表・首席監督ビニョミン・エデリー、1999年創業・2017年設立、所在地大田区山王1-26-27 | 解決 | [[final1000_d_01_10ユダヤ教系_2026-12-14]] |
 | コーシャ認証の範囲・基準 | 日本初のコーシャ認証機関・KJマークを公式が主張し対象例（鰹節・酒・醤油・味噌）は関連公式に記載。審査基準の詳細は未確認 | 部分解決 | [[final1000_d_01_10ユダヤ教系_2026-12-14]] |
 
-## 確認事項
 
 | 項目 | 判定 | 結果 |
 |---|---|---|
@@ -191,8 +195,14 @@ color: "#283593"
 
 根拠: [[retry600_d_00_選定40件判定総覧_2026-12-14]]・[[retry600_d_01_検索記録_2026-12-14]]
 
-## 現行公式案内
+### 現行公式案内
 
 | 対象 | 調査項目 | 確認結果 | 判定 | 出典 |
 |---|---|---|---|---|
 | Chabad House of Japan | 現行公式案内・所在地・アクセス・運営法人・法人番号等 | Chabad Lubavitch of Japan公式は1-5-23 Takanawa, Minato-ku, Tokyo 108-0074、泉岳寺駅徒歩5分。Chabad House of Japanを称する別公式は1-25-18, Sanno, Ota-ku, Tokyo 143-0023（同サイト内に1-25-21表記もあり）。両主張を両論併記し単一本部は未確定 | 部分解決 | [[retry6_2026-12-14_d_現行公式案内確認_31-40]] https://www.chabad.jp/templates/articlecco_cdo/aid/411226/jewish/Access.htm |
+
+### 現行確認（2026-12-29）
+
+| 項目 | 結果 | エビデンス |
+| :--- | :--- | :--- |
+| 現行公式・公的情報 | 公式Aboutは1999年12月にRabbi Binyomin Y. Ederyが派遣された経緯等を記す | [[src_Chabad House of Japan_現行確認_2026-12-29]] |
