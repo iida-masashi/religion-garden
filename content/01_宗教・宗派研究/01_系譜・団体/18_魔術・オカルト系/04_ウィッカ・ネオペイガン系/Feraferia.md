@@ -42,7 +42,7 @@ color: "#4A148C"
 
 ## 4. 学術的評価
 
-Tully（2023年、Journal for the Study of Religion, Nature and Culture 17(4): 434–452、要旨のみ確認、本文は有料未取得）は、Feraferiaが「米国史上2番目のペイガン教会となり、現在も活動中」と記述する。「2番目」は定義に依存するため、出典付きで「とされる」と書く。
+Tully（2023年、Journal for the Study of Religion, Nature and Culture 17(4): 434–452、要旨のみ確認、本文は有料未取得）は、Feraferiaが「米国史上2番目のペイガン教会となり、現在も活動中」と記述する。「2番目」は定義に依存するため、出典付きで「とされる」と書く。 [[src_Feraferia_Tully論文要旨抜粋_2026-12-31]]（要旨のみ。本文は有料未取得）
 
 ## 5. 出典表
 
