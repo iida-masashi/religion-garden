@@ -7,7 +7,7 @@ tags:
   - "general"
 published_at: "2018-11-01"
 ---
-> 取得記録：原典URL https://encyclopedia.ushmm.org/content/en/article/refugees／取得日 2026-12-27／取得経路 convMD／水準 米国ホロコースト記念博物館百科原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://encyclopedia.ushmm.org/content/en/article/refugees／取得日 2026-12-27／取得経路 保存ツール／水準 米国ホロコースト記念博物館百科原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 

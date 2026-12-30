@@ -11,9 +11,9 @@ published_at: "1999-02-22"
 > [!info] エビデンス情報
 > - 原典URL: https://gedsh.bethmardutho.org/Turfan-Syriac-texts-from.html
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術百科項目原文HTML（GEDSH）。ユダヤ人とキリスト教徒の対話断片への言及を含む
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 German excavations (1904–7), conducted near Bulayıq, north of Turfan, brought to light numerous fragmentary mss. evidently from the library of an E.-Syr. monastery. These texts are in several different languages and are often bilingual. At present there is no published catalogue of them all, though a project based in the School of Oriental and African Studies, London, plans to produce one.

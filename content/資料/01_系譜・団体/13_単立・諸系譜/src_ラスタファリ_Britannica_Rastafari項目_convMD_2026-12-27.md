@@ -7,13 +7,13 @@ tags:
   - "parallel"
 published_at: "1998-07-20"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス記録：原典URL https://www.britannica.com/topic/Rastafari ／取得日 2026-12-27 ／取得経路 convMD（--evidence-theme指定） ／エビデンス水準 二次資料（事典項目）。convMD直接取得は403のためParallel web_fetch経由テキスト ／convMD取得テキストであり原典そのものではない。
+> エビデンス記録：原典URL https://www.britannica.com/topic/Rastafari ／取得日 2026-12-27 ／取得経路 保存ツール（--evidence-theme指定） ／エビデンス水準 二次資料（事典項目）。保存ツール直接取得は403のためWeb取得サービス経由テキスト ／保存ツールで取得テキストであり原典そのものではない。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/Rastafari
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/Rastafari
 
 [Rastafari](https://www.britannica.com/topic/Rastafari)
 

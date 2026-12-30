@@ -6,17 +6,17 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 > [!note] エビデンス情報
 > - 原典URL: https://zenodo.org/records/12575061/files/Judean-Yehudite%20Colony%20at%20Elephantine%20(Persian%20period).pdf?download=1
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: 二次資料（Database of Religious History項目。convMDのParallelフォールバック経由）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール
+> - エビデンス水準: 二次資料（Database of Religious History項目。保存ツールのWeb取得サービスフォールバック経由）
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://zenodo.org/records/12575061/files/Judean-Yehudite%20Colony%20at%20Elephantine%20(Persian%20period).pdf?download=1
+> Web取得サービス経由（原典ではない）。原典URL: https://zenodo.org/records/12575061/files/Judean-Yehudite%20Colony%20at%20Elephantine%20(Persian%20period).pdf?download=1
 
 Poll: Religious Group (v6) Published on: 14 January 2022
 

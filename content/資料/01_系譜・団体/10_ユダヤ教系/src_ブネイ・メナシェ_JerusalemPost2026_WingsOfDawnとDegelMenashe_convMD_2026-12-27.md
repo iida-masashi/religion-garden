@@ -9,7 +9,7 @@ author: "BATSHEVA SHULMAN"
 published_at: "2026-01-31"
 ---
 
-> 取得記録：原典URL https://www.jpost.com/onlybody/article/885015／取得日 2026-12-27／取得経路 convMD／水準 報道記事原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.jpost.com/onlybody/article/885015／取得日 2026-12-27／取得経路 保存ツール／水準 報道記事原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 The State of Israel has launched a major government-led initiative to complete the aliyah and family reunification of the [Bnei Menashe community](https://www.jpost.com/aliyah/article-874914), marking a shift from privately run efforts to full state responsibility.
 

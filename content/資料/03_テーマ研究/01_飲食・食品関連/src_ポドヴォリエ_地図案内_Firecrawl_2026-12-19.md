@@ -1,9 +1,9 @@
 ---
-title: "ロシア正教会駐日ポドヴォリエ 地図・案内（Firecrawl取得）"
+title: "ロシア正教会駐日ポドヴォリエ 地図・案内（Web取得サービス取得）"
 source_url: "http://www.sam.hi-ho.ne.jp/podvorie/general/jp/map.htm"
-retrieved_via: "Firecrawl scrape (api.firecrawl.dev/v2/scrape)"
+retrieved_via: "Web取得サービス scrape (api.firecrawl.dev/v2/scrape)"
 retrieved_at: "2026-12-19"
-note: "Firecrawl経由のテキストは原典ではない。原典URLは source_url を参照。"
+note: "Web取得サービス経由のテキストは原典ではない。原典URLは source_url を参照。"
 firecrawl_http_status: 200
 page_status_code: 200
 credits_used: 1
@@ -16,7 +16,7 @@ evidence_level: "経由取得テキスト（原典ではない。取得経路は
 # ロシア正教会駐日ポドヴォリエ 地図・案内
 
 - 原典URL: http://www.sam.hi-ho.ne.jp/podvorie/general/jp/map.htm
-- 取得経路: Firecrawl経由（2026-12-19、再調査第2弾）
+- 取得経路: Web取得サービス経由（2026-12-19、再調査第2弾）
 
 ---
 

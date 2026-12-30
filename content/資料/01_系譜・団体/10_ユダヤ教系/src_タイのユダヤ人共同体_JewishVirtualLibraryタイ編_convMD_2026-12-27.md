@@ -1,8 +1,8 @@
 > 原典URL: https://jewishvirtuallibrary.org/thailand-virtual-jewish-history-tour
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック経由を含む）
+> 取得経路: 保存ツール（Web取得サービスフォールバック経由を含む）
 > 水準: 二次資料本文（JVL。同一頁内に約200と700-1,000が併存）
-> 注: convMD取得テキストであり原典そのものではない。ローカル画像参照は除去した。
+> 注: 保存ツールで取得テキストであり原典そのものではない。ローカル画像参照は除去した。
 
 ---
 

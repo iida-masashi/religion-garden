@@ -1,15 +1,15 @@
 ---
-title: "src_初期ユダヤ教残存_エレファンティネ_ReligionDatabase_Smith_convMD_2026-12-27"
+title: "src_初期ユダヤ教残存_エレファンティネ_ReligionDatabase_Smith_保存ツール_2026-12-27"
 source_url: "https://zenodo.org/records/12575061/files/Judean-Yehudite%20Colony%20at%20Elephantine%20(Persian%20period).pdf?download=1"
 取得日: "2026-12-27"
-取得経路: "convMD内部Parallel経由（直接取得は403）"
+取得経路: "保存ツール内部Web取得サービス経由（直接取得は403）"
 水準: "研究データベース項目本文（UCLA Julianna Smith、Database of Religious History）"
 ---
 
 > [!note] エビデンス記録
 > 原典URL: https://zenodo.org/records/12575061/files/Judean-Yehudite%20Colony%20at%20Elephantine%20(Persian%20period).pdf?download=1
-> 取得日: 2026-12-27／取得経路: convMD内部Parallel経由（直接取得は403）／水準: 研究データベース項目本文（UCLA Julianna Smith、Database of Religious History）
-> convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール内部Web取得サービス経由（直接取得は403）／水準: 研究データベース項目本文（UCLA Julianna Smith、Database of Religious History）
+> 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Judean/Yehudite Colony at Elephantine (Persian period)"
@@ -22,7 +22,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://zenodo.org/records/12575061/files/Judean-Yehudite%20Colony%20at%20Elephantine%20(Persian%20period).pdf?download=1
+> Web取得サービス経由（原典ではない）。原典URL: https://zenodo.org/records/12575061/files/Judean-Yehudite%20Colony%20at%20Elephantine%20(Persian%20period).pdf?download=1
 
 Poll: Religious Group (v6) Published on: 14 January 2022
 

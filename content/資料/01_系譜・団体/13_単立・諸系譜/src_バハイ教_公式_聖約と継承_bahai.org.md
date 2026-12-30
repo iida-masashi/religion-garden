@@ -8,7 +8,7 @@ tags:
 published_at: "2026-01-01"
 ---
 
-> エビデンス水準: 公式（bahai.org）Webページ本文のconvMD抽出。原典ではない。取得日: 2026-12-20。取得経路: convMD（Parallelフォールバックの場合は本文frontmatter参照）。原典URLはfrontmatterのsource参照。
+> エビデンス水準: 公式（bahai.org）Webページ本文の保存ツールで抽出。原典ではない。取得日: 2026-12-20。取得経路: 保存ツール（Web取得サービスフォールバックの場合は本文冒頭記録参照）。原典URLは冒頭記録の原典URL参照。
 
 
 

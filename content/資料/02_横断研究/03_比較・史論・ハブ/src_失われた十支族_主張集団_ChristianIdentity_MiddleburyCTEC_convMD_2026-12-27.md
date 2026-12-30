@@ -2,15 +2,15 @@
 evidence_header: "失われた十支族・主張集団と思想系譜"
 原典URL: "https://www.middlebury.edu/institute/academics/centers-initiatives/ctec/ctec-publications/christian-identitys-new-role-extreme-right"
 取得日: "2026-12-27"
-取得経路: "convMD（直接取得、失敗時はParallel web_fetchフォールバック）"
+取得経路: "保存ツール（直接取得、失敗時はWeb取得サービスフォールバック）"
 水準: "研究機関論考（Middlebury CTEC、Barkun引用）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://www.middlebury.edu/institute/academics/centers-initiatives/ctec/ctec-publications/christian-identitys-new-role-extreme-right
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 研究機関論考（Middlebury CTEC、Barkun引用）
 
 ---

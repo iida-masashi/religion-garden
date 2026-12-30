@@ -9,7 +9,7 @@ author: "Marc Haber; Joyce Nassar; Mohamed A Almarri; Tina Saupe; Lehti Saag; Sa
 published_at: "2020-05-28"
 ---
 
-> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC7332655/／取得日 2026-12-27／取得経路 convMD（PMC直接取得）／水準 査読付き学術論文原文（PMC公開版）のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC7332655/／取得日 2026-12-27／取得経路 保存ツール（PMC直接取得）／水準 査読付き学術論文原文（PMC公開版）の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ## Abstract
 

@@ -1,10 +1,10 @@
-# エビデンス: src_ユダヤ教宗派_正統派概説_EncyclopediaCom_convMD_2026-12-27.md
+# エビデンス: src_ユダヤ教宗派_正統派概説_EncyclopediaCom_保存ツール_2026-12-27.md
 
 - 原典URL: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/judaism-orthodox-judaism
 - 取得日: 2026-12-27
-- 取得経路: convMD
+- 取得経路: 保存ツール
 - 水準: 二次資料（Encyclopedia.com掲載の事典項目）
-- 注記: convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+- 注記: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 

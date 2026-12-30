@@ -8,7 +8,7 @@ tags:
 published_at: "2024-05-16"
 ---
 
-> エビデンス水準: 公式観光案内本文（convMD抽出。掲載日が古く現行性は要留保）。原典URL: https://www.feel-kobe.jp/column/kitano-nihonkanzerotabi/ ／ 取得日: 2026-12-27 ／ 取得経路: convMD（~/workspace/convMD、no_proxy設定）でMD化。convMD抽出テキストは原典そのものではない。画像ファイルは保持していない（本文中の画像参照は未解決）。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
+> エビデンス水準: 公式観光案内本文（保存ツールで抽出。掲載日が古く現行性は要留保）。原典URL: https://www.feel-kobe.jp/column/kitano-nihonkanzerotabi/ ／ 取得日: 2026-12-27 ／ 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定）でMD化。保存ツールで抽出テキストは原典そのものではない。画像ファイルは保持していない（本文中の画像参照は未解決）。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
 
 
 2021.03.24

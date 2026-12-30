@@ -2,13 +2,13 @@
 evidence_for: 失われた十支族（アマル2005年判定）
 original_url: "https://www.shavei.org/blog/2005/03/31/rabbinate-recognizes-bnei-menashe-as-descendants-of-israel/"
 retrieved: "2026-12-27"
-route: "convMD（一般Web抽出、HTTP 200）"
+route: "保存ツール（一般Web抽出、HTTP 200）"
 level: "Shavei Israel公式サイト掲載の2005-03-31付発表原文（当事者団体の発表）。シュロモ・アマルの判定書簡・responsa原文そのものではない。判定文書原文は未取得のまま"
 ---
 
 > [!note] エビデンス水準
 > 原典URL: https://www.shavei.org/blog/2005/03/31/rabbinate-recognizes-bnei-menashe-as-descendants-of-israel/
-> 取得日: 2026-12-27／取得経路: convMD（一般Web抽出）／水準: Shavei Israel公式の発表原文（2005-03-31公開、2016-03-09更新表示）。前日（2005-03-30）の会合でアマルがブネイ・メナシェを「descendants of Israel」と正式に認めたと発表し、ビルンボイム師の発言を引用するが、アマル署名の判定文書・書簡の転載ではない。Haaretz 2015（内務省文書に基づきハラハー上の「ゼラ・イスラエル」ではないと判定したとし、アマル本人が確認したと報道）との両論併記を維持する。本ファイルはconvMD取得テキストであり原典そのものではない。
+> 取得日: 2026-12-27／取得経路: 保存ツール（一般Web抽出）／水準: Shavei Israel公式の発表原文（2005-03-31公開、2016-03-09更新表示）。前日（2005-03-30）の会合でアマルがブネイ・メナシェを「descendants of Israel」と正式に認めたと発表し、ビルンボイム師の発言を引用するが、アマル署名の判定文書・書簡の転載ではない。Haaretz 2015（内務省文書に基づきハラハー上の「ゼラ・イスラエル」ではないと判定したとし、アマル本人が確認したと報道）との両論併記を維持する。本ファイルは保存ツールで取得テキストであり原典そのものではない。
 
 ---
 title: "Rabbinate Recognizes Bnei Menashe as \"Descendants of Israel\""

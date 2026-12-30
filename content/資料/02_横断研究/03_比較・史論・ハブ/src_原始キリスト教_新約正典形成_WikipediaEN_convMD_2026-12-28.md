@@ -10,9 +10,9 @@ tags:
 > [!info] エビデンス情報
 > - 原典URL: https://en.wikipedia.org/wiki/Development_of_the_New_Testament_canon
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 百科事典項目（Wikipedia英語版、二次）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 For the Jewish canon, see [Development of the Hebrew Bible canon](https://en.wikipedia.org/wiki/Development_of_the_Hebrew_Bible_canon "Development of the Hebrew Bible canon"). For the Old Testament canon, see [Development of the Old Testament canon](https://en.wikipedia.org/wiki/Development_of_the_Old_Testament_canon "Development of the Old Testament canon").

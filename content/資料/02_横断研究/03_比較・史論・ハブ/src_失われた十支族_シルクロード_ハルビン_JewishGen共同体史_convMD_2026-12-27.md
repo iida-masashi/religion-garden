@@ -8,7 +8,7 @@ tags:
 published_at: "2007-01-01"
 ---
 
-> 取得記録：原典URL https://kehilalinks.jewishgen.org/harbin/brief_history.htm／取得日 2026-12-27／取得経路 convMD／水準 民間系譜研究サイト解説（補助）原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://kehilalinks.jewishgen.org/harbin/brief_history.htm／取得日 2026-12-27／取得経路 保存ツール／水準 民間系譜研究サイト解説（補助）原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 |  | Harbin, Heilongjiang PROVINCE, China | 
 

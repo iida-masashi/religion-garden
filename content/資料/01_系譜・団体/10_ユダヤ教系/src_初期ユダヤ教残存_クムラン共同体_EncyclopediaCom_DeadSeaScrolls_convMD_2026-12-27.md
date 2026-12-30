@@ -1,15 +1,15 @@
 ---
-title: "src_初期ユダヤ教残存_クムラン共同体_EncyclopediaCom_DeadSeaScrolls_convMD_2026-12-27"
+title: "src_初期ユダヤ教残存_クムラン共同体_EncyclopediaCom_DeadSeaScrolls_保存ツール_2026-12-27"
 source_url: "https://www.encyclopedia.com/arts/culture-magazines/dead-sea-scrolls-qumran"
 取得日: "2026-12-27"
-取得経路: "convMD直接取得"
+取得経路: "保存ツール直接取得"
 水準: "事典・解説本文"
 ---
 
 > [!note] エビデンス記録
 > 原典URL: https://www.encyclopedia.com/arts/culture-magazines/dead-sea-scrolls-qumran
-> 取得日: 2026-12-27／取得経路: convMD直接取得／水準: 事典・解説本文
-> convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール直接取得／水準: 事典・解説本文
+> 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "The Dead Sea Scrolls from Qumran"

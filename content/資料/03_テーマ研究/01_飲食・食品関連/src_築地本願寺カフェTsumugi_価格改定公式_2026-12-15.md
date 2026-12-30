@@ -6,7 +6,7 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 evidence_level: "Webクリップ（取得経路未記録。原典ではない）"
 evidence_flags: "「公式」はファイル名由来の表示で実体未照合。source欄URLで確認すること"
 ---
@@ -14,7 +14,7 @@ evidence_flags: "「公式」はファイル名由来の表示で実体未照合
 <!-- evidence-level-2026-12-20 -->
 > エビデンス水準: Webクリップ（取得経路未記録。原典ではない）。 注意: 「公式」はファイル名由来の表示で実体未照合。source欄URLで確認すること。（2026-12-20点検。読み方は [[00_資料の読み方_エビデンス水準]] 参照）
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://tsukijihongwanji.jp/news/10873/
+> Web取得サービス経由（原典ではない）。原典URL: https://tsukijihongwanji.jp/news/10873/
 
 [築地本願寺](https://tsukijihongwanji.jp/)
 
@@ -238,4 +238,4 @@ evidence_flags: "「公式」はファイル名由来の表示で実体未照合
     + [オンライン法要（読経）申込み](https://tsukijihongwanji.jp/seat/)
     + [築地本願寺永代経](https://tsukijihong
 
-取得方法: convMD。直接取得はHTTP 503のためParallel web_fetchフォールバック経由（原典ではない）。原典URLは冒頭source参照。取得日2026-12-15。
+取得方法: 保存ツール。直接取得はHTTP 503のためWeb取得サービスフォールバック経由（原典ではない）。原典URLは冒頭source参照。取得日2026-12-15。

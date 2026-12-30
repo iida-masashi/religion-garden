@@ -2,8 +2,8 @@
 
 - 原典URL: http://halalplacesseoul.com/en/places/baraka-cafe-itaewon
 - 取得日: 2026-12-29
-- 取得経路: convMD（~/workspace/convMD、no_proxy指定、--output-dir経由で保存後に本ファイル名へ配置。画像リンクは未保存のため除去）
-- エビデンス水準: 二次ガイド・原文抽出（convMD）。運営主体は未確認
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy指定、--output-dir経由で保存後に本ファイル名へ配置。画像リンクは未保存のため除去）
+- エビデンス水準: 二次ガイド・原文抽出（保存ツール）。運営主体は未確認
 - 韓国語原文（要点）: 1F, Mosque Annex, 39 Usadan-ro 10-gil. Daily 10:00-20:00. Coffee, tea, cakes inside Seoul Central Mosque annex.
 - 日本語訳（要点）: ソウル中央聖院別館1階のカフェ、毎日10-20時と案内。運営主体（KMF直営か入居業者か）はこの資料では未確認。
 

@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> 取得記録：原典URL https://en.wikipedia.org/wiki/British_Israelism／取得日 2026-12-28／取得経路 convMD／水準 二次資料（Wikipedia英語版）。スキタイ経由説と学術的評価の概観。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://en.wikipedia.org/wiki/British_Israelism／取得日 2026-12-28／取得経路 保存ツール／水準 二次資料（Wikipedia英語版）。スキタイ経由説と学術的評価の概観。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 Pseudohistorical belief

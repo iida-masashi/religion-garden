@@ -11,9 +11,9 @@ quality_score: 100
 > [!info] エビデンス情報
 > - 原典URL: https://media.getty.edu/Text/29668e47-908e-582d-af9e-b25f97c1e4b7.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Getty PDF抽出）
+> - 取得経路: 保存ツール（Getty PDF抽出）
 > - 水準: 講演・対談録PDF抽出テキスト。普及水準の要約であり原著の代替ではない
-> - 注意: convMD／経由抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツール／経由抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 # Art + Ideas Podcast Transcript
 

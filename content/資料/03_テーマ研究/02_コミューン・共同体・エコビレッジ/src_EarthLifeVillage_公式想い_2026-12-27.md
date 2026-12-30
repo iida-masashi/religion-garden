@@ -1,5 +1,5 @@
 ---
-description: "src_EarthLifeVillage_公式想い_2026-12-27 の保存エビデンス。原典URL https://www.earth-life-village.com/our_thoughts.html を2026-12-27にconvMDで取得したテキストであり、原典そのものではない。水準：公式原文（convMD取得テキスト）。"
+description: "src_EarthLifeVillage_公式想い_2026-12-27 の保存エビデンス。原典URL https://www.earth-life-village.com/our_thoughts.html を2026-12-27に保存ツールで取得したテキストであり、原典そのものではない。水準：公式原文（保存ツールで取得テキスト）。"
 group: 資料
 color: "#757575"
 ---
@@ -10,8 +10,8 @@ color: "#757575"
 | :--- | :--- |
 | 原典URL | https://www.earth-life-village.com/our_thoughts.html |
 | 取得日 | 2026-12-27 |
-| 取得経路 | convMD（経由テキストであり原典そのものではない） |
-| 水準 | 公式原文（convMD取得テキスト） |
+| 取得経路 | 保存ツール（経由テキストであり原典そのものではない） |
+| 水準 | 公式原文（保存ツールで取得テキスト） |
 
 ---
 

@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> 取得記録：原典URL https://en.wikipedia.org/wiki/Pakistani_Jews／取得日 2026-12-27／取得経路 convMD／水準 百科事典項目原文のconvMD取得テキスト（補助。国勢・人口数値の出典分離用）。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://en.wikipedia.org/wiki/Pakistani_Jews／取得日 2026-12-27／取得経路 保存ツール／水準 百科事典項目原文の保存ツールで取得テキスト（補助。国勢・人口数値の出典分離用）。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 "Pakistani Jews" redirects here. Not to be confused with [Pakistani Jews in Israel](https://en.wikipedia.org/wiki/Pakistani_Jews_in_Israel "Pakistani Jews in Israel").

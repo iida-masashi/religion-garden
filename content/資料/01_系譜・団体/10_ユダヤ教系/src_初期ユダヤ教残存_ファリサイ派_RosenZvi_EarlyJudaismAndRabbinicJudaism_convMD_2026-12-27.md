@@ -1,15 +1,15 @@
 ---
-title: "src_初期ユダヤ教残存_ファリサイ派_RosenZvi_EarlyJudaismAndRabbinicJudaism_convMD_2026-12-27"
+title: "src_初期ユダヤ教残存_ファリサイ派_RosenZvi_EarlyJudaismAndRabbinicJudaism_保存ツール_2026-12-27"
 source_url: "http://noahbickart.fastmail.fm.user.fm/Academic%20Papers/_ISHAY%20ROSEN-ZVI/Early_Judaism_And_Rabbinic_Judaism.pdf"
 取得日: "2026-12-27"
-取得経路: "convMD直接取得（PDF変換）"
-水準: "学術章PDF本文のconvMD取得テキスト（Ishay Rosen-Zvi、SBL Press 2020、著者配布e-offprint）"
+取得経路: "保存ツール直接取得（PDF変換）"
+水準: "学術章PDF本文の保存ツールで取得テキスト（Ishay Rosen-Zvi、SBL Press 2020、著者配布e-offprint）"
 ---
 
 > [!note] エビデンス記録
 > 原典URL: http://noahbickart.fastmail.fm.user.fm/Academic%20Papers/_ISHAY%20ROSEN-ZVI/Early_Judaism_And_Rabbinic_Judaism.pdf
-> 取得日: 2026-12-27／取得経路: convMD直接取得（PDF変換）／水準: 学術章PDF本文のconvMD取得テキスト（Ishay Rosen-Zvi、SBL Press 2020、著者配布e-offprint）
-> convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール直接取得（PDF変換）／水準: 学術章PDF本文の保存ツールで取得テキスト（Ishay Rosen-Zvi、SBL Press 2020、著者配布e-offprint）
+> 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Early_Judaism_And_Rabbinic_Judaism.pdf"

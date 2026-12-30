@@ -8,7 +8,7 @@ tags:
 published_at: "2026-01-01"
 ---
 
-> エビデンス水準: ドメイン取得結果（無関係コンテンツ、convMD取得）。原典URL: https://chanasplace.com/。取得日: 2026-12-29。取得経路: convMD。画像は保存対象外のため省略した箇所がある。
+> エビデンス水準: ドメイン取得結果（無関係コンテンツ、保存ツールで取得）。原典URL: https://chanasplace.com/。取得日: 2026-12-29。取得経路: 保存ツール。画像は保存対象外のため省略した箇所がある。
 
 ### Money gambling apps android
 

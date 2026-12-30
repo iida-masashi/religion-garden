@@ -2,14 +2,14 @@
 evidence_for: 失われた十支族（イスラエル側の調査・制度）
 original_url: "https://cris.huji.ac.il/en/publications/beyond-the-sambatyon-the-myth-of-the-ten-lost-tribes/"
 retrieved: "2026-12-27"
-route: "convMD（直接取得切断のためParallel web_fetchフォールバック）"
+route: "保存ツール（直接取得切断のためWeb取得サービスフォールバック）"
 level: "大学研究情報システムの書誌スタブ。論文本文ではない"
 ---
 
 > [!note] エビデンス水準
 > 原典URL: https://cris.huji.ac.il/en/publications/beyond-the-sambatyon-the-myth-of-the-ten-lost-tribes/
-> 取得日: 2026-12-27／取得経路: convMD（直接取得切断のためParallel web_fetchフォールバック）／水準: 大学研究情報システムの書誌スタブ。論文本文ではない。
-> 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール（直接取得切断のためWeb取得サービスフォールバック）／水準: 大学研究情報システムの書誌スタブ。論文本文ではない。
+> 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "\n        Beyond the Sambatyon: the myth of the ten lost tribes\n      -  The Hebrew University of Jerusalem"
@@ -22,7 +22,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://cris.huji.ac.il/en/publications/beyond-the-sambatyon-the-myth-of-the-ten-lost-tribes/
+> Web取得サービス経由（原典ではない）。原典URL: https://cris.huji.ac.il/en/publications/beyond-the-sambatyon-the-myth-of-the-ten-lost-tribes/
 
 [The Hebrew University of Jerusalem Home The Hebrew University of Jerusalem Logo](https://cris.huji.ac.il/en/)
 

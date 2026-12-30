@@ -10,9 +10,9 @@ published_at: "1995-01-01"
 > [!info] エビデンス情報
 > - 原典URL: https://www2.tiu.ac.jp/~bduell/ASJ/5-95_spec_lecture_summary.html
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 講演要旨HTML（Erik Zürcher、Asiatic Society of Japan）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 ## Summary of the May 25 Special Lecture

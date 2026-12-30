@@ -8,7 +8,7 @@ tags:
 published_at: "2024-11-01"
 ---
 
-> 取得記録：原典URL https://www.jewishwikipedia.info/losttribes_myth.html／取得日 2026-12-28／取得経路 convMD／水準 二次概説（サイト運営主体・典拠は要確認）。サンバティオン伝承の概観用。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.jewishwikipedia.info/losttribes_myth.html／取得日 2026-12-28／取得経路 保存ツール／水準 二次概説（サイト運営主体・典拠は要確認）。サンバティオン伝承の概観用。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 JewishWikipedia.info

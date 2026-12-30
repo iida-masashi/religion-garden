@@ -11,9 +11,9 @@ quality_score: 100
 > [!info] エビデンス情報
 > - 原典URL: https://ciw.anu.edu.au/sites/default/files/2023-11/Morrison59.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 講演録（Donald Daniel Leslie, 第59回George Ernest Morrison Lecture, 1998年、ANU）。ユダヤ人・ムスリム屠殺禁止令の引用を含む
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 The Fifty-ninth George Ernest Morrison Lecture in Ethnology 1998
 

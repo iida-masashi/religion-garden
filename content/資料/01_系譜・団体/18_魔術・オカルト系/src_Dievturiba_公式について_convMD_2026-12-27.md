@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 一次資料（convMD保存）。原典URLはfrontmatterのsource、取得日2026-12-27、取得経路convMD。画像参照は保存対象外のため除去した。Parallel経由分は本文中の明記に従い原典そのものではない。
+> 一次資料（保存済み）。原典URLは冒頭記録の原典URL、取得日2026-12-27、取得経路保存ツール。画像参照は保存対象外のため除去した。Web取得サービス経由分は本文中の明記に従い原典そのものではない。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://dievturi.lv/app/en/about/dievturiba
+> Web取得サービス経由（原典ではない）。原典URL: https://dievturi.lv/app/en/about/dievturiba
 
 Latviski English 日本語
 

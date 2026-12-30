@@ -9,7 +9,7 @@ author: "Encyclopaedia Judaica Artzi; Pinhas"
 published_at: "2018-05-08"
 ---
 
-> 取得記録：原典URL https://www.encyclopedia.com/philosophy-and-religion/bible/biblical-proper-names/gozan／取得日 2026-12-27／取得経路 convMD（Parallelフォールバック経由のものはfrontmatterに明記）／水準 百科事典項目（Encyclopaedia Judaica由来）本文のconvMD取得テキスト。補助水準。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://www.encyclopedia.com/philosophy-and-religion/bible/biblical-proper-names/gozan／取得日 2026-12-27／取得経路 保存ツール（Web取得サービスフォールバック経由のものは冒頭記録に明記）／水準 百科事典項目（Encyclopaedia Judaica由来）本文の保存ツールで取得テキスト。補助水準。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # Gozan

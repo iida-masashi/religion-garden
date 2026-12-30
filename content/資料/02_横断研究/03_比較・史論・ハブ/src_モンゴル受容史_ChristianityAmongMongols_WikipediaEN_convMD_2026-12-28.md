@@ -10,9 +10,9 @@ tags:
 > [!info] エビデンス情報
 > - 原典URL: https://en.wikipedia.org/wiki/Christianity_among_the_Mongols
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 百科事典二次資料。事実の確定には使わず、人物・部族の所在確認用
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 For Christianity in the modern era, see [Christianity in Mongolia](https://en.wikipedia.org/wiki/Christianity_in_Mongolia "Christianity in Mongolia").
 

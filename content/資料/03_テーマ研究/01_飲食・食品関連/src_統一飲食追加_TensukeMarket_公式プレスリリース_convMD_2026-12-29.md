@@ -2,13 +2,13 @@
 title: "src_統一飲食追加_TensukeMarket_公式プレスリリース"
 source: "https://www.tensuke.com/post/press-release-tensuke-market-opens-grocery-online-shopping-with-tensukejapan-com"
 取得日: "2026-12-29"
-取得経路: "convMD（no_proxy指定、~/workspace/convMD）"
+取得経路: "保存ツール（no_proxy指定、~/workspace/保存ツール）"
 エビデンス水準: "公式プレスリリース（2017）原文抽出"
-注記: "convMD抽出本文。画像ファイルは資料フォルダへ複写していない。検索抜粋ではなく保存本文の範囲で引用すること。"
+注記: "保存ツールで抽出本文。画像ファイルは資料フォルダへ複写していない。検索抜粋ではなく保存本文の範囲で引用すること。"
 ---
 
 > 原典URL: https://www.tensuke.com/post/press-release-tensuke-market-opens-grocery-online-shopping-with-tensukejapan-com
-> 取得日: 2026-12-29 / 取得経路: convMD / エビデンス水準: 公式プレスリリース（2017）原文抽出
+> 取得日: 2026-12-29 / 取得経路: 保存ツール / エビデンス水準: 公式プレスリリース（2017）原文抽出
 
 ---
 title: "PRESS RELEASE: Tensuke Market Opens Grocery Online Shopping with TensukeJapan.com"

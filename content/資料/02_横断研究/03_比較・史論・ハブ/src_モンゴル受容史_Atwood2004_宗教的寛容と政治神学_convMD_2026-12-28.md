@@ -11,9 +11,9 @@ quality_score: 100
 > [!info] エビデンス情報
 > - 原典URL: https://scholarworks.iu.edu/dspace/bitstream/handle/2022/15159/Validation%20by%20Holiness%20or%20Sovereignty%281%29.docx?sequence=1&isAllowed=y
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術論文原稿（International History Review 26-2, 2004, pp.237-256 の著者原稿DOCX）。Indiana University ScholarWorks経由
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 Validation by Holiness or Sovereignty: Religious Toleration as Political Theology in the Mongol World Empire of the Thirteenth Century[^1]
 

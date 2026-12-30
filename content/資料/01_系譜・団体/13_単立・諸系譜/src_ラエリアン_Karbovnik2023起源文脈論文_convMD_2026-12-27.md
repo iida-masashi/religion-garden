@@ -1,7 +1,7 @@
 > 原典URL: https://journals.openedition.org/rhc/7586
 > 取得日: 2026-12-27
-> 取得経路: convMD（Anubis遮断のためParallel web_fetchフォールバック）
-> エビデンス水準: 学術論文（Damien Karbovnik, Revue d'histoire culturelle 7, 2023, DOI 10.4000/rhc.7586）のParallel経由テキスト。原典そのものではない。
+> 取得経路: 保存ツール（Anubis遮断のためWeb取得サービスフォールバック）
+> エビデンス水準: 学術論文（Damien Karbovnik, Revue d'histoire culturelle 7, 2023, DOI 10.4000/rhc.7586）のWeb取得サービス経由テキスト。原典そのものではない。
 
 ---
 title: "Au-delà d’un Zeitgeist, restituer l’origine du mouvement raëlien dans son contexte"
@@ -15,7 +15,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://journals.openedition.org/rhc/7586
+> Web取得サービス経由（原典ではない）。原典URL: https://journals.openedition.org/rhc/7586
 
 * Français
   

@@ -1,8 +1,8 @@
 > 原典URL: https://www.timesofisrael.com/protesters-gather-at-knesset-to-demand-government-facilitate-ethiopian-immigration/amp/
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック経由）
+> 取得経路: 保存ツール（Web取得サービスフォールバック経由）
 > 水準: 報道記事本文（2026-02-01）
-> 注: convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 ---
 
@@ -18,7 +18,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.timesofisrael.com/protesters-gather-at-knesset-to-demand-government-facilitate-ethiopian-immigration/amp/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.timesofisrael.com/protesters-gather-at-knesset-to-demand-government-facilitate-ethiopian-immigration/amp/
 
 ×
 

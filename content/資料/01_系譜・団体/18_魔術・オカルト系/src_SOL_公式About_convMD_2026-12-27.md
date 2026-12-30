@@ -8,7 +8,7 @@ tags:
 published_at: "2026-12-19"
 ---
 
-> 一次資料（convMD保存）。原典URLはfrontmatterのsource、取得日2026-12-27、取得経路convMD、エビデンス水準は公式本文。画像参照は保存対象外のため除去した。Parallel経由の明記がある場合は原典そのものではない。
+> 一次資料（保存済み）。原典URLは冒頭記録の原典URL、取得日2026-12-27、取得経路保存ツール、エビデンス水準は公式本文。画像参照は保存対象外のため除去した。Web取得サービス経由の明記がある場合は原典そのものではない。
 
 We teach the Mystical Qabalah in a progressive way, and although we respect pioneer occultists, esoteric and spiritualistic writers from previous centuries, we acknowledge that their work often becomes dated, culturally irrelevant, or shaped by the assumptions of their time; therefore, we approach these teachings with discernment, preserving what is timeless while refining, clarifying, and renewing them for the needs of the present day.
 

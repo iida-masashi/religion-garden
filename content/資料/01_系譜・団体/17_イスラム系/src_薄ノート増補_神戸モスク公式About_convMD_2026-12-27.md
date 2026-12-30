@@ -8,8 +8,8 @@ tags:
 published_at: "2024-03-01"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: 団体公式原文／原典URL: https://www.kobemosque.com/about-us/kobe-muslim-mosque/
-> convMD変換テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: 団体公式原文／原典URL: https://www.kobemosque.com/about-us/kobe-muslim-mosque/
+> 変換テキストであり原典そのものではない。画像参照行は除去済み。
 
 
 Kobe Muslim Mosque (神戸ムスリムモスク), also worldwide famous as “The Miracle Mosque“, was founded on 2nd August, 1935. Kobe Muslim Mosque is the first and oldest masjid in Japan. Kobe Muslim Mosque project started in early 1900 when Muslims living in Kobe City realized the need of a place for worship with the growing numbers of believers in this area. First of all, we must mention the name of Mr. M. A. K. Bochia, who originally proposed the idea of building a Masjid in Kobe City. Secondly, Mr. Ferozzuddin, the Chief Donor of the Mosque, who alone donated more than half of the total construction cost of this unique and supplanted piece of architecture. Total cost of construction amounts to around ¥120,000 for which not doubt it was a huge amount of money at that time. Thanks to the generous contribution of Mr. Ferozzuddin, without which it would have been impossible to build this beautiful and majestic Masjid.

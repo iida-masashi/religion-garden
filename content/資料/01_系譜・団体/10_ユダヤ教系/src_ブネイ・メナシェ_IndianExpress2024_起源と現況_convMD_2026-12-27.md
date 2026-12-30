@@ -9,7 +9,7 @@ author: "Aishwarya Khosla"
 published_at: "2024-10-07"
 ---
 
-> 取得記録：原典URL https://indianexpress.com/article/india/tracing-roots-of-bnei-menashe-the-lost-tribe-of-israel-living-in-india-9608241/／取得日 2026-12-27／取得経路 convMD／水準 報道記事原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://indianexpress.com/article/india/tracing-roots-of-bnei-menashe-the-lost-tribe-of-israel-living-in-india-9608241/／取得日 2026-12-27／取得経路 保存ツール／水準 報道記事原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 For 84-year-old Natan Mangsat Kipgen, his return to Israel was the culmination of a promise his ancestors had clung to for generations. While he now lives in Kiryat Arba in the land of his biblical forefathers, he feels a part of his heart remains in Petach Tikva, Manipur, where some of his children and grandchildren still wait, their journey delayed by forces beyond their control.
 

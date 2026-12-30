@@ -6,17 +6,17 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 > [!note] エビデンス情報
 > - 原典URL: https://www.biblicaltraining.org/library/sabbatical-year
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: 二次資料（辞典概説。convMDのParallelフォールバック経由）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール
+> - エビデンス水準: 二次資料（辞典概説。保存ツールのWeb取得サービスフォールバック経由）
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.biblicaltraining.org/library/sabbatical-year
+> Web取得サービス経由（原典ではない）。原典URL: https://www.biblicaltraining.org/library/sabbatical-year
 
 # Sabbatical Year
 

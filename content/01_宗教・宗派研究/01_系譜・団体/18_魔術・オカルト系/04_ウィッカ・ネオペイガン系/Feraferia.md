@@ -48,8 +48,8 @@ Tully（2023年、Journal for the Study of Religion, Nature and Culture 17(4): 4
 
 | 出典 | 水準 |
 |---|---|
-| [[src_Feraferia_公式WhatIs_convMD_2026-12-27]] | 団体公式本文（convMD保存）。主張として分離 |
-| [[src_Feraferia_公式Events_convMD_2026-12-27]] | 団体公式本文（convMD保存）。主張として分離 |
+| [[src_Feraferia_公式WhatIs_convMD_2026-12-27|src_Feraferia_公式WhatIs_保存ツール_2026-12-27]] | 団体公式本文（保存済み）。主張として分離 |
+| [[src_Feraferia_公式Events_convMD_2026-12-27|src_Feraferia_公式Events_保存ツール_2026-12-27]] | 団体公式本文（保存済み）。主張として分離 |
 
 ## 6. 未確認事項
 

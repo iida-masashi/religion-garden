@@ -2,9 +2,9 @@
 
 - 原典URL: https://www.4jewish.com/jewish-blog/who-are-the-karaite-jews/
 - 取得日: 2026-12-27
-- 取得経路: convMD（取得失敗時はconvMD内部Parallel web_fetchフォールバックの場合あり。ログ未個別記録）
+- 取得経路: 保存ツール（取得失敗時は保存ツール内部Web取得サービスフォールバックの場合あり。ログ未個別記録）
 - 水準: 二次概説（既存ノート不足軸補完用）
-- 注意: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+- 注意: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 
@@ -19,7 +19,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.4jewish.com/jewish-blog/who-are-the-karaite-jews/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.4jewish.com/jewish-blog/who-are-the-karaite-jews/
 
 Blog
 

@@ -10,9 +10,9 @@ quality_score: 100
 > [!info] エビデンス情報
 > - 原典URL: https://ir.library.osaka-u.ac.jp/repo/ouka/all/70112/sial30_063.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術論文PDF原文（内陸アジア言語の研究30, 2015）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 The Sogdian Versions of the Acts of the Persian Title Martyrs

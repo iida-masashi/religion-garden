@@ -2,14 +2,14 @@
 evidence_for: 失われた十支族（イスラエル側の調査・制度）
 original_url: "https://img1.wsimg.com/blobby/go/15ec9083-3b61-45dc-a29d-d13f7d375e35/downloads/2015%20-%20Vol.%2030%2C%20Issue%202.pdf?ver=1728514713855"
 retrieved: "2026-12-27"
-route: "convMD（PDF変換）"
+route: "保存ツール（PDF変換）"
 level: "Sino-Judaic Institute会報（2015年7月、Vol.30 No.2）に転載されたHaaretz 2015-02-19記事の抜粋。Haaretz原文そのものではない"
 ---
 
 > [!note] エビデンス水準
 > 原典URL: https://img1.wsimg.com/blobby/go/15ec9083-3b61-45dc-a29d-d13f7d375e35/downloads/2015%20-%20Vol.%2030%2C%20Issue%202.pdf?ver=1728514713855
-> 取得日: 2026-12-27／取得経路: convMD（PDF変換）／水準: Sino-Judaic Institute会報（2015年7月、Vol.30 No.2）に転載されたHaaretz 2015-02-19記事の抜粋。Haaretz原文そのものではない。
-> 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール（PDF変換）／水準: Sino-Judaic Institute会報（2015年7月、Vol.30 No.2）に転載されたHaaretz 2015-02-19記事の抜粋。Haaretz原文そのものではない。
+> 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "2015 - Vol. 30, Issue 2.pdf"

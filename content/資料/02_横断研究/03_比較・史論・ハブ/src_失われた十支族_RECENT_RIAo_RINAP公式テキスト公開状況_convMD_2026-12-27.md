@@ -9,7 +9,7 @@ author: "Novotny Jamie"
 published_at: "2015-01-01"
 ---
 
-> 取得記録：原典URL http://oracc.ub.uni-muenchen.de/riao/abouttheproject/index.html／取得日 2026-12-27／取得経路 convMD（公式ページ直接取得）／水準 研究機関公式プロジェクトページのconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL http://oracc.ub.uni-muenchen.de/riao/abouttheproject/index.html／取得日 2026-12-27／取得経路 保存ツール（公式ページ直接取得）／水準 研究機関公式プロジェクトページの保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 **The open-access Royal Inscriptions of Assyria online (RIAo) Project is intended to present up-to-date editions of the officially commissioned texts of the rulers of Assyria from the end of the third millennium BC to the fall of Nineveh in 612 BC.**
 

@@ -2,17 +2,17 @@
 evidence_header: "失われた十支族・アメリカ側調査"
 原典URL: "https://kulanu.org/who-we-are/"
 取得日: "2026-12-27"
-取得経路: "convMD（Parallel web_fetchフォールバック）"
+取得経路: "保存ツール（Web取得サービスフォールバック）"
 水準: "民間団体公式（自団体説明の主張）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://kulanu.org/who-we-are/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（Parallel web_fetchフォールバック）
+> - 取得経路: 保存ツール（Web取得サービスフォールバック）
 > - 水準: 民間団体公式（自団体説明の主張）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Who We Are - Kulanu"
@@ -26,7 +26,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://kulanu.org/who-we-are/
+> Web取得サービス経由（原典ではない）。原典URL: https://kulanu.org/who-we-are/
 
 * [Follow](https://facebook.com/kulanu "Follow on Facebook")
 * [Follow](https://youtube.com/kulanuvideo "Follow on Youtube")

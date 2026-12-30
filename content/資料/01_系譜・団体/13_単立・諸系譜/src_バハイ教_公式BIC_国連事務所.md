@@ -6,14 +6,14 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 公式BICページのParallel web_fetch経由テキスト（convMDフォールバック）。原典ではない。取得日: 2026-12-20。取得経路: convMD（Parallelフォールバックの場合は本文frontmatter参照）。原典URLはfrontmatterのsource参照。
+> エビデンス水準: 公式BICページのWeb取得サービス経由テキスト（保存ツールフォールバック）。原典ではない。取得日: 2026-12-20。取得経路: 保存ツール（Web取得サービスフォールバックの場合は本文冒頭記録参照）。原典URLは冒頭記録の原典URL参照。
 
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.bic.org/offices/united-nations
+> Web取得サービス経由（原典ではない）。原典URL: https://www.bic.org/offices/united-nations
 
 ---
 description: New York and Geneva The Bahá'í International Community’s United Nations Offices represent the worldwide Bahá'í community at the UN and in other international fora, including those organized by global civil society. Our vision is rooted in the sacred scriptures of the Bahá'í Faith, which state that all human beings “have been created to carry forward an ever-advancing

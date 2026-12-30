@@ -1,13 +1,13 @@
 ---
-description: "甘露台深掘り調査分担Cのエビデンス。原典URL: https://www.jstage.jst.go.jp/article/aijt/25/60/25_971/_pdf/-char/ja、取得日: 2026-12-27、取得経路: convMD。経由テキストは原典そのものではない。"
+description: "甘露台深掘り調査分担Cのエビデンス。原典URL: https://www.jstage.jst.go.jp/article/aijt/25/60/25_971/_pdf/-char/ja、取得日: 2026-12-27、取得経路: 保存ツール。経由テキストは原典そのものではない。"
 ---
 
 # src_甘露台深掘り_吉川彰布天理教教会軸性JSTAGE_2026-12-27
 
 - 原典URL: https://www.jstage.jst.go.jp/article/aijt/25/60/25_971/_pdf/-char/ja
 - 取得日: 2026-12-27
-- 取得経路: convMD（--output-dir経由。README確認済み、-oは現行CLIにない）
-- エビデンス水準: J-STAGE論文PDFのconvMD変換（OCR/抽出誤り可能性、逐語照合未実施）
+- 取得経路: 保存ツール（--output-dir経由。README確認済み、-oは現行CLIにない）
+- エビデンス水準: J-STAGE論文PDFの保存ツール変換（OCR/抽出誤り可能性、逐語照合未実施）
 - 注記: 画像は保存対象外として除去。座標は集約サイト値を採用しない。
 
 ---

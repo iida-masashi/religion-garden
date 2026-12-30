@@ -8,7 +8,7 @@ tags:
 published_at: "2026-01-01"
 ---
 
-> エビデンス水準: 公式系資料（デトロイトMuhammad Mosque No.1サイトに掲載されたMuslim Program／What The Muslims Believe。本文抽出）。原典URL: https://www.noidetroit1.org/programs。取得日: 2026-12-20。取得経路: convMD直接取得。経由テキストは原典そのものではない。
+> エビデンス水準: 公式系資料（デトロイトMuhammad Mosque No.1サイトに掲載されたMuslim Program／What The Muslims Believe。本文抽出）。原典URL: https://www.noidetroit1.org/programs。取得日: 2026-12-20。取得経路: 保存ツール直接取得。経由テキストは原典そのものではない。
 
 ## Muhammad Mosque No. 1 in Detroit, MI
 

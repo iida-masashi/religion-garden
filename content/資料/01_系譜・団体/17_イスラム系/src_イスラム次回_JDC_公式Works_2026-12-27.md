@@ -8,7 +8,7 @@ tags:
 published_at: "2010-02-03"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: 団体公式原文（convMD変換テキスト、原典そのものではない）。原典URLはfrontmatterのsource参照。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: 団体公式原文（変換テキスト、原典そのものではない）。原典URLは冒頭記録の原典URL参照。
 
 Bridging cultures through authentic representation, social entrepreneurship, and academic excellence in the heart of Japan.
 

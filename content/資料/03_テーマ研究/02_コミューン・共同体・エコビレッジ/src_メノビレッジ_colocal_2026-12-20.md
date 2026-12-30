@@ -1,5 +1,5 @@
 ---
-evidence_level: "経由取得テキスト（convMD取得・原典ではない）"
+evidence_level: "経由取得テキスト（保存ツールで取得・原典ではない）"
 evidence_flags: "原典URL・取得日・取得経路は本文冒頭注記参照。画像は保存対象外として除去"
 title: "北海道で地産地消を実践する夫妻が取り組む“支え合う農業”の仕組み"
 source: "https://colocal.jp/hokkaido/20161208_87284.html"
@@ -10,7 +10,7 @@ tags:
 published_at: "2016-12-08"
 ---
 
-> エビデンス水準: 経由取得テキスト（convMD取得・原典ではない）。原典URL: https://colocal.jp/hokkaido/20161208_87284.html ／ 取得日: 2026-12-20 ／ 取得経路: convMD（直接取得）。経由テキストは原典そのものではない。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
+> エビデンス水準: 経由取得テキスト（保存ツールで取得・原典ではない）。原典URL: https://colocal.jp/hokkaido/20161208_87284.html ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール（直接取得）。経由テキストは原典そのものではない。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
 [北海道](https://colocal.jp/hokkaido)｜
 
 [うちへおいでよ！ みんなでつくるエコビレッジ VOL.032](https://colocal.jp/series/ecovillage)

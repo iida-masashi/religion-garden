@@ -1,10 +1,10 @@
-# エビデンス: src_イエメン_JewishVirtualLibrary_convMD_2026-12-27.md
+# エビデンス: src_イエメン_JewishVirtualLibrary_保存ツール_2026-12-27.md
 
 - 原典URL: https://jewishvirtuallibrary.org/jews-of-yemen
 - 取得日: 2026-12-27
-- 取得経路: convMD
+- 取得経路: 保存ツール
 - 水準: 事典・解説本文（補助、米国務省報告引用を含む）
-- 注意: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+- 注意: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 

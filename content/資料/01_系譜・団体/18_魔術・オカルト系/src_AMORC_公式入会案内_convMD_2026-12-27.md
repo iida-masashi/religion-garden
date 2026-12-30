@@ -8,7 +8,7 @@ tags:
 published_at: "2026-01-01"
 ---
 
-> 一次資料（convMD保存）。原典URLはfrontmatterのsource、取得日2026-12-27、取得経路convMD。画像参照は保存対象外のため除去した。
+> 一次資料（保存済み）。原典URLは冒頭記録の原典URL、取得日2026-12-27、取得経路保存ツール。画像参照は保存対象外のため除去した。
 
 As a Rosicrucian student, each month you will receive online access to monographs exploring, in depth, topics of interest to students of Mysticism.
 

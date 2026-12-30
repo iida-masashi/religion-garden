@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://api.crossref.org/works?query.bibliographic=When+Was+the+First+Samaritan+Temple+on+Mount+Gerizim+Built+Magness&rows=3／取得日 2026-12-27／取得経路 convMD／水準：Crossref公式メタデータ（DOI 10.30965/21967954-bja10079、Journal of Ancient Judaism 16/3 (2025) 340-349、出版社登録抄録・参考文献一覧）。論文本文はBrill 403で未取得、抄録水準。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://api.crossref.org/works?query.bibliographic=When+Was+the+First+Samaritan+Temple+on+Mount+Gerizim+Built+Magness&rows=3／取得日 2026-12-27／取得経路 保存ツール／水準：Crossref公式メタデータ（DOI 10.30965/21967954-bja10079、Journal of Ancient Judaism 16/3 (2025) 340-349、出版社登録抄録・参考文献一覧）。論文本文はBrill 403で未取得、抄録水準。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "api.crossref.org"

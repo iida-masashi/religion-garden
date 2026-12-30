@@ -6,7 +6,7 @@ tags:
   - "wikipedia"
   - "en"
 ---
-> 取得記録：原典URL https://en.wikipedia.org/wiki/Kaifeng_Jews／取得日 2026-12-27／取得経路 convMD／水準 百科事典補助（Wikipedia英語版。学術出典の代替にしない）原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://en.wikipedia.org/wiki/Kaifeng_Jews／取得日 2026-12-27／取得経路 保存ツール／水準 百科事典補助（Wikipedia英語版。学術出典の代替にしない）原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 Jewish community in Kaifeng, China

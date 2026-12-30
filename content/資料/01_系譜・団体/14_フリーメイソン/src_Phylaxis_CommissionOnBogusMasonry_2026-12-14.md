@@ -11,7 +11,7 @@ evidence_level: "Webクリップ（取得経路未記録。原典ではない）
 <!-- evidence-level-2026-12-20 -->
 > エビデンス水準: Webクリップ（取得経路未記録。原典ではない）。（2026-12-20点検。読み方は [[00_資料の読み方_エビデンス水準]] 参照）
 
-> 取得経路: Parallel MCP web_fetch経由（2026-12-14取得）。原典URLはsource欄。Parallel経由テキストは原典そのものではなく、引用時は原典URLで再確認すること。
+> 取得経路: Web取得サービス経由（2026-12-14取得）。原典URLはsource欄。Web取得サービス経由テキストは原典そのものではなく、引用時は原典URLで再確認すること。
 
 **Welcome**  
 The Order of Freemasonry holds high membership standards but membership in the Order is so compelling that even when a member is forcibly ejected under sentence of expulsion, the disgraced former-member may use his knowledge of the Order to create a bogus lodge under his control. Men like John G Jones in Illinois and Robert Fletcher in California did just this a century ago, and the bogus groups derived from their activity continue to flourish today. These men had no Masonic authority to form lodges, so the lodges they formed are listed here as bogus. It is unfortunate about the men they duped to come into their lodges. These men can apply for membership in a legitimate lodge, but legitimate lodges will not accept the bogus organizations that defrauded them.

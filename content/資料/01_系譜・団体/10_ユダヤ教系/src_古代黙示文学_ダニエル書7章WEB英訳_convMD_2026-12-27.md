@@ -10,9 +10,9 @@ tags:
 > [!note] エビデンス情報
 > - 原典URL: https://www.canonlight.app/read/web/daniel/7
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 一次資料の公開英訳（World English Bible、7章のみ）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 1In the first year of Belshazzar king of Babylon Daniel had a dream and visions of his head on his bed: then he wrote the dream and told the sum of the matters.

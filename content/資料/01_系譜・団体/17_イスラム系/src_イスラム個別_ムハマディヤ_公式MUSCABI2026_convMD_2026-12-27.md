@@ -9,8 +9,8 @@ author: "Admin"
 published_at: "2026-12-14"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／原典URL: https://muhammadiyahjapan.org/2026/12/14/muscabi-pcim-jepang-2026-perkuat-peran-muhammadiyah-dan-kolaborasi-diaspora-indonesia-di-negeri-sakura/
-> convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール／原典URL: https://muhammadiyahjapan.org/2026/12/14/muscabi-pcim-jepang-2026-perkuat-peran-muhammadiyah-dan-kolaborasi-diaspora-indonesia-di-negeri-sakura/
+> 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 **Fukuoka, 13 Desember 2026** – Pimpinan Cabang Istimewa Muhammadiyah (PCIM) Jepang menyelenggarakan Musyawarah Cabang Istimewa (MUSCABI) pada Ahad, 13 Desember 2026, bertempat di Fukuoka International Scholarship Foundation, Fukuoka, Jepang. Kegiatan ini menjadi momentum penting bagi konsolidasi organisasi, evaluasi kepengurusan, serta penguatan peran Muhammadiyah dalam memberikan kontribusi bagi masyarakat Indonesia dan komunitas internasional di Jepang.
 

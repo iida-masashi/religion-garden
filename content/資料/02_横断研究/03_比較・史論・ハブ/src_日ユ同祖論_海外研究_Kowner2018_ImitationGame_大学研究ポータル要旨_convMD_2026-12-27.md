@@ -2,16 +2,16 @@
 evidence_header: "日ユ同祖論・海外研究"
 原典URL: "https://cris.iucc.ac.il/en/publications/the-imitation-game-japanese-attitudes-towards-jews-in-modern-time/"
 取得日: "2026-12-27"
-取得経路: "convMD"
-水準: "大学研究ポータル要旨（convMDのParallel web_fetchフォールバック経由。原典そのものではない。章本文は有料のため未取得）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+取得経路: "保存ツール"
+水準: "大学研究ポータル要旨（保存ツールのWeb取得サービスフォールバック経由。原典そのものではない。章本文は有料のため未取得）"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://cris.iucc.ac.il/en/publications/the-imitation-game-japanese-attitudes-towards-jews-in-modern-time/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - 水準: 大学研究ポータル要旨（convMDのParallel web_fetchフォールバック経由。原典そのものではない。章本文は有料のため未取得）
+> - 取得経路: 保存ツール
+> - 水準: 大学研究ポータル要旨（保存ツールのWeb取得サービスフォールバック経由。原典そのものではない。章本文は有料のため未取得）
 
 ---
 title: "\n        The imitation game? Japanese attitudes towards jews in modern times\n      -  Israeli Research Community Portal"
@@ -25,7 +25,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://cris.iucc.ac.il/en/publications/the-imitation-game-japanese-attitudes-towards-jews-in-modern-time/
+> Web取得サービス経由（原典ではない）。原典URL: https://cris.iucc.ac.il/en/publications/the-imitation-game-japanese-attitudes-towards-jews-in-modern-time/
 
 Skip to main navigation Skip to search Skip to main content
 

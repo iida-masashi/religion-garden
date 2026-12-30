@@ -9,7 +9,7 @@ author: "Kimi Colney"
 published_at: "2026-01-20"
 ---
 
-> 取得記録：原典URL https://eastmojo.com/mizoram/2026/01/20/how-faith-history-and-politics-shaped-mizorams-bnei-menashe-identity/／取得日 2026-12-27／取得経路 convMD／水準 報道記事原文のconvMD取得テキスト（大学研究の紹介を含む）。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://eastmojo.com/mizoram/2026/01/20/how-faith-history-and-politics-shaped-mizorams-bnei-menashe-identity/／取得日 2026-12-27／取得経路 保存ツール／水準 報道記事原文の保存ツールで取得テキスト（大学研究の紹介を含む）。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 Mizoram has recently found itself in international headlines for reasons that are unusual and largely unfamiliar to many outside the region. In late November 2025, Israel approved a proposal to bring back the remaining 5,800 members of the Bnei Menashe Jewish community from Mizoram and Manipur over the next five years.
 

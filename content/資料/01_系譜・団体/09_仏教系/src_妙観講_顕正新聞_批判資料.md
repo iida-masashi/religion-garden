@@ -2,8 +2,8 @@
 title: "src_妙観講_顕正新聞_批判資料"
 source_url: "https://www.kenshoshimbun.com/issue/190905_goyuimei_5.html"
 acquired_at: "2026-12-21"
-route: "convMD"
-evidence_level: "原文全文（convMD変換）"
+route: "保存ツール"
+evidence_level: "原文全文（保存ツール変換）"
 ---
 
 # src_妙観講_顕正新聞_批判資料
@@ -13,8 +13,8 @@ evidence_level: "原文全文（convMD変換）"
 | 資料区分 | 批判側資料（顕正会機関紙） |
 | 原典URL | https://www.kenshoshimbun.com/issue/190905_goyuimei_5.html |
 | 取得日 | 2026-12-21 |
-| 取得経路 | convMD |
-| エビデンス水準 | 原文全文（convMD変換） |
+| 取得経路 | 保存ツール |
+| エビデンス水準 | 原文全文（保存ツール変換） |
 | 留保 | 経由テキストは原典そのものではない。引用時は原典URLで照合すること |
 
 ---

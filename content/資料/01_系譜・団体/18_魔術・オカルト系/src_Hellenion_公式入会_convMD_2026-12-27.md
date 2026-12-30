@@ -8,7 +8,7 @@ tags:
 published_at: "2026-07-18"
 ---
 
-> 一次資料（convMD保存）。原典URLはfrontmatterのsource、取得日2026-12-27、取得経路convMD。画像参照は保存対象外のため除去した。convMD取得テキストであり原典そのものではない。団体公式は主張として分離して読むこと。
+> 一次資料（保存済み）。原典URLは冒頭記録の原典URL、取得日2026-12-27、取得経路保存ツール。画像参照は保存対象外のため除去した。保存ツールで取得テキストであり原典そのものではない。団体公式は主張として分離して読むこと。
 
 
 If you find that your practices and beliefs fit in well with ours, we invite you to join Hellenion.  Members have access to our [educational](https://www.hellenion.org/education/) and [clergy training](https://www.hellenion.org/clergy/) programs free of charge, our Agora (community forum), our Discord members-only section, a free electronic copy of Drew Campbell’s book *Old Stones, New Temples*, and many other programs and services. To find the full list of membership benefits visit our [Membership page](https://www.hellenion.org/membership/).

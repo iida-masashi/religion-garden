@@ -11,9 +11,9 @@ published_at: "1999-02-22"
 > [!info] エビデンス情報
 > - 原典URL: https://hugoye.bethmardutho.org/article/hv5n2klein.html
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術誌論文原文HTML（Wassilios Klein）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 # Syriac Writings and Turkic Language according to Central Asian Tombstone Inscriptions †

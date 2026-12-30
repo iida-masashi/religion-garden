@@ -12,8 +12,8 @@ published_at: "2026-12-23"
 > [!info] エビデンス記録（2026-12-27取得）
 > - 原典URL: https://www.Encyclopedia.Com/food/encyclopedias-almanacs-transcripts-and-maps/zoroastrianism
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（経由テキストは原典そのものではない）
-> - 水準: 事典本文（二次、convMD抽出）
+> - 取得経路: 保存ツール（経由テキストは原典そのものではない）
+> - 水準: 事典本文（二次、保存ツールで抽出）
 > - 用途メモ: 食の禁忌は本来の教えにない、豚牛肉回避は隣人配慮等、断食なし
 
 

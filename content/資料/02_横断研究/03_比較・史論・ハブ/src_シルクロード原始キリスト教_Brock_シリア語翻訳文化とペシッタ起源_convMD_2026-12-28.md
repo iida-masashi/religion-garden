@@ -10,9 +10,9 @@ quality_score: 100
 > [!info] エビデンス情報
 > - 原典URL: https://ijls.ro/wp-content/uploads/2025/02/IJLS1-05-Brock.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術論文PDF原文（Sebastian Brock）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 Sebastian Brock Faculty of Oriental Studies, University of Oxford

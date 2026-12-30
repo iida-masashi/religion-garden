@@ -9,7 +9,7 @@ author: "Mario Cardano; Nicola Pannofino"
 published_at: "2018-06-19"
 ---
 
-> エビデンス水準: 学術論文の書誌スタブ・要約ページの経由取得テキスト（convMD、原典ではない。論文本文は未取得）。原典URL: https://www.growkudos.com/publications/10.1177%25252F0037768618772683/reader ／ 取得日: 2026-12-20 ／ 取得経路: convMD。
+> エビデンス水準: 学術論文の書誌スタブ・要約ページの経由取得テキスト（保存ツール、原典ではない。論文本文は未取得）。原典URL: https://www.growkudos.com/publications/10.1177%25252F0037768618772683/reader ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール。
 
 ## What is it about?
 

@@ -1,4 +1,4 @@
-> 取得記録：原典URL http://depts.washington.edu/silkroad/exhibit/tanguts/essay.html／取得日 2026-12-28／取得経路 convMD／水準 ワシントン大学Silk Road Seattle展示解説本文のconvMD取得テキスト。二次解説。カラホトの宗教構成（仏教・イスラーム商人等）に触れるがユダヤ人言及はない。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL http://depts.washington.edu/silkroad/exhibit/tanguts/essay.html／取得日 2026-12-28／取得経路 保存ツール／水準 ワシントン大学Silk Road Seattle展示解説本文の保存ツールで取得テキスト。二次解説。カラホトの宗教構成（仏教・イスラーム商人等）に触れるがユダヤ人言及はない。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "depts.washington.edu"

@@ -1,8 +1,8 @@
 > 原典URL: https://www.jpost.com/judaism/article-743505
 > 取得日: 2026-12-27
-> 取得経路: convMD
-> 水準: 報道・書評本文のconvMD取得テキスト（Adler説への反論含む）
-> 注: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得経路: 保存ツール
+> 水準: 報道・書評本文の保存ツールで取得テキスト（Adler説への反論含む）
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "'The Origins of Judaism': Finding how far back rabbinic tradition goes"

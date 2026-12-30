@@ -1,10 +1,10 @@
-# src_日ユ同祖論論拠_批判_弥生稲作伝来経路_Robbeets2021Nature_MPG研究所解説_convMD_2026-12-27
+# src_日ユ同祖論論拠_批判_弥生稲作伝来経路_Robbeets2021Nature_MPG研究所解説_保存ツール_2026-12-27
 
 - 原典URL: https://www.mpg.de/18001220/interdisciplinary-research-shows-the-spread-of-transeurasian-languages-was-due-to-agriculture
 - 取得日: 2026-12-27
-- 取得経路: convMD（研究機関公式解説。Nature原論文は503で未取得）
+- 取得経路: 保存ツール（研究機関公式解説。Nature原論文は503で未取得）
 - エビデンス水準: 研究機関解説（査読論文の要約。原論文本文ではない）
-- 用途: 日ユ同祖論の批判的論拠（追加分）。既存ノート未編集、材料収集のみ。convMD取得テキストは原典そのものではない。
+- 用途: 日ユ同祖論の批判的論拠（追加分）。既存ノート未編集、材料収集のみ。保存ツールで取得テキストは原典そのものではない。
 
 ---
 

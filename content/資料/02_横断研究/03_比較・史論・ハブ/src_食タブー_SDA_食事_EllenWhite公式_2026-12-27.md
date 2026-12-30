@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://ellenwhite.org/topics/228
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（一般抽出）
+> - 取得経路: 保存ツール（一般抽出）
 > - エビデンス水準: 教団系公式（Ellen G. White Estate）解説ページ全文
-> - 注意: convMD変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
+> - 注意: 変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
 
 ---
 title: "EllenWhite.Org Website - Diet"

@@ -9,7 +9,7 @@ author: "Yedael Y Waldman; Arjun Biddanda; Natalie R Davidson; Paul Billing-Ross
 published_at: "2016-03-24"
 ---
 
-> 取得記録：原典URL https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0152056／取得日 2026-12-27／取得経路 convMD／水準 査読付き学術論文（PLoS ONE 11(3):e0152056）原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0152056／取得日 2026-12-27／取得経路 保存ツール／水準 査読付き学術論文（PLoS ONE 11(3):e0152056）原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 ## Figures

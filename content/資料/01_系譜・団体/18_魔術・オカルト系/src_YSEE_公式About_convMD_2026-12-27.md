@@ -9,7 +9,7 @@ author: "About YSEE"
 published_at: "1995-09-09"
 ---
 
-> 一次資料（convMD保存）。原典URLはfrontmatterのsource、取得日2026-12-27、取得経路convMD。画像参照は保存対象外のため除去した。convMD取得テキストであり原典そのものではない。団体公式は主張として分離して読むこと。
+> 一次資料（保存済み）。原典URLは冒頭記録の原典URL、取得日2026-12-27、取得経路保存ツール。画像参照は保存対象外のため除去した。保存ツールで取得テキストであり原典そのものではない。団体公式は主張として分離して読むこと。
 
 
 The Supreme Council of Ethnic Hellenes (YSEE), was founded in June 1997 with the goal of provide moral and material support and work toward the restoration of the Ethnic, Polytheistic Hellenic Tradition, Religion and way of life in Modern Greek society which is ruled by spiritual stagnation , irrationality, byzantinism and blatant theocracy.

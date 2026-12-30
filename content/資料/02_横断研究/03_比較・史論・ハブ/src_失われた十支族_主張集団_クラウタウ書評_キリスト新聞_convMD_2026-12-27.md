@@ -2,16 +2,16 @@
 evidence_header: "失われた十支族・主張集団と思想系譜"
 原典URL: "https://www.kirishin.com/book/68331/"
 取得日: "2026-12-27"
-取得経路: "convMD（直接取得、失敗時はParallel web_fetchフォールバック）"
-水準: "書評（Parallel web_fetch経由、原典ではない）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
+取得経路: "保存ツール（直接取得、失敗時はWeb取得サービスフォールバック）"
+水準: "書評（Web取得サービス経由、原典ではない）"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://www.kirishin.com/book/68331/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - 水準: 書評（Parallel web_fetch経由、原典ではない）
+> - 取得経路: 保存ツール
+> - 水準: 書評（Web取得サービス経由、原典ではない）
 
 ---
 title: "【書評】 『隠された聖徳太子 近現代日本の偽史とオカルト文化』 オリオン・クラウタウ - キリスト新聞社ホームページ"
@@ -25,7 +25,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.kirishin.com/book/68331/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.kirishin.com/book/68331/
 
 # [Kirishin](https://www.kirishin.com/)
 

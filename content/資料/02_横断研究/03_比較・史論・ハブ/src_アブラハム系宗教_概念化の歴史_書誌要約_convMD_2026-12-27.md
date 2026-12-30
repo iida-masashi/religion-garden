@@ -9,7 +9,7 @@ author: "Muhammet Yesilyurt"
 published_at: "2026-01-01"
 ---
 
-> convMD取得テキストであり原典そのものではない。原典URL: https://avesis.akdeniz.edu.tr/yayin/3d9b9a25-8dbf-4f38-a7f9-78d3a6bd3461/the-history-of-the-conceptualization-of-abrahamic-religions ／ 取得日: 2026-12-27 ／ 取得経路: convMD ／ 水準: 学術論文の書誌・要約ページ。論文本文ではない
+> 保存ツールで取得テキストであり原典そのものではない。原典URL: https://avesis.akdeniz.edu.tr/yayin/3d9b9a25-8dbf-4f38-a7f9-78d3a6bd3461/the-history-of-the-conceptualization-of-abrahamic-religions ／ 取得日: 2026-12-27 ／ 取得経路: 保存ツール ／ 水準: 学術論文の書誌・要約ページ。論文本文ではない
 
 
 # THE HISTORY OF THE CONCEPTUALIZATION OF "ABRAHAMIC RELIGIONS"

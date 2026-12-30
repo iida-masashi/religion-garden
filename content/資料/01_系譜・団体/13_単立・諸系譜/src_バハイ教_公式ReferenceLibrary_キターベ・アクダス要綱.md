@@ -8,7 +8,7 @@ tags:
 published_at: "2003-08-01"
 ---
 
-> エビデンス水準: 公式Reference Library（1992年版）該当ページのconvMD抽出。要綱・法典化部分。取得日: 2026-12-20。取得経路: convMD（Parallelフォールバックの場合は本文frontmatter参照）。原典URLはfrontmatterのsource参照。
+> エビデンス水準: 公式Reference Library（1992年版）該当ページの保存ツールで抽出。要綱・法典化部分。取得日: 2026-12-20。取得経路: 保存ツール（Web取得サービスフォールバックの場合は本文冒頭記録参照）。原典URLは冒頭記録の原典URL参照。
 
 
 

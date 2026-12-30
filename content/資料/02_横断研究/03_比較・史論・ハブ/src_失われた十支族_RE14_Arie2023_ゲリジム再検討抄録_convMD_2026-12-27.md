@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://www.academia.edu/119982598/2023_When_was_the_Sacred_Precinct_on_Mount_Gerizim_Really_Constructed_Why_and_by_Whom_Semitica_65_141_164／取得日 2026-12-27／取得経路 convMD／水準：著者公開ページ（Academia.edu、Parallelフォールバック経由）の抄録・図表説明水準。Semitica 65 (2023) 141-164。本文全文は未取得。創建を前650-550年へ繰り上げる主張の抄録。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://www.academia.edu/119982598/2023_When_was_the_Sacred_Precinct_on_Mount_Gerizim_Really_Constructed_Why_and_by_Whom_Semitica_65_141_164／取得日 2026-12-27／取得経路 保存ツール／水準：著者公開ページ（Academia.edu、Web取得サービスフォールバック経由）の抄録・図表説明水準。Semitica 65 (2023) 141-164。本文全文は未取得。創建を前650-550年へ繰り上げる主張の抄録。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "(PDF) 2023. When was the Sacred Precinct on Mount Gerizim Really Constructed? Why? and by Whom? Semitica 65: 141-164. | Academia | Biblical Studies Research Papers"
@@ -12,7 +12,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.academia.edu/119982598/2023_When_was_the_Sacred_Precinct_on_Mount_Gerizim_Really_Constructed_Why_and_by_Whom_Semitica_65_141_164
+> Web取得サービス経由（原典ではない）。原典URL: https://www.academia.edu/119982598/2023_When_was_the_Sacred_Precinct_on_Mount_Gerizim_Really_Constructed_Why_and_by_Whom_Semitica_65_141_164
 
 [Academia.edu Academia.edu](https://www.academia.edu/)
 

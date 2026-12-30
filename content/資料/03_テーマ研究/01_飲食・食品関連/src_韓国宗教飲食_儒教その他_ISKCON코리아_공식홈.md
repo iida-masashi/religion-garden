@@ -2,8 +2,8 @@
 
 - 原典URL: https://www.iskcon-korea.com/
 - 取得日: 2026-12-29
-- 取得経路: convMD（~/workspace/convMD、no_proxy指定、--output-dir経由で保存後に本ファイル名へ配置。画像リンクは未保存のため除去）
-- エビデンス水準: 団体公式サイト・原文抽出（convMD）
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy指定、--output-dir経由で保存後に本ファイル名へ配置。画像リンクは未保存のため除去）
+- エビデンス水準: 団体公式サイト・原文抽出（保存ツール）
 - 韓国語原文（要点）: Hare Krishna ISKCON KOREA - Shree Shree Radha Krishna Chandra Temple, Gyeonggi-do Pocheon-si. Festival: free food (Prasadam).
 - 日本語訳（要点）: ISKCON Korea公式。抱川市寺院の祭礼で無料のプラサーダム提供を案内。常設レストラン営業の明記は抽出文にない。
 

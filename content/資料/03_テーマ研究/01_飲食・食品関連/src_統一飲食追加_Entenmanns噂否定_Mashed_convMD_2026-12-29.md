@@ -2,13 +2,13 @@
 title: "src_統一飲食追加_Entenmanns噂否定_Mashed"
 source: "https://www.mashed.com/714328/entenmanns-wants-you-to-stop-believing-this-unification-church-myth/"
 取得日: "2026-12-29"
-取得経路: "convMD（no_proxy指定、~/workspace/convMD）"
+取得経路: "保存ツール（no_proxy指定、~/workspace/保存ツール）"
 エビデンス水準: "二次報道（Mashed、NYT等引用）原文抽出"
-注記: "convMD抽出本文。画像ファイルは資料フォルダへ複写していない。検索抜粋ではなく保存本文の範囲で引用すること。"
+注記: "保存ツールで抽出本文。画像ファイルは資料フォルダへ複写していない。検索抜粋ではなく保存本文の範囲で引用すること。"
 ---
 
 > 原典URL: https://www.mashed.com/714328/entenmanns-wants-you-to-stop-believing-this-unification-church-myth/
-> 取得日: 2026-12-29 / 取得経路: convMD / エビデンス水準: 二次報道（Mashed、NYT等引用）原文抽出
+> 取得日: 2026-12-29 / 取得経路: 保存ツール / エビデンス水準: 二次報道（Mashed、NYT等引用）原文抽出
 
 ---
 title: "Entenmann's Wants You To Stop Believing This Unification Church Myth"

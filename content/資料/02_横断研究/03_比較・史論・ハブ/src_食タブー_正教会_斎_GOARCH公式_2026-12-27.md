@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://www.goarch.org/-/not-by-bread-alone-fasting-today-in-the-orthodox-christian-way
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（Parallel web_fetchフォールバック）
+> - 取得経路: 保存ツール（Web取得サービスフォールバック）
 > - エビデンス水準: 教団公式（ギリシャ正教アメリカ大主教区）解説記事全文
-> - 注意: convMD変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
+> - 注意: 変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
 
 ---
 title: "\n\t\tNot by Bread Alone: Fasting Today in the Orthodox Christian Way - Greek Orthodox Archdiocese of America\n\t"
@@ -17,7 +17,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.goarch.org/-/not-by-bread-alone-fasting-today-in-the-orthodox-christian-way
+> Web取得サービス経由（原典ではない）。原典URL: https://www.goarch.org/-/not-by-bread-alone-fasting-today-in-the-orthodox-christian-way
 
 The Greek Orthodox Archdiocese of America website uses cookies to ensure you get the best experience. [Learn more](https://www.goarch.org/-/terms-of-use)
 

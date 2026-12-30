@@ -11,9 +11,9 @@ published_at: "2003-01-01"
 > [!note] エビデンス情報
 > - 原典URL: http://www.ericlevy.com/Revel/Revel_BookOfJubilees.htm
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 一次資料の公開英訳転載（Charles 1913）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # The Book of Jubilees

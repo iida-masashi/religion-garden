@@ -11,7 +11,7 @@ evidence_level: "二次資料（Wikipedia）。実体は「Masonic manuscripts�
 <!-- evidence-level-2026-12-20 -->
 > エビデンス水準: 二次資料（Wikipedia）。版（oldid）未記録、取得日はcreated_at参照。（2026-12-20点検。読み方は [[00_資料の読み方_エビデンス水準]] 参照）
 
-> 是正（2026-12-20）: 旧title/sourceは「Regius Poem」だったが、本文の実体は英語版Wikipedia「Masonic manuscripts」である。2026-12-20にFirecrawl経由で原典URL（旧source）を取得したところ、同URLは「Masonic manuscripts」記事の「Halliwell Manuscript/Regius Poem」節へリダイレクトされた（経由テキストであり原典ではない）。Regius Poem（Halliwell Manuscript）そのものの翻刻・原文は未取得である。本ファイルは [[src_freemasonry_origins_masonic_manuscripts]] と実質重複するが、近似重複として保持する。本文ノート側の参照表示は「Regius Poem単独記事」ではなく「Masonic manuscripts記事内のRegius Poem節」と読むこと。
+> 是正（2026-12-20）: 旧title/sourceは「Regius Poem」だったが、本文の実体は英語版Wikipedia「Masonic manuscripts」である。2026-12-20にWeb取得サービス経由で原典URL（旧source）を取得したところ、同URLは「Masonic manuscripts」記事の「Halliwell Manuscript/Regius Poem」節へリダイレクトされた（経由テキストであり原典ではない）。Regius Poem（Halliwell Manuscript）そのものの翻刻・原文は未取得である。本ファイルは [[src_freemasonry_origins_masonic_manuscripts]] と実質重複するが、近似重複として保持する。本文ノート側の参照表示は「Regius Poem単独記事」ではなく「Masonic manuscripts記事内のRegius Poem節」と読むこと。
 
 
 Masonic manuscripts - Wikipedia

@@ -7,17 +7,17 @@ tags:
   - "parallel"
 published_at: "2022-06-01"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 > [!info] エビデンス情報
 > - 原典URL: https://www.nature.com/articles/s41586-022-04800-3
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
-> - 水準: 学術誌論文。convMD直接取得503のためParallel web_fetch経由テキスト（原典そのものではない）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 取得経路: 保存ツール
+> - 水準: 学術誌論文。保存ツール直接取得503のためWeb取得サービス経由テキスト（原典そのものではない）
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.nature.com/articles/s41586-022-04800-3
+> Web取得サービス経由（原典ではない）。原典URL: https://www.nature.com/articles/s41586-022-04800-3
 
 Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
 the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in

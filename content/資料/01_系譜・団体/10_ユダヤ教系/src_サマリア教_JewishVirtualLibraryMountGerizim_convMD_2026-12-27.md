@@ -11,9 +11,9 @@ published_at: "2026-01-12"
 > [!note] エビデンス情報
 > - 原典URL: https://jewishvirtuallibrary.org/gerizim-mount
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 二次資料（百科事典項目の転載）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 **GERIZIM, MOUNT** (Heb. הַר גְּרִזִּים), mountain in Ereẓ Israel, S. of Shechem. After crossing the Jordan River, the children of Israel were commanded to build a stone altar on Mt. Ebal, to engrave upon it "all the words of this law" (Deut. 27:4–8), and to "set the blessing upon Mt. Gerizim, and the curse upon Mt. Ebal" (*ibid*. 11:29; 27:12–13). According to Joshua 8:30, this was Joshua's first act after the conquest of Ai. Har-Gerizzim (as written in the masoretic text; Har Gerizim, according to \*Ben-Asher; usually Hargerizim in the traditional Samaritan text of the Pentateuch) is the present-day Jebel al-Ṭūr (shortened from the Samaritan name Tura Brikha). Mt. Gerizim and Mt. Ebal rise above the city of Shechem (Nablus), in the south and north respectively; Gerizim is approximately 2,600 ft. (881 m.) high and Ebal approximately 2,800 ft. (940 m.). Between them lies the valley of Shechem. Both hills are composed of oolithic limestone, ten springs descending from their slopes to the fertile and well-watered valley. Mt. Ebal has comparatively little vegetation and no water issuing along its southern side, because the slope of the tilted rock is northward; one exception is at the southeast end of Ebal, where a spring makes it possible for the village of Askar to exist. The slopes of Mt. Gerizim, on the other hand, are covered with trees to the very top of the ridge, and the slope of the rock causes the main springs to issue on the side of the valley facing the city of Shechem. The contrast in the amount of water on the two sides of the valley is very marked. A pilgrim's legend from the Middle Ages, which has often been reprinted, relates that Mt. Gerizim, the blessed mountain (Deut. 11:29), is pleasant and fertile, while Mt. Ebal, cursed by divine decree (*ibid.*), is desolate and barren.

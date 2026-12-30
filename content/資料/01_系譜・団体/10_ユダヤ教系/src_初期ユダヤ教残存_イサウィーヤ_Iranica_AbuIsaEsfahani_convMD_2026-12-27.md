@@ -1,15 +1,15 @@
 ---
-title: "src_初期ユダヤ教残存_イサウィーヤ_Iranica_AbuIsaEsfahani_convMD_2026-12-27"
+title: "src_初期ユダヤ教残存_イサウィーヤ_Iranica_AbuIsaEsfahani_保存ツール_2026-12-27"
 source_url: "https://www.iranicaonline.org/articles/abu-isa-esfahani-founder-of-the-isawiya-an-obscure-jewish-sect-in-islamic-times/?generate_pdf=1"
 取得日: "2026-12-27"
-取得経路: "convMD内部Parallel経由"
+取得経路: "保存ツール内部Web取得サービス経由"
 水準: "学術事典項目本文（Encyclopaedia Iranica、Jacob Lassner）"
 ---
 
 > [!note] エビデンス記録
 > 原典URL: https://www.iranicaonline.org/articles/abu-isa-esfahani-founder-of-the-isawiya-an-obscure-jewish-sect-in-islamic-times/?generate_pdf=1
-> 取得日: 2026-12-27／取得経路: convMD内部Parallel経由／水準: 学術事典項目本文（Encyclopaedia Iranica、Jacob Lassner）
-> convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール内部Web取得サービス経由／水準: 学術事典項目本文（Encyclopaedia Iranica、Jacob Lassner）
+> 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Abu Isa Esfahani Founder Of The Isawiya An Obscure Jewish Sect In Islamic Times"
@@ -22,7 +22,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.iranicaonline.org/articles/abu-isa-esfahani-founder-of-the-isawiya-an-obscure-jewish-sect-in-islamic-times/?generate_pdf=1
+> Web取得サービス経由（原典ではない）。原典URL: https://www.iranicaonline.org/articles/abu-isa-esfahani-founder-of-the-isawiya-an-obscure-jewish-sect-in-islamic-times/?generate_pdf=1
 
 Vol. I, Fasc. 3, pp. 324-325
 

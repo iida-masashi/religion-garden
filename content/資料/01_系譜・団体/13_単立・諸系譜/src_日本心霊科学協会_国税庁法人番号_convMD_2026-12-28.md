@@ -1,17 +1,17 @@
 ---
-title: "src_日本心霊科学協会_国税庁法人番号_convMD_2026-12-28"
+title: "src_日本心霊科学協会_国税庁法人番号_保存ツール_2026-12-28"
 source: "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011105005398"
 created_at: "2026-12-28"
 tags: [evidence]
-evidence_level: "公的資料（国税庁法人番号公表サイト）。法人番号6011105005398・名称・所在地・最終更新令和元年6月20日・令和8年12月28日21時30分時点情報であることの確認に限る。convMD取得テキストであり原典そのものではない"
+evidence_level: "公的資料（国税庁法人番号公表サイト）。法人番号6011105005398・名称・所在地・最終更新令和元年6月20日・令和8年12月28日21時30分時点情報であることの確認に限る。保存ツールで取得テキストであり原典そのものではない"
 ---
 
-# src_日本心霊科学協会_国税庁法人番号_convMD_2026-12-28
+# src_日本心霊科学協会_国税庁法人番号_保存ツール_2026-12-28
 
 - 原典URL: https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6011105005398
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli --input-file /tmp/shinrei_urls.txt --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存）
-- エビデンス水準: 公的資料（国税庁法人番号公表サイト）。法人番号6011105005398・名称・所在地・最終更新令和元年6月20日・令和8年12月28日21時30分時点情報であることの確認に限る。convMD取得テキストであり原典そのものではない。
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli --input-file /tmp/shinrei_urls.txt --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存）
+- エビデンス水準: 公的資料（国税庁法人番号公表サイト）。法人番号6011105005398・名称・所在地・最終更新令和元年6月20日・令和8年12月28日21時30分時点情報であることの確認に限る。保存ツールで取得テキストであり原典そのものではない。
 - 画像リンクは保存対象外として除去した。
 
 # 公益財団法人日本心霊科学協会の情報

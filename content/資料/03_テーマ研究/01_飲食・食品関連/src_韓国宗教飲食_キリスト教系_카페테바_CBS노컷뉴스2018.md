@@ -17,7 +17,7 @@ ocr_engine: null
 external_service: null
 paid_service_used: false
 ---
-> エビデンス来歴: 原典URL http://www.nocutnews.co.kr/news/4967275 ／ 取得日 2026-12-29 ／ 取得経路 convMD（direct extraction）／ 水準 報道。以下はconvMD抽出本文で、原典そのものではない。
+> エビデンス来歴: 原典URL http://www.nocutnews.co.kr/news/4967275 ／ 取得日 2026-12-29 ／ 取得経路 保存ツール（direct extraction）／ 水準 報道。以下は保存ツールで抽出本文で、原典そのものではない。
 
 
 ![](images/20180509172137776349_0_640_400_a08b6788.jpg) 

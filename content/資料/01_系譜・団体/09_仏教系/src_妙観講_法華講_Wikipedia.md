@@ -2,7 +2,7 @@
 title: "src_妙観講_法華講_Wikipedia"
 source_url: "https://ja.wikipedia.org/wiki/%E6%B3%95%E8%8F%AF%E8%AC%9B"
 acquired_at: "2026-12-21"
-route: "convMD"
+route: "保存ツール"
 evidence_level: "要約圧縮"
 ---
 
@@ -13,7 +13,7 @@ evidence_level: "要約圧縮"
 | 資料区分 | 二次資料（Wikipedia） |
 | 原典URL | https://ja.wikipedia.org/wiki/%E6%B3%95%E8%8F%AF%E8%AC%9B |
 | 取得日 | 2026-12-21 |
-| 取得経路 | convMD |
+| 取得経路 | 保存ツール |
 | エビデンス水準 | 要約圧縮 |
 | 留保 | 経由テキストは原典そのものではない。引用時は原典URLで照合すること |
 

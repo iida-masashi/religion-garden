@@ -8,7 +8,7 @@ tags:
 published_at: "2023-05-01"
 ---
 
-> エビデンス水準: 団体公式サイト（自己記述）。原典URL: https://beitchabadtokyo.com/about/。取得日: 2026-12-27。取得経路: convMD（convMD変換テキストであり原典そのものではない）。画像は保存対象外として除去した。
+> エビデンス水準: 団体公式サイト（自己記述）。原典URL: https://beitchabadtokyo.com/about/。取得日: 2026-12-27。取得経路: 保存ツール（変換テキストであり原典そのものではない）。画像は保存対象外として除去した。
 
 # About Chabad Lubavitch of Japan
 

@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2017-02-23"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: 二次転載（Parallel web_fetch経由、原典ではない）。原記事はThe Japan Agri News 2017年2月14日付とされる。原典URLはfrontmatterのsource参照。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: 二次転載（Web取得サービス経由、原典ではない）。原記事はThe Japan Agri News 2017年2月14日付とされる。原典URLは冒頭記録の原典URL参照。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://halalfocus.com/emirates-halal-center-authorized-by-uae-opens-in-tokyo-to-facilitate-granting-halal-certification/
+> Web取得サービス経由（原典ではない）。原典URL: https://halalfocus.com/emirates-halal-center-authorized-by-uae-opens-in-tokyo-to-facilitate-granting-halal-certification/
 
 [](https://www.isahalal.com/)
 

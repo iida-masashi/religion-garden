@@ -7,17 +7,17 @@ tags:
   - "parallel"
 published_at: "2022-01-01"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!info] エビデンス情報
 > - 原典URL: https://www.academia.edu/86125290/Traces_of_Christianity_in_the_Land_of_the_Tangut_from_the_8th_to_the_14th_Century
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
-> - 水準: 学術論文（convMDのParallelフォールバック経由、原典ではない。DOI 10.1163/9789004517981_027）。沙州・粛州・甘州・カラホト・霊武、カラホト断片内容
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 取得経路: 保存ツール
+> - 水準: 学術論文（保存ツールのWeb取得サービスフォールバック経由、原典ではない。DOI 10.1163/9789004517981_027）。沙州・粛州・甘州・カラホト・霊武、カラホト断片内容
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.academia.edu/86125290/Traces_of_Christianity_in_the_Land_of_the_Tangut_from_the_8th_to_the_14th_Century
+> Web取得サービス経由（原典ではない）。原典URL: https://www.academia.edu/86125290/Traces_of_Christianity_in_the_Land_of_the_Tangut_from_the_8th_to_the_14th_Century
 
 [Academia.edu Academia.edu](https://www.academia.edu/)
 

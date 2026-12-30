@@ -11,9 +11,9 @@ published_at: "2000-01-01"
 > [!note] エビデンス情報
 > - 原典URL: https://ccat.sas.upenn.edu/rak/courses/535/Harnack/bk1all-o.htm
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 古典的学術書の英訳転載（1908年版）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 by Adolph (von) Harnack

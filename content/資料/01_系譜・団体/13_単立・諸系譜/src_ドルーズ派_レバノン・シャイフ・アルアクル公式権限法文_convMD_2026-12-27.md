@@ -2,11 +2,11 @@
 evidence_for: ドルーズ派
 original_url: "https://mouwahidoundruze.gov.lb/haykaliya/34/1"
 retrieved: "2026-12-27"
-route: "convMD（直接抽出）"
-evidence_level: "公式資料（レバノン・ドルーズ共同体シャイフ・アルアクル公式サイト掲載の2006年法文英訳）のconvMD抽出"
+route: "保存ツール（直接抽出）"
+evidence_level: "公式資料（レバノン・ドルーズ共同体シャイフ・アルアクル公式サイト掲載の2006年法文英訳）の保存ツールで抽出"
 ---
 
-> エビデンス記録：原典URL https://mouwahidoundruze.gov.lb/haykaliya/34/1 ／ 取得日 2026-12-27 ／ 取得経路 convMD（直接抽出） ／ エビデンス水準：公式資料（レバノン・ドルーズ共同体シャイフ・アルアクル公式サイト掲載の2006年法文英訳）のconvMD抽出。本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> エビデンス記録：原典URL https://mouwahidoundruze.gov.lb/haykaliya/34/1 ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（直接抽出） ／ エビデンス水準：公式資料（レバノン・ドルーズ共同体シャイフ・アルアクル公式サイト掲載の2006年法文英訳）の保存ツールで抽出。本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "مشيخة عقل طائفة الموحدين الدروز- الموقع الرسمي <strong>His Powers</strong>"

@@ -7,12 +7,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: convMD取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 convMD（Parallel web_fetchフォールバック経由、原典ではない）。原典URLはfrontmatterのsource欄。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/08_米国発終末論・共同体運動系/十二部族|十二部族]]
+> エビデンス水準: 保存ツールで取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 保存ツール（Web取得サービスフォールバック経由、原典ではない）。原典URLは冒頭記録の原典URL欄。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/08_米国発終末論・共同体運動系/十二部族|十二部族]]
 
-> Parallel web_fetch経由（原典ではない）。原典URL: http://www.bakerstimes.co.jp/shop&hito/1911yellow.html
+> Web取得サービス経由（原典ではない）。原典URL: http://www.bakerstimes.co.jp/shop&hito/1911yellow.html
 
 **The Yellow Deli（ザ・イエロー デリ）  
   

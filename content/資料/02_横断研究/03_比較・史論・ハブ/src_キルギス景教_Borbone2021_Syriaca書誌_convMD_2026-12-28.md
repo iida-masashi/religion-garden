@@ -11,9 +11,9 @@ published_at: "1999-02-22"
 > [!info] エビデンス情報
 > - 原典URL: https://syriaca.org/cbss/MCTBGRZU
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 書誌スタブ（本文未取得）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 ## Preferred Citation
@@ -26,15 +26,15 @@ Pier Giorgio Borbone, Three Notes on Syro-Turkic Epigraphy, Христианск
 
 #### Permanent Identifiers
 
-URI: （画像はconvMD抽出時にローカル保存されたが本エビデンスには含めない）
+URI: （画像は保存ツールで抽出時にローカル保存されたが本エビデンスには含めない）
 
 [http://syriaca.org/cbss/MCTBGRZU](http://syriaca.org/cbss/MCTBGRZU)  
 
-URI: （画像はconvMD抽出時にローカル保存されたが本エビデンスには含めない）
+URI: （画像は保存ツールで抽出時にローカル保存されたが本エビデンスには含めない）
 
 [https://www.zotero.org/groups/a\_comprehensive\_bibliography\_on\_syriac\_studies/items/MCTBGRZU](https://www.zotero.org/groups/a_comprehensive_bibliography_on_syriac_studies/items/MCTBGRZU)  
 
-URI: （画像はconvMD抽出時にローカル保存されたが本エビデンスには含めない）
+URI: （画像は保存ツールで抽出時にローカル保存されたが本エビデンスには含めない）
 
 [https://www.zotero.org/groups/4861694/items/MCTBGRZU](https://www.zotero.org/groups/4861694/items/MCTBGRZU)  
 
@@ -44,15 +44,15 @@ Title: Three Notes on Syro-Turkic Epigraphy
 
 Author:
 
-URI: （画像はconvMD抽出時にローカル保存されたが本エビデンスには含めない）
+URI: （画像は保存ツールで抽出時にローカル保存されたが本エビデンスには含めない）
 
 [http://syriaca.org/cbss/MCTBGRZU](http://syriaca.org/cbss/MCTBGRZU)  
 
-URI: （画像はconvMD抽出時にローカル保存されたが本エビデンスには含めない）
+URI: （画像は保存ツールで抽出時にローカル保存されたが本エビデンスには含めない）
 
 [https://www.zotero.org/groups/a\_comprehensive\_bibliography\_on\_syriac\_studies/items/MCTBGRZU](https://www.zotero.org/groups/a_comprehensive_bibliography_on_syriac_studies/items/MCTBGRZU)  
 
-URI: （画像はconvMD抽出時にローカル保存されたが本エビデンスには含めない）
+URI: （画像は保存ツールで抽出時にローカル保存されたが本エビデンスには含めない）
 
 [https://www.zotero.org/groups/4861694/items/MCTBGRZU](https://www.zotero.org/groups/4861694/items/MCTBGRZU)  
 

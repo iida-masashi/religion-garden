@@ -2,15 +2,15 @@
 evidence_for: 失われた十支族（第14節未確認事項再調査 RE14）
 original_url: "https://catalog.archives.gov.il/site/chapter/list-documents-aliya-ethiopia/"
 retrieved: "2026-12-27"
-route: "convMD"
-level: "公的機関（イスラエル国立公文書館）文書目録ページのParallel経由テキスト（直接取得403）。目録水準であり書簡原文ではない"
+route: "保存ツール"
+level: "公的機関（イスラエル国立公文書館）文書目録ページのWeb取得サービス経由テキスト（直接取得403）。目録水準であり書簡原文ではない"
 ---
 
 > [!note] エビデンス水準
 > 原典URL: https://catalog.archives.gov.il/site/chapter/list-documents-aliya-ethiopia/
-> 取得日: 2026-12-27／取得経路: convMD／水準: 公的機関（イスラエル国立公文書館）文書目録ページのParallel経由テキスト（直接取得403）。目録水準であり書簡原文ではない。
-> 文書12としてオバディア・ヨセフ1973-02-09判定書簡（ファイルג-7031/7）の所在と直接PDFリンクを明示。ただし同PDFはconvMD・テキスト取得とも403で未取得。
-> 本ファイルはconvMD取得テキストであり原典そのものではない。
+> 取得日: 2026-12-27／取得経路: 保存ツール／水準: 公的機関（イスラエル国立公文書館）文書目録ページのWeb取得サービス経由テキスト（直接取得403）。目録水準であり書簡原文ではない。
+> 文書12としてオバディア・ヨセフ1973-02-09判定書簡（ファイルג-7031/7）の所在と直接PDFリンクを明示。ただし同PDFは保存ツール・テキスト取得とも403で未取得。
+> 本ファイルは保存ツールで取得テキストであり原典そのものではない。
 
 ---
 title: "\n\t\tרשימת התעודות | \t\t"
@@ -23,7 +23,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://catalog.archives.gov.il/site/chapter/list-documents-aliya-ethiopia/
+> Web取得サービス経由（原典ではない）。原典URL: https://catalog.archives.gov.il/site/chapter/list-documents-aliya-ethiopia/
 
 * [English](https://catalog.archives.gov.il/site/en/)
 

@@ -2,9 +2,9 @@
 
 - 原典URL: https://www.cambridge.org/core/books/cambridge-history-of-judaism/6024720B2B5CB2A950F205C5C04EBBEB/listing
 - 取得日: 2026-12-27
-- 取得経路: convMD（no_proxy指定、uv経由）
+- 取得経路: 保存ツール（no_proxy指定、uv経由）
 - 水準: 出版社目次・章抄録水準（有料本文未取得）
-- 注意: 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。引用時は原典URLで照合すること。
+- 注意: 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。引用時は原典URLで照合すること。
 
 ---
 

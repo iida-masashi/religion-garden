@@ -1,8 +1,8 @@
 > 原典URL: https://www.jewishthailand.com/templates/articlecco_cdo/aid/7517130/jewish/A-chapter-closedopened-a-personal-update-for-the-Jewish-Thailand-community.htm
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック経由を含む）
+> 取得経路: 保存ツール（Web取得サービスフォールバック経由を含む）
 > 水準: 当事者公式発表本文（2026年墓地許可更新不承認・4基移転）
-> 注: convMD取得テキストであり原典そのものではない。ローカル画像参照は除去した。
+> 注: 保存ツールで取得テキストであり原典そのものではない。ローカル画像参照は除去した。
 
 ---
 
@@ -18,7 +18,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.jewishthailand.com/templates/articlecco_cdo/aid/7517130/jewish/A-chapter-closedopened-a-personal-update-for-the-Jewish-Thailand-community.htm
+> Web取得サービス経由（原典ではない）。原典URL: https://www.jewishthailand.com/templates/articlecco_cdo/aid/7517130/jewish/A-chapter-closedopened-a-personal-update-for-the-Jewish-Thailand-community.htm
 
 Printed from **JewishThailand.com**
 

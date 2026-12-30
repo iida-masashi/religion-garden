@@ -9,8 +9,8 @@ author: "Admin"
 published_at: "2026-06-02"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／原典URL: https://muhammadiyahjapan.org/2026/06/02/pedoman-pelaksanaan-teknis-ppt-pimpinan-cabang-muhammadiyah-pcim-jepang-2024-2026/
-> convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール／原典URL: https://muhammadiyahjapan.org/2026/06/02/pedoman-pelaksanaan-teknis-ppt-pimpinan-cabang-muhammadiyah-pcim-jepang-2024-2026/
+> 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 #### MUQADDIMAH
 

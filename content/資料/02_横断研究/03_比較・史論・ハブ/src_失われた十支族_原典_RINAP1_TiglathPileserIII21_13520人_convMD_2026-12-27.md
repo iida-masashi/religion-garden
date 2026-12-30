@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
-> 取得記録：原典URL https://oracc.museum.upenn.edu//rinap/Q003434／取得日 2026-12-27／取得経路 convMD／Oracc RINAP公式テキスト（Tiglath-pileser III 21、Q003434）のconvMD取得テキスト。直接取得失敗のためParallel web_fetch経由であり原典そのものではない。水準：公式校訂テキスト（翻字・英訳・注）の経由テキスト。13,520人は16地区合計として本文1'-10'に現れる。画像参照行は除去した。
+> 取得記録：原典URL https://oracc.museum.upenn.edu//rinap/Q003434／取得日 2026-12-27／取得経路 保存ツール／Oracc RINAP公式テキスト（Tiglath-pileser III 21、Q003434）の保存ツールで取得テキスト。直接取得失敗のためWeb取得サービス経由であり原典そのものではない。水準：公式校訂テキスト（翻字・英訳・注）の経由テキスト。13,520人は16地区合計として本文1'-10'に現れる。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://oracc.museum.upenn.edu//rinap/Q003434
+> Web取得サービス経由（原典ではない）。原典URL: https://oracc.museum.upenn.edu//rinap/Q003434
 
 [Oracc:](https://oracc.museum.upenn.edu/) [RINAP — Royal Inscriptions of the Neo-Assyrian Period](https://oracc.museum.upenn.edu/rinap)
 

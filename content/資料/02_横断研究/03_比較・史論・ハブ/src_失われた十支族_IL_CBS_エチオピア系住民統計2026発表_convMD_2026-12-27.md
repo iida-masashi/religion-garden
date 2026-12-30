@@ -2,14 +2,14 @@
 evidence_for: 失われた十支族（イスラエル側の調査・制度）
 original_url: "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/351/11_26_351e.pdf"
 retrieved: "2026-12-27"
-route: "convMD（直接ダウンロード切断のためParallel web_fetchフォールバック）"
-level: "イスラエル中央統計局メディアリリース351/2026（英語版）のParallel経由テキスト"
+route: "保存ツール（直接ダウンロード切断のためWeb取得サービスフォールバック）"
+level: "イスラエル中央統計局メディアリリース351/2026（英語版）のWeb取得サービス経由テキスト"
 ---
 
 > [!note] エビデンス水準
 > 原典URL: https://www.cbs.gov.il/he/mediarelease/DocLib/2026/351/11_26_351e.pdf
-> 取得日: 2026-12-27／取得経路: convMD（直接ダウンロード切断のためParallel web_fetchフォールバック）／水準: イスラエル中央統計局メディアリリース351/2026（英語版）のParallel経由テキスト。
-> 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール（直接ダウンロード切断のためWeb取得サービスフォールバック）／水準: イスラエル中央統計局メディアリリース351/2026（英語版）のWeb取得サービス経由テキスト。
+> 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "The Population of Ethiopian Origin in Israel: Selected Data Published on the Occasion of the Sigd Festival 2026 — November 5, 2026"
@@ -22,7 +22,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.cbs.gov.il/he/mediarelease/DocLib/2026/351/11_26_351e.pdf
+> Web取得サービス経由（原典ではない）。原典URL: https://www.cbs.gov.il/he/mediarelease/DocLib/2026/351/11_26_351e.pdf
 
 ### **State of Israel**
 

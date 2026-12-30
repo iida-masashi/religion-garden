@@ -2,15 +2,15 @@
 evidence_header: "失われた十支族・主張集団と思想系譜"
 原典URL: "https://www.cambridge.org/core/journals/african-studies-review/article/nathan-p-devir-new-children-of-israel-emerging-jewish-communities-in-an-era-of-globalization-salt-lake-city-the-university-of-utah-press-2017-xvi-289-pp-photographs-maps-bibliography-index-2995-paper-isbn-9781607815846/DBBA8910E8F7708375D9370892673499"
 取得日: "2026-12-27"
-取得経路: "convMD（直接取得、失敗時はParallel web_fetchフォールバック）"
+取得経路: "保存ツール（直接取得、失敗時はWeb取得サービスフォールバック）"
 水準: "学術誌書評（African Studies Review、Cambridge）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://www.cambridge.org/core/journals/african-studies-review/article/nathan-p-devir-new-children-of-israel-emerging-jewish-communities-in-an-era-of-globalization-salt-lake-city-the-university-of-utah-press-2017-xvi-289-pp-photographs-maps-bibliography-index-2995-paper-isbn-9781607815846/DBBA8910E8F7708375D9370892673499
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術誌書評（African Studies Review、Cambridge）
 
 ---

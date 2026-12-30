@@ -1,9 +1,9 @@
 ---
-title: "御嶽教公式（Firecrawl取得）"
+title: "御嶽教公式（Web取得サービス取得）"
 source_url: "http://www.ontakekyo.or.jp/"
-retrieved_via: "Firecrawl scrape (api.firecrawl.dev/v2/scrape)"
+retrieved_via: "Web取得サービス scrape (api.firecrawl.dev/v2/scrape)"
 retrieved_at: "2026-12-19"
-note: "Firecrawl経由のテキストは原典ではない。原典URLは source_url を参照。"
+note: "Web取得サービス経由のテキストは原典ではない。原典URLは source_url を参照。"
 firecrawl_http_status: 200
 page_status_code: 200
 credits_used: 1
@@ -17,7 +17,7 @@ evidence_flags: "「公式」はファイル名由来の表示で実体未照合
 # 御嶽教公式
 
 - 原典URL: http://www.ontakekyo.or.jp/
-- 取得経路: Firecrawl経由（2026-12-19、リトライ）
+- 取得経路: Web取得サービス経由（2026-12-19、リトライ）
 - 従来の失敗内容: JavaScript主体でタイトルのみと記録
 
 ---

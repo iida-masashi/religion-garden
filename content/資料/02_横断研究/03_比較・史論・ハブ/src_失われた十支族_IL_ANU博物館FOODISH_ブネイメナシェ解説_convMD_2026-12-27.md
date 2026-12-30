@@ -7,13 +7,13 @@ tags:
   - "parallel"
 published_at: "2026-07-13"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得記録: 原典URL https://foodish.anumuseum.org.il/bnei-menashe/ ／ 取得日 2026-12-27 ／ 取得経路 convMDのParallel web_fetchフォールバック経由（原典ではない） ／ エビデンス水準 博物館解説（二次資料）。2005年にアマルが「ゼラ・イスラエル」と定め改宗を必須としたと述べるが、判定文書原文ではない。convMD取得テキストであり原典そのものではない。
+> 取得記録: 原典URL https://foodish.anumuseum.org.il/bnei-menashe/ ／ 取得日 2026-12-27 ／ 取得経路 保存ツールのWeb取得サービスフォールバック経由（原典ではない） ／ エビデンス水準 博物館解説（二次資料）。2005年にアマルが「ゼラ・イスラエル」と定め改宗を必須としたと述べるが、判定文書原文ではない。保存ツールで取得テキストであり原典そのものではない。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://foodish.anumuseum.org.il/bnei-menashe/
+> Web取得サービス経由（原典ではない）。原典URL: https://foodish.anumuseum.org.il/bnei-menashe/
 
 close popup
 

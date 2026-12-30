@@ -2,9 +2,9 @@
 
 - 原典URL: https://indianexpress.com/article/explained/explained-history/cochin-jews-kerala-history-10925584/
 - 取得日: 2026-12-27
-- 取得経路: convMD（取得失敗時はconvMD内部Parallel web_fetchフォールバックの場合あり。ログ未個別記録）
+- 取得経路: 保存ツール（取得失敗時は保存ツール内部Web取得サービスフォールバックの場合あり。ログ未個別記録）
 - 水準: 報道解説（研究者引用含む）
-- 注意: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+- 注意: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 

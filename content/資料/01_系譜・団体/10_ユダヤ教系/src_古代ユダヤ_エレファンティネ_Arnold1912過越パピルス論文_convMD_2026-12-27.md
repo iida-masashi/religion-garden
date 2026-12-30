@@ -1,9 +1,9 @@
 > [!info] エビデンス記録
 > - 原典URL: https://archive.org/stream/jstor-3259988/3259988_djvu.txt
 > - 取得日: 2026-12-27
-> - 取得経路: convMD直接取得（convMD）
+> - 取得経路: 保存ツール直接取得（保存ツール）
 > - 水準: 学術論文（1912年、JSTOR早期誌面）のOCR全文テキスト
-> - convMD取得テキストであり原典そのものではない。画像参照は除去済み。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照は除去済み。
 
 ---
 title: "Full text of \"The Passover Papyrus from Elephantine\""

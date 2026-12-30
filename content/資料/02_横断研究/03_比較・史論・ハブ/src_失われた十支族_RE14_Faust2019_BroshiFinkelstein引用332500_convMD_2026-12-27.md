@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://mdpi-res.com/d_attachment/religions/religions-10-00106/article_deploy/religions-10-00106.pdf／取得日 2026-12-27／取得経路 convMD／水準：査読付きオープンアクセス論文（Religions 2019, 10, 106）本文。注9がBroshi & Finkelstein 1992 p.54を引用し、イスラエル・ユダ両王国人口332,500人（ヨルダン川西岸のみ）、鉄器時代II全体約400,000人と区別する。1992年論文本文そのものではない。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://mdpi-res.com/d_attachment/religions/religions-10-00106/article_deploy/religions-10-00106.pdf／取得日 2026-12-27／取得経路 保存ツール／水準：査読付きオープンアクセス論文（Religions 2019, 10, 106）本文。注9がBroshi & Finkelstein 1992 p.54を引用し、イスラエル・ユダ両王国人口332,500人（ヨルダン川西岸のみ）、鉄器時代II全体約400,000人と区別する。1992年論文本文そのものではない。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "religions-10-00106.pdf"

@@ -4,7 +4,7 @@ source: "https://www.bahaijp.org/%e3%81%8a%e5%95%8f%e5%90%88%e3%82%8f%e3%81%9b/%
 created_at: "2026-12-20"
 ---
 
-> エビデンス水準: 日本バハイ共同体公式ページのFirecrawl scrape経由テキスト（原典ではない）。取得日: 2026-12-20。取得経路: Firecrawl（convMD直接取得はHTTP 406のため）。原典URL: https://www.bahaijp.org/%e3%81%8a%e5%95%8f%e5%90%88%e3%82%8f%e3%81%9b/%e6%9d%b1%e4%ba%ac%e3%83%bb%e3%83%90%e3%83%8f%e3%82%a4%e3%82%bb%e3%83%b3%e3%82%bf%e3%83%bc/
+> エビデンス水準: 日本バハイ共同体公式ページのWeb取得サービス scrape経由テキスト（原典ではない）。取得日: 2026-12-20。取得経路: Web取得サービス（保存ツール直接取得はHTTP 406のため）。原典URL: https://www.bahaijp.org/%e3%81%8a%e5%95%8f%e5%90%88%e3%82%8f%e3%81%9b/%e6%9d%b1%e4%ba%ac%e3%83%bb%e3%83%90%e3%83%8f%e3%82%a4%e3%82%bb%e3%83%b3%e3%82%bf%e3%83%bc/
 
 # 日本バハイ共同体
 

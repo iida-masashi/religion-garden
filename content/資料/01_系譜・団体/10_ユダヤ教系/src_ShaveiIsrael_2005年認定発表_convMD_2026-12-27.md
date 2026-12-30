@@ -1,17 +1,17 @@
 ---
 原典URL: "https://www.shavei.org/blog/2005/03/31/rabbinate-recognizes-bnei-menashe-as-descendants-of-israel/"
 取得日: "2026-12-27"
-取得経路: "convMD直接取得"
+取得経路: "保存ツール直接取得"
 水準: "団体公式発表（主張側）。2005-03-31公開"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://www.shavei.org/blog/2005/03/31/rabbinate-recognizes-bnei-menashe-as-descendants-of-israel/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD直接取得
+> - 取得経路: 保存ツール直接取得
 > - 水準: 団体公式発表（主張側）。2005-03-31公開
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Rabbinate Recognizes Bnei Menashe as \"Descendants of Israel\""

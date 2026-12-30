@@ -5,7 +5,7 @@ created_at: "2026-12-20"
 extraction: "firecrawl_scrape"
 ---
 
-> エビデンス水準: 二次資料（Religion News Service報道。本文抽出、Firecrawl経由で原典ではない）。原典URL: https://religionnews.com/2016/06/10/nation-of-islam-is-a-shadow-of-the-group-that-muhammad-ali-joined/。取得日: 2026-12-20。取得経路: Firecrawl scrape（convMD/Parallelでは冒頭のみのため再取得）。経由テキストは原典そのものではない。
+> エビデンス水準: 二次資料（Religion News Service報道。本文抽出、Web取得サービス経由で原典ではない）。原典URL: https://religionnews.com/2016/06/10/nation-of-islam-is-a-shadow-of-the-group-that-muhammad-ali-joined/。取得日: 2026-12-20。取得経路: Web取得サービス scrape（保存ツール/Web取得サービスでは冒頭のみのため再取得）。経由テキストは原典そのものではない。
 
 # Nation of Islam is a shadow of the group that Muhammad Ali joined
 

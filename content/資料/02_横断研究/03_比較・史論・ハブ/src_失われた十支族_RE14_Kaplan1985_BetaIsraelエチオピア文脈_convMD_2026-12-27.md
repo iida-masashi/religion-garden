@@ -8,7 +8,7 @@ tags:
 quality_score: 100
 ---
 
-> 取得記録：原典URL https://issr.bgu.ac.il/index.php/issr/article/download/1973/1897（着地ページ https://issr.bgu.ac.il/index.php/issr/article/view/1973 、DOI 10.64166/z9ywg035）／取得日 2026-12-27／取得経路 convMD（出版社PDF直接取得）／水準 査読付き学術論文原文PDFのconvMD取得テキスト。**注意：Crossrefのpublished日は2026-11-22と表示されるが、論文自体の誌面表示は Israel Social Science Research Vol.3(1-2) 1985、pp.9-20 であり、2026年はバックファイル電子化・DOI登録の年である。新規論文ではない。** convMD取得テキストであり原典そのものではない。
+> 取得記録：原典URL https://issr.bgu.ac.il/index.php/issr/article/download/1973/1897（着地ページ https://issr.bgu.ac.il/index.php/issr/article/view/1973 、DOI 10.64166/z9ywg035）／取得日 2026-12-27／取得経路 保存ツール（出版社PDF直接取得）／水準 査読付き学術論文原文PDFの保存ツールで取得テキスト。**注意：Crossrefのpublished日は2026-11-22と表示されるが、論文自体の誌面表示は Israel Social Science Research Vol.3(1-2) 1985、pp.9-20 であり、2026年はバックファイル電子化・DOI登録の年である。新規論文ではない。** 保存ツールで取得テキストであり原典そのものではない。
 
 BETA ISRAEL
 

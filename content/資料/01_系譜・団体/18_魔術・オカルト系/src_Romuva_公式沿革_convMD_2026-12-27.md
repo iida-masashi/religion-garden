@@ -9,7 +9,7 @@ author: "Inija Trinkunienė"
 published_at: "2016-11-11"
 ---
 
-> 一次資料（convMD保存）。原典URLはfrontmatterのsource、取得日2026-12-27、取得経路convMD。画像参照は保存対象外のため除去した。convMD取得テキストであり原典そのものではない。団体公式は主張として分離して読むこと。
+> 一次資料（保存済み）。原典URLは冒頭記録の原典URL、取得日2026-12-27、取得経路保存ツール。画像参照は保存対象外のため除去した。保存ツールで取得テキストであり原典そのものではない。団体公式は主張として分離して読むこと。
 
 **Romuva originates from the Baltic religious tradition** which is comprised of the religious heritage of Lithuanians, Latvians and Prussians. The formation of this common Baltic spiritual heritage began in the very distant Indo-European past. Baltic, or Aestian, culture appeared as distinct in the second millennium BCE. The common Baltic religious centre Romuva with its leading cleric titled *Krivis* was founded in Rickoyott in 521. Later other important regional Baltic religious centres called Romuvas emerged in different Baltic lands, including Lithuania. One of the most important centres of the Baltic faith was flourishing since time immemorial in the valley of Šventaragis (Holy-horn) in Vilnius. Since 1250, this centre was reformed by the will of Grand Duke Šventaragis and it became the central Baltic sanctuary in Lithuania. As the religious institutions of the Baltic faith in Lithuania started to be destroyed as part of the Christian efforts, the religious practice less and less influenced by *Vaidilas* was gradually focused on communal and individual cults and it was nourished up to the 20<sup>th</sup> century by means of ethnic traditions passed from generation to generation in this form.
 

@@ -1,8 +1,8 @@
 > 原典URL: https://cojs.org/circumcision-_philip_j-_king_and_lawrence_e-_stager-_life_in_biblical_israel-_westminster_john_knox_press-_2001/
 > 取得日: 2026-12-27
-> 取得経路: convMD
-> 水準: 学術書抜粋本文のconvMD取得テキスト
-> 注: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得経路: 保存ツール
+> 水準: 学術書抜粋本文の保存ツールで取得テキスト
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Circumcision, Philip J. King and Lawrence E. Stager, Life in Biblical Israel, Westminster John Knox Press, 2001"

@@ -2,11 +2,11 @@
 evidence_for: ドルーズ派
 original_url: "https://www.britannica.com/topic/Druze"
 retrieved: "2026-12-27"
-route: "convMD（直接取得失敗のためParallel web_fetchフォールバック）"
-evidence_level: "二次資料（事典項目）のParallel経由テキスト。本文取得範囲は項目本文"
+route: "保存ツール（直接取得失敗のためWeb取得サービスフォールバック）"
+evidence_level: "二次資料（事典項目）のWeb取得サービス経由テキスト。本文取得範囲は項目本文"
 ---
 
-> エビデンス記録：原典URL https://www.britannica.com/topic/Druze ／ 取得日 2026-12-27 ／ 取得経路 convMD（直接取得失敗のためParallel web_fetchフォールバック） ／ エビデンス水準：二次資料（事典項目）のParallel経由テキスト。本文取得範囲は項目本文。本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> エビデンス記録：原典URL https://www.britannica.com/topic/Druze ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（直接取得失敗のためWeb取得サービスフォールバック） ／ エビデンス水準：二次資料（事典項目）のWeb取得サービス経由テキスト。本文取得範囲は項目本文。本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Druze | History, Religion, People, Syria, Israel, Lebanon, Community, Arab, & Facts | Britannica"
@@ -20,7 +20,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/Druze
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/Druze
 
 [Druze](https://www.britannica.com/topic/Druze)
 

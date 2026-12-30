@@ -1,4 +1,4 @@
-> 取得記録：原典URL http://archivesetmanuscrits.bnf.fr/ark:/12148/cc5313v／取得日 2026-12-28／取得経路 convMD／水準 所蔵機関（BnF）公式目録本文のconvMD取得テキスト。目録記述であり写本原文・翻刻ではない。Mission Paul Pelliot (1908)による入蔵、Berger & Schwab 1913『Le plus ancien manuscrit hébreu』等の書誌を含む。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL http://archivesetmanuscrits.bnf.fr/ark:/12148/cc5313v／取得日 2026-12-28／取得経路 保存ツール／水準 所蔵機関（BnF）公式目録本文の保存ツールで取得テキスト。目録記述であり写本原文・翻刻ではない。Mission Paul Pelliot (1908)による入蔵、Berger & Schwab 1913『Le plus ancien manuscrit hébreu』等の書誌を含む。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Hébreu 1412. Prières juives. Selihah (hébreu) (Turkestan chinois)"

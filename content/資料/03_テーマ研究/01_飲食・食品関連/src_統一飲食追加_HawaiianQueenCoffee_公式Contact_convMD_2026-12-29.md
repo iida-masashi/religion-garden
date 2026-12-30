@@ -2,13 +2,13 @@
 title: "src_統一飲食追加_HawaiianQueenCoffee_公式Contact"
 source: "https://www.hawaiianqueencoffee.com/pages/contact"
 取得日: "2026-12-29"
-取得経路: "convMD（no_proxy指定、~/workspace/convMD）"
+取得経路: "保存ツール（no_proxy指定、~/workspace/保存ツール）"
 エビデンス水準: "公式サイト原文抽出"
-注記: "convMD抽出本文。画像ファイルは資料フォルダへ複写していない。検索抜粋ではなく保存本文の範囲で引用すること。"
+注記: "保存ツールで抽出本文。画像ファイルは資料フォルダへ複写していない。検索抜粋ではなく保存本文の範囲で引用すること。"
 ---
 
 > 原典URL: https://www.hawaiianqueencoffee.com/pages/contact
-> 取得日: 2026-12-29 / 取得経路: convMD / エビデンス水準: 公式サイト原文抽出
+> 取得日: 2026-12-29 / 取得経路: 保存ツール / エビデンス水準: 公式サイト原文抽出
 
 ---
 title: "Contact"

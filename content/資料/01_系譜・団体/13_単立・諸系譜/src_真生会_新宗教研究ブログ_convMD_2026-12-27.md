@@ -1,18 +1,18 @@
 ---
-title: "src_真生会_新宗教研究ブログ_convMD_2026-12-27"
+title: "src_真生会_新宗教研究ブログ_保存ツール_2026-12-27"
 source: "https://newreligions.ldblog.jp/archives/19688498.html"
 created_at: "2026-12-27"
 tags: [evidence]
-evidence_level: "二次資料ブログ本文（2012年11月3日記事）。沿革・信者数等の単独出典であり、現代表・現況の裏付けではない。convMD取得テキストであり原典そのものではない"
+evidence_level: "二次資料ブログ本文（2012年11月3日記事）。沿革・信者数等の単独出典であり、現代表・現況の裏付けではない。保存ツールで取得テキストであり原典そのものではない"
 ---
 
-# src_真生会_新宗教研究ブログ_convMD_2026-12-27
+# src_真生会_新宗教研究ブログ_保存ツール_2026-12-27
 
 - 原典URL: https://newreligions.ldblog.jp/archives/19688498.html
 - 取得日: 2026-12-27
-- 取得経路: convMD（~/workspace/convMD、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli、--output-dir /tmp/groupC_conv 経由で本ファイルへ保存）
-- エビデンス水準: 二次資料ブログ本文（2012年11月3日記事）。沿革・信者数等の単独出典であり、現代表・現況の裏付けではない。convMD取得テキストであり原典そのものではない。
-- 画像リンクはconvMD出力の相対パス（images/）のままで、本資料フォルダへ画像は保存していない。
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli、--output-dir /tmp/groupC_conv 経由で本ファイルへ保存）
+- エビデンス水準: 二次資料ブログ本文（2012年11月3日記事）。沿革・信者数等の単独出典であり、現代表・現況の裏付けではない。保存ツールで取得テキストであり原典そのものではない。
+- 画像リンクは保存ツール出力の相対パス（images/）のままで、本資料フォルダへ画像は保存していない。
 
 ・創始者　桑田道教
 

@@ -8,7 +8,7 @@ tags:
 published_at: "2022-01-01"
 ---
 
-> エビデンス水準: convMD取得テキスト（2026-12-27取得。原典そのものではない。原典URLはfrontmatterのsource欄）。画像参照は除去した。
+> エビデンス水準: 保存ツールで取得テキスト（2026-12-27取得。原典そのものではない。原典URLは冒頭記録の原典URL欄）。画像参照は除去した。
 
 
 | Kalaw's fight for Philippine Masonic sovereignty                                                        **Nicolas G. Ricafrente** |   | 

@@ -10,7 +10,7 @@ quality_flags:
   - "表の崩れの疑い（9 箇所）"
 ---
 
-> エビデンス記録：原典URL https://statinja.gov.jm/Census/Census2011/Census%202011%20data%20from%20website.pdf ／取得日 2026-12-27 ／取得経路 convMD（--evidence-theme指定） ／エビデンス水準 公的統計PDFのconvMD抽出（教区別人口表等。宗教別表は抽出範囲に含まれず） ／convMD取得テキストであり原典そのものではない。
+> エビデンス記録：原典URL https://statinja.gov.jm/Census/Census2011/Census%202011%20data%20from%20website.pdf ／取得日 2026-12-27 ／取得経路 保存ツール（--evidence-theme指定） ／エビデンス水準 公的統計PDFの保存ツールで抽出（教区別人口表等。宗教別表は抽出範囲に含まれず） ／保存ツールで取得テキストであり原典そのものではない。
 
 
 2011 Census of Population & Housing – Jamaica

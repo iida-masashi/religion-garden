@@ -2,8 +2,8 @@
 
 - 原典URL: https://www.koreatimes.co.kr/southkorea/globalcommunity/20080909/first-indian-temple-opens-in-seoul?utm_source=legacy_url&utm_medium=redirect&utm_campaign=news_manager_id
 - 取得日: 2026-12-29
-- 取得経路: convMD（~/workspace/convMD、no_proxy指定、--output-dir経由で保存後に本ファイル名へ配置。画像リンクは未保存のため除去）
-- エビデンス水準: 新聞記事・原文抽出（convMD、2008年）
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy指定、--output-dir経由で保存後に本ファイル名へ配置。画像リンクは未保存のため除去）
+- エビデンス水準: 新聞記事・原文抽出（保存ツール、2008年）
 - 韓国語原文（要点）: Haebangchon center is a branch of ISKCON. Very soon a vegetarian restaurant will be opened up at the temple.
 - 日本語訳（要点）: 2008年、解放村ISKCONセンターで菜食レストラン開店予定と報じる。実現・現況は未確認。
 

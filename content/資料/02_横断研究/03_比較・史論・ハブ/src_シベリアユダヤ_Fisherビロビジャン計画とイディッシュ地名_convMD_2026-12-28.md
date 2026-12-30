@@ -8,7 +8,7 @@ tags:
 quality_score: 100
 ---
 
-> 取得記録：原典URL https://dipot.ulb.ac.be/dspace/bitstream/2013/115224/2/FISHER.pdf／取得日 2026-12-28／取得経路 convMD／水準 学会報告論文PDF（Axel Fisher、IPHS 2012頃）。イディッシュ地名一覧を含む。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://dipot.ulb.ac.be/dspace/bitstream/2013/115224/2/FISHER.pdf／取得日 2026-12-28／取得経路 保存ツール／水準 学会報告論文PDF（Axel Fisher、IPHS 2012頃）。イディッシュ地名一覧を含む。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 **15th INTERNATIONAL PLANNING HISTORY SOCIETY CONFERENCE**

@@ -9,7 +9,7 @@ author: "Abhinav Chakraborty"
 published_at: "2026-10-17"
 ---
 
-> 取得記録：原典URL https://indianexpress.com/article/explained/explained-history/cochin-jews-kerala-history-10925584/lite/／取得日 2026-12-27／取得経路 convMD／水準 報道解説記事原文のconvMD取得テキスト（補助。Shalva Weil談話を含む）。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://indianexpress.com/article/explained/explained-history/cochin-jews-kerala-history-10925584/lite/／取得日 2026-12-27／取得経路 保存ツール／水準 報道解説記事原文の保存ツールで取得テキスト（補助。Shalva Weil談話を含む）。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 Two recent incidents in Kochi — an [**attempted arson**](https://indianexpress.com/article/india/ancient-kerala-synagogue-ernakulam-police-extremist-links-arson-attack-10921109/) near the Kadavumbhagam Synagogue in Ernakulam Market on Monday (October 12) and a fire at Fort Kochi’s [**heritage structure**](https://indianexpress.com/article/india/koder-house-portugese-kerala-jewish-community-fire-10900624/) Koder House on September 29 — have brought the tiny community of Keralam’s Jews into focus.

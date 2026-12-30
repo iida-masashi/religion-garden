@@ -8,7 +8,7 @@ tags:
 quality_score: 100
 ---
 
-> 取得記録：原典URL https://www.cambridge.org/core/services/aop-cambridge-core/content/view/79FF969AF5E52227A1723D849662601C/S0090599222000708a.pdf/jewishness_without_jews_ontological_security_ethnonationalism_and_the_social_power_of_analogical_reasoning_in_postcolonial_nigeria.pdf／取得日 2026-12-27／取得経路 convMD（Parallelフォールバック経由のものはfrontmatterに明記）／水準 査読付き論文原文（Nationalities Papers 2022、オープンアクセス）のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://www.cambridge.org/core/services/aop-cambridge-core/content/view/79FF969AF5E52227A1723D849662601C/S0090599222000708a.pdf/jewishness_without_jews_ontological_security_ethnonationalism_and_the_social_power_of_analogical_reasoning_in_postcolonial_nigeria.pdf／取得日 2026-12-27／取得経路 保存ツール（Web取得サービスフォールバック経由のものは冒頭記録に明記）／水準 査読付き論文原文（Nationalities Papers 2022、オープンアクセス）の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 Nationalities Papers (2022), 1–29 doi:10.1017/nps.2022.70

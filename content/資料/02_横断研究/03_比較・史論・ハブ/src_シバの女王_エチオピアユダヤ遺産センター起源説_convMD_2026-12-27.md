@@ -1,11 +1,11 @@
 ---
 原典URL: https://ethiopianjhc.org.il/en/ethiopian-jewry/about-ethiopian-jewry/
 取得日: 2026-12-27
-取得経路: convMD
+取得経路: 保存ツール
 エビデンス水準: 研究機関・団体の公式解説本文
 ---
 
-> convMD取得テキストであり、原典そのものではない。
+> 保存ツールで取得テキストであり、原典そのものではない。
 
 ---
 title: "About Ethiopian Jewry"

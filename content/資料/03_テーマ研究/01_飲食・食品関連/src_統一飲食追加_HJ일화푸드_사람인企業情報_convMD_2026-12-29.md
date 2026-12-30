@@ -2,10 +2,10 @@
 evidence_header:
   原典URL: "https://www.saramin.co.kr/zf_user/company-info/view/csn/QWg4RWFNUW95ZWFDeUVyUzRjUnQxZz09/company_nm/%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%9D%BC%ED%99%94%ED%91%B8%EB%93%9C"
   取得日: "2026-12-29"
-  取得経路: "convMD（no_proxy指定、uv run python -m convmd.cli）"
+  取得経路: "保存ツール（no_proxy指定、uv run python -m convmd.cli）"
   エビデンス水準: "二次企業情報抽出"
   資料名: "사람인企業情報（NICE由来と表示）"
-  注記: "convMD抽出テキストであり原典そのものではない。画像リンクは抽出先相対パスの場合がある"
+  注記: "保存ツールで抽出テキストであり原典そのものではない。画像リンクは抽出先相対パスの場合がある"
 ---
 
 ---

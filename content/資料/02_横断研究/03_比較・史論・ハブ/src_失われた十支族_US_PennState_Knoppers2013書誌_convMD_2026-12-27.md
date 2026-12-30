@@ -2,17 +2,17 @@
 evidence_header: "失われた十支族・アメリカ側調査"
 原典URL: "https://books.google.com/books?id=YAgZUPT6CusC"
 取得日: "2026-12-27"
-取得経路: "convMD直接取得（Google Books書誌ページ）"
+取得経路: "保存ツール直接取得（Google Books書誌ページ）"
 水準: "書誌・出版社要約（学術書本文未取得・有料）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://books.google.com/books?id=YAgZUPT6CusC
 > - 取得日: 2026-12-27
-> - 取得経路: convMD直接取得（Google Books書誌ページ）
+> - 取得経路: 保存ツール直接取得（Google Books書誌ページ）
 > - 水準: 書誌・出版社要約（学術書本文未取得・有料）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Jews and Samaritans"

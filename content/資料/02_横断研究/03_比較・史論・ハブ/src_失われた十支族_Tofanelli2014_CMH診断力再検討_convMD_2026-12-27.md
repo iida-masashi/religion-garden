@@ -9,7 +9,7 @@ author: "Sergio Tofanelli; Luca Taglioli; Stefania Bertoncini; Paolo Francalacci
 published_at: "2014-11-10"
 ---
 
-> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC4229899/／取得日 2026-12-27／取得経路 convMD／水準 学術論文原文（PMC公開版）のconvMD取得テキスト。原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC4229899/／取得日 2026-12-27／取得経路 保存ツール／水準 学術論文原文（PMC公開版）の保存ツールで取得テキスト。原典そのものではない。画像参照は除去した。
 
 
 ## Abstract

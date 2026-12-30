@@ -6,18 +6,18 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!info] エビデンス情報
 > 原典URL: https://www.shima.mctv.ne.jp/~newlife/dendoukirikuti.htm
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック）
+> 取得経路: 保存ツール（Web取得サービスフォールバック）
 > 水準: 主張側団体公式系ページ（伝道切り口の対話形式）
-> 留保: 文字化けした直接取得分ではなくParallel抽出分を保存。 convMD取得テキストは原典そのものではない。主張側の解釈であり事実として扱わない。
+> 留保: 文字化けした直接取得分ではなくParallel抽出分を保存。 保存ツールで取得テキストは原典そのものではない。主張側の解釈であり事実として扱わない。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.shima.mctv.ne.jp/~newlife/dendoukirikuti.htm
+> Web取得サービス経由（原典ではない）。原典URL: https://www.shima.mctv.ne.jp/~newlife/dendoukirikuti.htm
 
 [HOMEへ戻る](https://www.shima.mctv.ne.jp/~newlife/index.html)  
 

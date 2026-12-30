@@ -11,9 +11,9 @@ published_at: "2024-01-16"
 > [!note] エビデンス情報
 > - 原典URL: https://www.bibleodyssey.org/articles/who-wrote-the-bible/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: SBL Bible Odyssey学術概説のconvMD取得テキスト
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール
+> - エビデンス水準: SBL Bible Odyssey学術概説の保存ツールで取得テキスト
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 Ancient writers didn’t write by the standards we use today. They didn’t have the same ideas about intellectual property and plagiarism that we have, so writing in someone else’s name or without citing sources was acceptable. Often writers (or rather scribes) were working for a king, producing what we might consider propaganda. The identity of an author was therefore not important, and so ancient texts very rarely say who composed them.

@@ -12,9 +12,9 @@ published_at: "2026-01-01"
 > [!info] エビデンス情報
 > - 原典URL: https://www.homeschool.fit/read/book/the-travels-of-marco-polo/chapter-xliv
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 一次資料の英訳転載（Yule訳、転載サイト経由）。甘州のキリスト教徒は立派な教会3つを持つ
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 The Travels of Marco Polo · Chapter XLIV
 

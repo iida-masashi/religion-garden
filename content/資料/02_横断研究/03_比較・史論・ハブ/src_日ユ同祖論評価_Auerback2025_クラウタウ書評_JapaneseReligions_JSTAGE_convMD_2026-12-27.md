@@ -11,9 +11,9 @@ quality_score: 100
 > [!info] エビデンス情報
 > - 原典URL: https://www.jstage.jst.go.jp/article/jrxisjp/46/2/46_208/_pdf/-char/en
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（PDF抽出）
-> - 水準: 学術誌書評全文（J-STAGE PDFのconvMD抽出。クラウタウ著書本文ではない。書評見出しの著者名表記はKlatau、本文はKlautau）
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 取得経路: 保存ツール（PDF抽出）
+> - 水準: 学術誌書評全文（J-STAGE PDFの保存ツールで抽出。クラウタウ著書本文ではない。書評見出しの著者名表記はKlatau、本文はKlautau）
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 ## 208 Japanese Religions 46/2 • 2025
 

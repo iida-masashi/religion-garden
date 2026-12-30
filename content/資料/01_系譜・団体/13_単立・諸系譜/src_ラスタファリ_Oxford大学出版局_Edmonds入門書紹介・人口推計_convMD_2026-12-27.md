@@ -6,13 +6,13 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス記録：原典URL https://www.oupjapan.co.jp/en/products/detail/13350 ／取得日 2026-12-27 ／取得経路 convMD（--evidence-theme指定） ／エビデンス水準 学術書の出版社紹介ページ（書誌・推計の所在）。接続切断のためParallel web_fetch経由テキスト ／convMD取得テキストであり原典そのものではない。
+> エビデンス記録：原典URL https://www.oupjapan.co.jp/en/products/detail/13350 ／取得日 2026-12-27 ／取得経路 保存ツール（--evidence-theme指定） ／エビデンス水準 学術書の出版社紹介ページ（書誌・推計の所在）。接続切断のためWeb取得サービス経由テキスト ／保存ツールで取得テキストであり原典そのものではない。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.oupjapan.co.jp/en/products/detail/13350
+> Web取得サービス経由（原典ではない）。原典URL: https://www.oupjapan.co.jp/en/products/detail/13350
 
 * Description
 * Index

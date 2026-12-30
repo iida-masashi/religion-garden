@@ -8,7 +8,7 @@ tags:
 quality_score: 100
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD直接取得（公式PDF）／エビデンス水準: 団体公式原文全文（convMD変換、英語。2段組PDFのため行順の乱れあり）／原典URL: https://www.igmg.org/wp-content/uploads/2021/02/Independent_ENG.pdf （2021年2月アップロード。会長インタビュー形式の自己説明であり、数値は自己申告）
+> 取得日: 2026-12-27／取得経路: 保存ツール直接取得（公式PDF）／エビデンス水準: 団体公式原文全文（保存ツール変換、英語。2段組PDFのため行順の乱れあり）／原典URL: https://www.igmg.org/wp-content/uploads/2021/02/Independent_ENG.pdf （2021年2月アップロード。会長インタビュー形式の自己説明であり、数値は自己申告）
 
 
 ### The history and the present of the IGMG

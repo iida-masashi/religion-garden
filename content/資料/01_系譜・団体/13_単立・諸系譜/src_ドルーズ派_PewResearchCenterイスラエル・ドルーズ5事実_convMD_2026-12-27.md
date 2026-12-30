@@ -2,11 +2,11 @@
 evidence_for: ドルーズ派
 original_url: "https://www.pewresearch.org/short-reads/2016/03/21/5-facts-about-israeli-druze-a-unique-religious-and-ethnic-group/"
 retrieved: "2026-12-27"
-route: "convMD（直接抽出）"
-evidence_level: "調査機関公表記事のconvMD抽出（2016年調査紹介）"
+route: "保存ツール（直接抽出）"
+evidence_level: "調査機関公表記事の保存ツールで抽出（2016年調査紹介）"
 ---
 
-> エビデンス記録：原典URL https://www.pewresearch.org/short-reads/2016/03/21/5-facts-about-israeli-druze-a-unique-religious-and-ethnic-group/ ／ 取得日 2026-12-27 ／ 取得経路 convMD（直接抽出） ／ エビデンス水準：調査機関公表記事のconvMD抽出（2016年調査紹介）。本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> エビデンス記録：原典URL https://www.pewresearch.org/short-reads/2016/03/21/5-facts-about-israeli-druze-a-unique-religious-and-ethnic-group/ ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（直接抽出） ／ エビデンス水準：調査機関公表記事の保存ツールで抽出（2016年調査紹介）。本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "5 facts about Israeli Druze, a unique religious and ethnic group"

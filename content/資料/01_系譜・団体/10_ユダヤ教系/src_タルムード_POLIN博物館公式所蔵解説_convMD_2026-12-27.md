@@ -6,17 +6,17 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 > [!note] エビデンス情報
 > - 原典URL: https://kolekcje.polin.pl/en/babylonian-talmud-tractates-sukkah-and-megillah-jerusalem-talmud-tractate-shekalim
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: 博物館公式所蔵解説のconvMD取得テキスト（Parallelフォールバック経由）。篇数の根拠
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール
+> - エビデンス水準: 博物館公式所蔵解説の保存ツールで取得テキスト（Web取得サービスフォールバック経由）。篇数の根拠
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://kolekcje.polin.pl/en/babylonian-talmud-tractates-sukkah-and-megillah-jerusalem-talmud-tractate-shekalim
+> Web取得サービス経由（原典ではない）。原典URL: https://kolekcje.polin.pl/en/babylonian-talmud-tractates-sukkah-and-megillah-jerusalem-talmud-tractate-shekalim
 
 more
 * [Declaration of Accessibility](https://kolekcje.polin.pl/en/declaration-accessibility)

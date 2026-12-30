@@ -9,7 +9,7 @@ author: "Japan Science; Technology Agency"
 published_at: "2009-01-01"
 ---
 
-> エビデンス水準: 番組概要の転載（二次）。原典URL: https://researchmap.jp/k-imai/media_coverage/46951875。取得日: 2026-12-27。取得経路: convMD。
+> エビデンス水準: 番組概要の転載（二次）。原典URL: https://researchmap.jp/k-imai/media_coverage/46951875。取得日: 2026-12-27。取得経路: 保存ツール。
 
 
 

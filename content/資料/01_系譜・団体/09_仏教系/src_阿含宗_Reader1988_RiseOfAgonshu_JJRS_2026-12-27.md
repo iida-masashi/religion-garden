@@ -10,8 +10,8 @@ quality_score: 100
 
 > 原典URL: https://nirc.nanzan-u.ac.jp/journal/6/article/737/pdf/download
 > 取得日: 2026-12-27
-> 取得経路: convMD（PDF抽出）
-> エビデンス水準: 学術論文の原文抽出（Japanese Journal of Religious Studies 15/4, 1988, pp.235-261）。OCR由来の文字化け・分綴を含む。convMD抽出テキストは原典そのものではない。画像は保存対象外。
+> 取得経路: 保存ツール（PDF抽出）
+> エビデンス水準: 学術論文の原文抽出（Japanese Journal of Religious Studies 15/4, 1988, pp.235-261）。OCR由来の文字化け・分綴を含む。保存ツールで抽出テキストは原典そのものではない。画像は保存対象外。
 
 
 Japanese Journal of Religious Studies 1988 15/4

@@ -1,9 +1,9 @@
 ---
 title: "Wikipedia「出雲大社教」脚注（『出雲大社教教規』の書誌引用）"
 source_url: "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE%E6%95%99"
-retrieved_via: "Firecrawl scrape/search (api.firecrawl.dev/v2)"
+retrieved_via: "Web取得サービス scrape/search (api.firecrawl.dev/v2)"
 retrieved_at: "2026-12-19"
-note: "Firecrawl経由のテキストは原典ではない。原典URLは source_url を参照。"
+note: "Web取得サービス経由のテキストは原典ではない。原典URLは source_url を参照。"
 evidence_level: "二次資料（Wikipedia）。版・取得日未記録"
 ---
 
@@ -13,7 +13,7 @@ evidence_level: "二次資料（Wikipedia）。版・取得日未記録"
 # Wikipedia「出雲大社教」脚注（『出雲大社教教規』の書誌引用）
 
 - 原典URL: https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE%E6%95%99
-- 取得経路: Firecrawl経由（2026-12-19）
+- 取得経路: Web取得サービス経由（2026-12-19）
 - Firecrawl経由のテキストは原典ではない。原典は上記URLで確認すること。
 
 ---

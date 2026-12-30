@@ -1,9 +1,9 @@
 > エビデンス情報
 > - 原典URL: https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=ha100561264
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 書誌スタブ（ペンシルベニア大学Online Books Page。1878年版のHathiTrustページ画像へのリンク、Record 100561264）
-> - convMD取得テキストは原典そのものではない。
+> - 保存ツールで取得テキストは原典そのものではない。
 
 ---
 

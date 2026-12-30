@@ -9,7 +9,7 @@ author: "PTI"
 published_at: "2025-11-25"
 ---
 
-> 取得記録：原典URL https://www.thehindu.com/news/national/israel-approves-proposal-to-bring-all-remaining-5800-jews-from-indias-northeast/article70321468.ece／取得日 2026-12-27／取得経路 convMD／水準 報道記事原文のconvMD取得テキスト。原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.thehindu.com/news/national/israel-approves-proposal-to-bring-all-remaining-5800-jews-from-indias-northeast/article70321468.ece／取得日 2026-12-27／取得経路 保存ツール／水準 報道記事原文の保存ツールで取得テキスト。原典そのものではない。画像参照は除去した。
 
 
 Israel's government has approved a proposal to bring all the remaining 5,800 Jews from India's north-eastern region, commonly referred to as Bnei Menashe, over the next five years.

@@ -10,9 +10,9 @@ evidence_level: "二次資料（Wikipedia英語版。Reader & Baffelli 2018等�
 
 > 原典URL: https://en.wikipedia.org/wiki/Agon_Shu
 > 取得日: 2026-12-27
-> 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）
+> 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）
 > エビデンス水準: 二次資料（Wikipedia英語版。Reader & Baffelli 2018等の学術書を引用する箇所を含むが、本ファイル自体は学術書原文ではない）
-> 注意: convMD抽出テキストであり、原典そのものではない。
+> 注意: 保存ツールで抽出テキストであり、原典そのものではない。
 
 Japanese new religion
 

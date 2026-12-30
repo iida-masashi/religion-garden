@@ -7,7 +7,7 @@ tags:
   - "office"
 quality_score: 100
 ---
-> 取得記録：原典URL https://dn720004.ca.archive.org/0/items/the-genome-wide-structure-of-the-jewish-people-2010_202209/The%20genome-wide%20structure%20of%20the%20Jewish%20people%20(2010).pdf／取得日 2026-12-27／取得経路 convMD／Behar et al. 2010, Nature 466:238-242（DOI 10.1038/nature09103）の本文PDFをconvMDでMD化。水準：査読付き論文本文の取得テキスト。ただし取得先はInternet Archive上の第三者アップロードであり出版社公式配布ではない。出版社ページは有料（39.95ドル表示）のため購入せず。画像参照行は除去した。
+> 取得記録：原典URL https://dn720004.ca.archive.org/0/items/the-genome-wide-structure-of-the-jewish-people-2010_202209/The%20genome-wide%20structure%20of%20the%20Jewish%20people%20(2010).pdf／取得日 2026-12-27／取得経路 保存ツール／Behar et al. 2010, Nature 466:238-242（DOI 10.1038/nature09103）の本文PDFを保存ツールでMD化。水準：査読付き論文本文の取得テキスト。ただし取得先はInternet Archive上の第三者アップロードであり出版社公式配布ではない。出版社ページは有料（39.95ドル表示）のため購入せず。画像参照行は除去した。
 
 
 Vol 466 | 8 July 2010 | doi:10.1038/nature09103

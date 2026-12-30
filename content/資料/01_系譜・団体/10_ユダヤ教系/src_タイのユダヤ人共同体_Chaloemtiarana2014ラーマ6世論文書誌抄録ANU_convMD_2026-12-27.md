@@ -1,8 +1,8 @@
 > 原典URL: https://openresearch-repository.anu.edu.au/entities/publication/7e41726b-957d-40c6-8c46-2f0c38cf27f3
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック経由）
+> 取得経路: 保存ツール（Web取得サービスフォールバック経由）
 > 水準: 学術論文の書誌・抄録ページ本文（論文全文は未取得）
-> 注: convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 ---
 
@@ -17,7 +17,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://openresearch-repository.anu.edu.au/entities/publication/7e41726b-957d-40c6-8c46-2f0c38cf27f3
+> Web取得サービス経由（原典ではない）。原典URL: https://openresearch-repository.anu.edu.au/entities/publication/7e41726b-957d-40c6-8c46-2f0c38cf27f3
 
 Skip to main content
 

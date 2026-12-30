@@ -9,7 +9,7 @@ author: "Raheel Qamar; Qasim Ayub; Aisha Mohyuddin; Agnar Helgason; Kehkashan Ma
 published_at: "2002-03-15"
 ---
 
-> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC447589/／取得日 2026-12-27／取得経路 convMD／水準 学術論文原文（PMC公開版）のconvMD取得テキスト。原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC447589/／取得日 2026-12-27／取得経路 保存ツール／水準 学術論文原文（PMC公開版）の保存ツールで取得テキスト。原典そのものではない。画像参照は除去した。
 
 
 ## Abstract

@@ -23,7 +23,7 @@ evidence_flags: "既存evidence_type: primary_source_based；同一source URLの
 # 日本聖道教団本宮に行った話（アンモの目）
 
 > 出典: [note: 日本聖道教団本宮に行った話｜アンモの目](https://note.com/yu_ya624/n/naa846aae076d)（公開日: 2026年2月17日）  
-> 取得ツール: convMD (Playwright rendering engine)
+> 取得ツール: 保存ツール (Playwright rendering engine)
 
 ---
 

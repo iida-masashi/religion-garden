@@ -9,7 +9,7 @@ author: "Jordyn Haime; Made"
 published_at: "2026-04-14"
 ---
 
-> 取得記録：原典URL https://madeinchinajournal.com/2026/04/14/from-revival-to-erasure-ebbs-and-flows-of-judaism-in-kaifeng/／取得日 2026-12-27／取得経路 convMD／水準 学術系ジャーナル寄稿（現地調査含む）原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://madeinchinajournal.com/2026/04/14/from-revival-to-erasure-ebbs-and-flows-of-judaism-in-kaifeng/／取得日 2026-12-27／取得経路 保存ツール／水準 学術系ジャーナル寄稿（現地調査含む）原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 [Jordyn Haime](https://madeinchinajournal.com/author/jordyn-haime/)
 

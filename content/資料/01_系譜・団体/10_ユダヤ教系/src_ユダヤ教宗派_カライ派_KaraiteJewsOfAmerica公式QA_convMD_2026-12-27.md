@@ -1,8 +1,8 @@
 > 原典URL: https://karaites.org/questions-answers/
 > 取得日: 2026-12-27
-> 取得経路: convMD
-> 水準: 公式サイト本文（convMD取得）
-> 注: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得経路: 保存ツール
+> 水準: 公式サイト本文（保存ツールで取得）
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Questions and Answers"

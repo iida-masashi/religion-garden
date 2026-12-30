@@ -1,11 +1,11 @@
 ---
 原典URL: http://virtualqumran.huji.ac.il/moreInfo/PublicationControversy.htm
 取得日: 2026-12-27
-取得経路: convMD
-エビデンス水準: 大学（ヘブライ大学）解説本文（Parallelフォールバック経由）
+取得経路: 保存ツール
+エビデンス水準: 大学（ヘブライ大学）解説本文（Web取得サービスフォールバック経由）
 ---
 
-> convMD取得テキストであり、原典そのものではない。
+> 保存ツールで取得テキストであり、原典そのものではない。
 
 ---
 ---
@@ -19,7 +19,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: http://virtualqumran.huji.ac.il/moreInfo/PublicationControversy.htm
+> Web取得サービス経由（原典ではない）。原典URL: http://virtualqumran.huji.ac.il/moreInfo/PublicationControversy.htm
 
 Publication and Controversy |Publication and Controversy
 

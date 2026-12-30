@@ -10,8 +10,8 @@ evidence_flags: "原典URL未記録（未確認）"
 # 最終調査バッチE 系譜・団体（14〜16）
 
 - 取得日: 2026-12-14
-- 取得方法: Parallel MCP web_search（18ノート取得時点でHTTP 429のため停止）およびbrowser.search
-- 注意: Parallel MCPおよびbrowser.searchの検索抜粋は原典そのものではない。本文の事実は下記原典URLの掲載内容に基づき、二次資料・教団公表値はその旨を分離して記録する。ログイン必須・有料・承認待ちサイトはスキップした。Parallel MCPは18ノート取得時点でHTTP 429が発生したため使用を停止し、browser.searchへ切り替えた。
+- 取得方法: Web取得サービス web_search（18ノート取得時点でHTTP 429のため停止）およびbrowser.search
+- 注意: Web取得サービスおよびbrowser.searchの検索抜粋は原典そのものではない。本文の事実は下記原典URLの掲載内容に基づき、二次資料・教団公表値はその旨を分離して記録する。ログイン必須・有料・承認待ちサイトはスキップした。Web取得サービスは18ノート取得時点でHTTP 429が発生したため使用を停止し、browser.searchへ切り替えた。
 
 ## 原典URL
 

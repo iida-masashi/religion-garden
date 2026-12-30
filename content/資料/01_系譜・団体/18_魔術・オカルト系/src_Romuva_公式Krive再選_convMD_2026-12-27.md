@@ -9,7 +9,7 @@ author: "Inija Trinkunienė"
 published_at: "2025-10-06"
 ---
 
-> 一次資料（convMD保存）。原典URLはfrontmatterのsource、取得日2026-12-27、取得経路convMD。画像参照は保存対象外のため除去した。Parallel経由分は本文中の明記に従い原典そのものではない。
+> 一次資料（保存済み）。原典URLは冒頭記録の原典URL、取得日2026-12-27、取得経路保存ツール。画像参照は保存対象外のため除去した。Web取得サービス経由分は本文中の明記に従い原典そのものではない。
 
 Spalio 5 d., sekmadienį, Vilniuje įvykusioje Senovės baltų religinės bendrijos „Romuva“ Didžiojoje Krivulėje trečiajai kadencijai Krivės pareigoms išrinkta vaidilė Inija Trinkūnienė.
 

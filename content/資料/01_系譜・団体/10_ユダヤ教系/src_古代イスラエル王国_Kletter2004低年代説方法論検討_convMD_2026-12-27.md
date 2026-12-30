@@ -12,9 +12,9 @@ quality_flags:
 > [!note] エビデンス情報
 > - 原典URL: http://www.archive.org/download/kletter/kletter.pdf
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: 学術論文（ZDPV 120, 2004）PDFのconvMD取得テキスト。低年代説の方法論検討
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール
+> - エビデンス水準: 学術論文（ZDPV 120, 2004）PDFの保存ツールで取得テキスト。低年代説の方法論検討
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # Chronology and United Monarchy

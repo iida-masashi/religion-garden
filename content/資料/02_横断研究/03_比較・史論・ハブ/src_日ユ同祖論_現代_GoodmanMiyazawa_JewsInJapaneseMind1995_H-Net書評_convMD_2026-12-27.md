@@ -12,9 +12,9 @@ published_at: "1998-01-01"
 > [!info] エビデンス情報
 > 原典URL: https://www.h-net.org/reviews/showrev.php?id=1848
 > 取得日: 2026-12-27
-> 取得経路: convMD
+> 取得経路: 保存ツール
 > 水準: 学術書評（H-Net Reviews、1998年3月掲載表示）
-> 留保: 原著全文ではない。書評者の要約。convMD取得テキストは原典そのものではない。
+> 留保: 原著全文ではない。書評者の要約。保存ツールで取得テキストは原典そのものではない。
 
 ![](images/pdf_30a0e0cb.gif) 
 

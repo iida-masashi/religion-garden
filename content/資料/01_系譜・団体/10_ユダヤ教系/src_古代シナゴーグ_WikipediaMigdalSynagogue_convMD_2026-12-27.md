@@ -9,9 +9,9 @@ tags:
 > [!note] エビデンス情報
 > - 原典URL: https://en.wikipedia.org/wiki/Migdal_Synagogue
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 二次資料（Wikipedia。IAA発表の引用を含む）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 Ancient former synagogue of Magdala, Galilee, Israel

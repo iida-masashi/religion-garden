@@ -8,7 +8,7 @@ tags:
 published_at: "2026-11-01"
 ---
 
-> 取得記録：原典URL https://glottolog.org/resource/reference/id/547596／取得日 2026-12-27／取得経路 convMD（no_proxy指定）／水準 書誌スタブのみ（Glottolog）。本文はBrill有料書籍Handbook of Jewish Languages収録章で未取得・購入せず。ブハリ／ユーフリ（ユダヤ・タート）区別の書誌根拠。convMD取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
+> 取得記録：原典URL https://glottolog.org/resource/reference/id/547596／取得日 2026-12-27／取得経路 保存ツール（no_proxy指定）／水準 書誌スタブのみ（Glottolog）。本文はBrill有料書籍Handbook of Jewish Languages収録章で未取得・購入せず。ブハリ／ユーフリ（ユダヤ・タート）区別の書誌根拠。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
 
 Borjian, Habib. 2015. Judeo-Iranian Languages. In Lily Kahn and Aaron D. Rubin (eds.), Handbook of Jewish languages, 234-296. Leiden: Brill.
 

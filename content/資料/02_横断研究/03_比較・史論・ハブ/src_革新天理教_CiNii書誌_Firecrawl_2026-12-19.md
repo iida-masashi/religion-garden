@@ -1,9 +1,9 @@
 ---
-title: "CiNii書誌ページ（Firecrawl取得）"
+title: "CiNii書誌ページ（Web取得サービス取得）"
 source_url: "https://cir.nii.ac.jp/crid/1050292240215732096"
-retrieved_via: "Firecrawl scrape (api.firecrawl.dev/v2/scrape)"
+retrieved_via: "Web取得サービス scrape (api.firecrawl.dev/v2/scrape)"
 retrieved_at: "2026-12-19"
-note: "Firecrawl経由のテキストは原典ではない。原典URLは source_url を参照。"
+note: "Web取得サービス経由のテキストは原典ではない。原典URLは source_url を参照。"
 firecrawl_http_status: 200
 page_status_code: 200
 credits_used: 1
@@ -16,7 +16,7 @@ evidence_level: "経由取得テキスト（原典ではない。取得経路は
 # CiNii書誌ページ
 
 - 原典URL: https://cir.nii.ac.jp/crid/1050292240215732096
-- 取得経路: Firecrawl経由（2026-12-19、再調査第2弾）
+- 取得経路: Web取得サービス経由（2026-12-19、再調査第2弾）
 
 ---
 

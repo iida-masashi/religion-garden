@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://projects.mcah.columbia.edu/jaanus/record/torii
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）
+> - 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）
 > - 水準: 大学研究データベース解説（JAANUS）
-> - 注意: convMD抽出テキストは原典そのものではない。画像は保存対象外として除去した。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。画像は保存対象外として除去した。
 
 ---
 title: "torii 鳥居 | JAANUS"
@@ -16,7 +16,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://projects.mcah.columbia.edu/jaanus/record/torii
+> Web取得サービス経由（原典ではない）。原典URL: https://projects.mcah.columbia.edu/jaanus/record/torii
 
 # torii 鳥居
 

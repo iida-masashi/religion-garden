@@ -1,9 +1,9 @@
 > [!info] エビデンス記録
 > - 原典URL: https://whc.unesco.org/en/decisions/505/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD内部Parallelフォールバック（convMD）
-> - 水準: UNESCO公式決定文のconvMD取得テキスト（convMD内部Parallel経由）
-> - convMD取得テキストであり原典そのものではない。画像参照は除去済み。
+> - 取得経路: 保存ツール内部Web取得サービスフォールバック（保存ツール）
+> - 水準: UNESCO公式決定文の保存ツールで取得テキスト（保存ツール内部Web取得サービス経由）
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照は除去済み。
 
 ---
 title: "UNESCO World Heritage Centre - Decision - 29 COM 8B.40 "
@@ -16,7 +16,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://whc.unesco.org/en/decisions/505/
+> Web取得サービス経由（原典ではない）。原典URL: https://whc.unesco.org/en/decisions/505/
 
 [World Heritage Convention](https://whc.unesco.org/en/) [Resolutions / Decisions](https://whc.unesco.org/en/decisions/) [29 COM 8B.40](https://whc.unesco.org/en/decisions/505)
 

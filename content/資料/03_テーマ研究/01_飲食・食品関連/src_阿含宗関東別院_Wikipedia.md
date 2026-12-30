@@ -5,10 +5,10 @@ created_at: "2026-12-20T09:33:21Z"
 tags:
   - "wikipedia"
   - "ja"
-evidence_level: "二次資料（Wikipedia、出典不足テンプレート付き）。convMD取得テキストであり原典ではない"
+evidence_level: "二次資料（Wikipedia、出典不足テンプレート付き）。保存ツールで取得テキストであり原典ではない"
 ---
 
-> エビデンス水準: 二次資料（Wikipedia、出典不足テンプレート付き）。convMD取得テキストであり原典ではない。取得日2026-12-20。
+> エビデンス水準: 二次資料（Wikipedia、出典不足テンプレート付き）。保存ツールで取得テキストであり原典ではない。取得日2026-12-20。
 
 [](https://ja.wikipedia.org/wiki/ファイル:Agonshu_20061221_0061.jpg)
 

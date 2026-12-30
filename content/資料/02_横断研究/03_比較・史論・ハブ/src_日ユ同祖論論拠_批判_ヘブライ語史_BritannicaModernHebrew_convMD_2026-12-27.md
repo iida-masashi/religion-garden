@@ -1,10 +1,10 @@
-# src_日ユ同祖論論拠_批判_ヘブライ語史_BritannicaModernHebrew_convMD_2026-12-27
+# src_日ユ同祖論論拠_批判_ヘブライ語史_BritannicaModernHebrew_保存ツール_2026-12-27
 
 - 原典URL: https://www.britannica.com/topic/Modern-Hebrew-language
 - 取得日: 2026-12-27
-- 取得経路: convMD（Parallel web_fetch経由。原典ではない）
-- エビデンス水準: 百科事典項目抽出（Parallel経由）
-- 用途: 日ユ同祖論の批判的論拠（追加分）。既存ノート未編集、材料収集のみ。convMD取得テキストは原典そのものではない。
+- 取得経路: 保存ツール（Web取得サービス経由。原典ではない）
+- エビデンス水準: 百科事典項目抽出（Web取得サービス経由）
+- 用途: 日ユ同祖論の批判的論拠（追加分）。既存ノート未編集、材料収集のみ。保存ツールで取得テキストは原典そのものではない。
 
 ---
 
@@ -19,7 +19,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/Modern-Hebrew-language
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/Modern-Hebrew-language
 
 [Modern Hebrew language](https://www.britannica.com/topic/Modern-Hebrew-language)
 

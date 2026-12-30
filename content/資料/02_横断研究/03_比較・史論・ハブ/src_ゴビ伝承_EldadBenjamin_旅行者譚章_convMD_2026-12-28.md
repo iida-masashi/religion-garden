@@ -12,9 +12,9 @@ published_at: "2024-03-14"
 > [!info] エビデンス情報
 > - 原典URL: https://EN.Wikisource.org/wiki/Chapters_on_Jewish_Literature/Chapter_20
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallel web_fetch経由の場合は本文frontmatterのextraction欄参照）
+> - 取得経路: 保存ツール（Web取得サービス経由の場合は本文冒頭記録のextraction欄参照）
 > - 水準: 19世紀末二次著作の翻刻。Eldad（約880年）・Benjamin of Tudelaの伝承要約
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 # Chapters on Jewish Literature/Chapter 20

@@ -8,7 +8,7 @@ tags:
 quality_score: 100
 ---
 
-> 取得記録：原典URL https://bibliotekanauki.pl/articles/1892074.pdf／取得日 2026-12-28／取得経路 convMD／水準 査読誌論文（European Spatial Research and Policy 28(1), 2021、Alessandro Vitale）のPDF抽出。2論文混在PDFのため他論文断片を含む。1959年数値等に疑義あり。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://bibliotekanauki.pl/articles/1892074.pdf／取得日 2026-12-28／取得経路 保存ツール／水準 査読誌論文（European Spatial Research and Policy 28(1), 2021、Alessandro Vitale）のPDF抽出。2論文混在PDFのため他論文断片を含む。1959年数値等に疑義あり。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 EUROPEAN SPATIAL RESEARCH AND POLICY EUROPEAN SPATIAL RESEARCH AND POLICY

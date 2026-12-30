@@ -11,9 +11,9 @@ published_at: "2024-01-16"
 > [!note] エビデンス情報
 > - 原典URL: https://www.bibleodyssey.org/articles/slavery-in-the-hebrew-bible/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 二次資料（SBL Bible Odyssey学術概説）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 Slavery, namely, the ownership of one person by another, was an institution in the ancient Near East and Israel, encompassing both fixed-term indenture of citizens and permanent slave status for outsiders.

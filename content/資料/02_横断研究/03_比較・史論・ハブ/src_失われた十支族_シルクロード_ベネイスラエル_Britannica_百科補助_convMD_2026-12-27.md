@@ -7,13 +7,13 @@ tags:
   - "parallel"
 published_at: "1998-07-20"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得記録：原典URL https://www.britannica.com/topic/Bene-Israel／取得日 2026-12-27／取得経路 convMD／水準 百科事典項目原文のconvMD取得テキスト（補助。1964年認定の確認用）。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.britannica.com/topic/Bene-Israel／取得日 2026-12-27／取得経路 保存ツール／水準 百科事典項目原文の保存ツールで取得テキスト（補助。1964年認定の確認用）。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/Bene-Israel
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/Bene-Israel
 
 [Bene Israel](https://www.britannica.com/topic/Bene-Israel)
 

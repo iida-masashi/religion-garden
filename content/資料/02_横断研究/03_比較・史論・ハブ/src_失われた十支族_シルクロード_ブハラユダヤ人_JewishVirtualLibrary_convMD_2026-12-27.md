@@ -8,7 +8,7 @@ tags:
 published_at: "2026-01-12"
 ---
 
-> 取得記録：原典URL https://jewishvirtuallibrary.org/bukharan-jews／取得日 2026-12-27／取得経路 convMD（no_proxy指定）／水準 補助・百科／共同体情報（JVL）。学術論文ではない。起源伝承は主張として分離。convMD取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
+> 取得記録：原典URL https://jewishvirtuallibrary.org/bukharan-jews／取得日 2026-12-27／取得経路 保存ツール（no_proxy指定）／水準 補助・百科／共同体情報（JVL）。学術論文ではない。起源伝承は主張として分離。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
 
 The term “Bukharan Jews” refers to the Central Asian Jews of the khanate of Bukhara, those of Samarkand, and the Ferghana Valley. Today, the region is divided between the former Soviet republics of [Uzbekistan](https://jewishvirtuallibrary.org/uzbekistan-virtual-jewish-history-tour), [Tajikistan](https://jewishvirtuallibrary.org/tajikistan-virtual-jewish-history-tour), and [Kyrgyzstan](https://jewishvirtuallibrary.org/kyrgyzstan-virtual-jewish-history-tour). The majority of Bukharan Jews live in the Uzbek cities of Samarkand, Bukhara, Tashkent, and Kokand, in Tajikistan's capital, Dushanbe, and in Kyrgyzstan's capital, Bishkek. Also, a large number of Bukharan Jews have made [*aliyah*](https://jewishvirtuallibrary.org/immigration-to-israel) and have congregated in Jerusalem.
 

@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2026-09-11"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得記録：原典URL https://www.iranicaonline.org/articles/judeo-persian-communities-iv-medieval-to-late-18th-century/?generate_pdf=1／取得日 2026-12-27／取得経路 convMD（no_proxy指定）／水準 学術百科（Encyclopaedia Iranica、コロンビア大学）。中世〜18世紀末のペルシャ語圏ユダヤ共同体（ブハラ・バルフ・カーブル等を含む）。convMD取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
+> 取得記録：原典URL https://www.iranicaonline.org/articles/judeo-persian-communities-iv-medieval-to-late-18th-century/?generate_pdf=1／取得日 2026-12-27／取得経路 保存ツール（no_proxy指定）／水準 学術百科（Encyclopaedia Iranica、コロンビア大学）。中世〜18世紀末のペルシャ語圏ユダヤ共同体（ブハラ・バルフ・カーブル等を含む）。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.iranicaonline.org/articles/judeo-persian-communities-iv-medieval-to-late-18th-century/?generate_pdf=1
+> Web取得サービス経由（原典ではない）。原典URL: https://www.iranicaonline.org/articles/judeo-persian-communities-iv-medieval-to-late-18th-century/?generate_pdf=1
 
 Vol. XV, Fasc. 1, pp. 103-108
 

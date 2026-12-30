@@ -2,7 +2,7 @@
 evidence_header: "日ユ同祖論・海外研究"
 原典URL: "https://en.asia.huji.ac.il/publications/jews-and-japanese-successful-outsiders"
 取得日: "2026-12-27"
-取得経路: "convMD試行（SPAシェルのため本文抽出失敗）＋検索抜粋"
+取得経路: "保存ツール試行（SPAシェルのため本文抽出失敗）＋検索抜粋"
 水準: "所在調査・検索抜粋（大学ページ本文は未取得、書籍本文も未取得）"
 注記: "未取得。検索抜粋水準であり、原文で確認したとは扱わない。"
 ---
@@ -10,7 +10,7 @@ evidence_header: "日ユ同祖論・海外研究"
 > [!note] エビデンス情報
 > - 原典URL: https://en.asia.huji.ac.il/publications/jews-and-japanese-successful-outsiders
 > - 取得日: 2026-12-27
-> - 取得経路: convMD試行（SPAシェルのため本文抽出失敗）＋検索抜粋
+> - 取得経路: 保存ツール試行（SPAシェルのため本文抽出失敗）＋検索抜粋
 > - 水準: 所在調査・検索抜粋（未取得）
 
 ## 検索抜粋で確認できる範囲

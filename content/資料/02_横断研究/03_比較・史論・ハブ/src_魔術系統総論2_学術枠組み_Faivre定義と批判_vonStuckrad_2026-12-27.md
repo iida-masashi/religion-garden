@@ -1,14 +1,14 @@
 ---
 原典URL: "https://pure.rug.nl/ws/portalfiles/portal/699785444/Esotericism_Disputed_Major_Debates_in_the_Field.PDF"
 取得日: "2026-12-27"
-取得経路: "convMD（--output-dir /tmp/convmd_c 経由で保存先へ移設、冒頭ヘッダのみ追記）"
+取得経路: "保存ツール（--output-dir /tmp/convmd_c 経由で保存先へ移設、冒頭ヘッダのみ追記）"
 エビデンス水準: "学術書章本文（Kocku von Stuckrad, Esotericism Disputed, 2016、大学リポジトリ公開PDF）。Faivre 4+2特徴と批判の二次的整理を含む。Faivre原著本文ではない"
 調査: "魔術系統総論増補 調査C（学術的評価の枠組み＋日本への流入）"
 ---
 
 > [!note] エビデンス水準
 > 原典URL: https://pure.rug.nl/ws/portalfiles/portal/699785444/Esotericism_Disputed_Major_Debates_in_the_Field.PDF
-> 取得日: 2026-12-27／取得経路: convMD／水準: 学術書章本文（Kocku von Stuckrad, Esotericism Disputed, 2016、大学リポジトリ公開PDF）。Faivre 4+2特徴と批判の二次的整理を含む。Faivre原著本文ではない
+> 取得日: 2026-12-27／取得経路: 保存ツール／水準: 学術書章本文（Kocku von Stuckrad, Esotericism Disputed, 2016、大学リポジトリ公開PDF）。Faivre 4+2特徴と批判の二次的整理を含む。Faivre原著本文ではない
 
 ---
 title: "Esotericism_Disputed_Major_Debates_in_the_Field.PDF"

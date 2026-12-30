@@ -1,17 +1,17 @@
 ---
-title: "src_日本心霊科学協会_公式協会定款_convMD_2026-12-28"
+title: "src_日本心霊科学協会_公式協会定款_保存ツール_2026-12-28"
 source: "https://www.shinrei.or.jp/about/teikan.html"
 created_at: "2026-12-28"
 tags: [evidence]
-evidence_level: "協会公式サイト本文（主張者側一次発信）。定款の目的・事業・事業年度・役員定数等の確認に限る。convMD抽出は条文の一部省略を含む可能性があり全文照合は未実施。convMD取得テキストであり原典そのものではない"
+evidence_level: "協会公式サイト本文（主張者側一次発信）。定款の目的・事業・事業年度・役員定数等の確認に限る。保存ツールで抽出は条文の一部省略を含む可能性があり全文照合は未実施。保存ツールで取得テキストであり原典そのものではない"
 ---
 
-# src_日本心霊科学協会_公式協会定款_convMD_2026-12-28
+# src_日本心霊科学協会_公式協会定款_保存ツール_2026-12-28
 
 - 原典URL: https://www.shinrei.or.jp/about/teikan.html
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli --input-file /tmp/shinrei_urls.txt --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存）
-- エビデンス水準: 協会公式サイト本文（主張者側一次発信）。定款の目的・事業・事業年度・役員定数等の確認に限る。convMD抽出は条文の一部省略を含む可能性があり全文照合は未実施。convMD取得テキストであり原典そのものではない。
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli --input-file /tmp/shinrei_urls.txt --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存）
+- エビデンス水準: 協会公式サイト本文（主張者側一次発信）。定款の目的・事業・事業年度・役員定数等の確認に限る。保存ツールで抽出は条文の一部省略を含む可能性があり全文照合は未実施。保存ツールで取得テキストであり原典そのものではない。
 - 画像リンクは保存対象外として除去した。
 
 ## 協会定款

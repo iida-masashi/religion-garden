@@ -135,8 +135,8 @@ GLAの創始者・高橋信次（1927–1976）は電子工学の技術者・会
 
 ## 9. 出典
 
-- [[src_GLA（宗教法人）_Wikipedia]]（Wikipedia「GLA (宗教法人)」、convMD取込 2026-11-15）
-- [[src_GLA_RIRC]]（宗教情報リサーチセンター（RIRC）データベース、kyodan_db=2024-23、convMD取込 2026-11-15）
+- [[src_GLA（宗教法人）_Wikipedia]]（Wikipedia「GLA (宗教法人)」、保存ツール取込 2026-11-15）
+- [[src_GLA_RIRC]]（宗教情報リサーチセンター（RIRC）データベース、kyodan_db=2024-23、保存ツール取込 2026-11-15）
 
 ---
 
@@ -168,7 +168,7 @@ GLAの創始者・高橋信次（1927–1976）は電子工学の技術者・会
 
 | 資料 | 原典URL | 取得日・取得経路 | 水準 |
 |---|---|---|---|
-| [[src_GLA_公式概要_convMD_2026-12-27]] | https://www.gla.or.jp/outline/ | 2026-12-27・convMD | 公式サイト本文（主張者側一次発信）。convMD取得テキストであり原典そのものではない |
-| [[src_GLA_公式スケジュール2026_convMD_2026-12-27]] | https://www.gla.or.jp/studysessions/schedule/ | 2026-12-27・convMD | 公式サイト本文（主張者側一次発信）。同上 |
+| [[src_GLA_公式概要_convMD_2026-12-27|src_GLA_公式概要_保存ツール_2026-12-27]] | https://www.gla.or.jp/outline/ | 2026-12-27・保存ツール | 公式サイト本文（主張者側一次発信）。保存ツールで取得テキストであり原典そのものではない |
+| [[src_GLA_公式スケジュール2026_convMD_2026-12-27|src_GLA_公式スケジュール2026_保存ツール_2026-12-27]] | https://www.gla.or.jp/studysessions/schedule/ | 2026-12-27・保存ツール | 公式サイト本文（主張者側一次発信）。同上 |
 | [[src_GLA_RIRC]] | https://rirc.or.jp/database/?kyodan_db=2024-23 | 既存保存 | 二次資料（RIRCデータベース、2024年更新） |
 | [[src_GLA_国税庁法人番号]] | 国税庁法人番号公表サイト | 既存保存 | 公的資料の要約。法人番号9010505000320 |

@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "1998-07-20"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 二次資料（Britannica項目。Parallel web_fetch経由、原典ではない）。原典URL: https://www.britannica.com/topic/Nation-of-Islam。取得日: 2026-12-20。取得経路: convMD（直接取得失敗のためParallel web_fetchフォールバック）。経由テキストは原典そのものではない。
+> エビデンス水準: 二次資料（Britannica項目。Web取得サービス経由、原典ではない）。原典URL: https://www.britannica.com/topic/Nation-of-Islam。取得日: 2026-12-20。取得経路: 保存ツール（直接取得失敗のためWeb取得サービスフォールバック）。経由テキストは原典そのものではない。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/Nation-of-Islam
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/Nation-of-Islam
 
 [Nation of Islam](https://www.britannica.com/topic/Nation-of-Islam)
 

@@ -9,9 +9,9 @@ tags:
 > [!info] エビデンス情報
 > - 原典URL: https://en.wikipedia.org/wiki/Merv
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 百科補助（Wikipedia英語版）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 Ancient major city in Central Asia

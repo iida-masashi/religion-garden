@@ -8,7 +8,7 @@ tags:
 published_at: "2014-05-19"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: 団体公式原文全文（convMD変換、英語）／原典URLはfrontmatterのsource参照。変換過程で表の崩れ・文字化けがあり得るため、数値・固有名詞は原典と照合して使うこと。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: 団体公式原文全文（保存ツール変換、英語）／原典URLは冒頭記録の原典URL参照。変換過程で表の崩れ・文字化けがあり得るため、数値・固有名詞は原典と照合して使うこと。
 
 According to “日本イスラーム史” (*nihon Islamu-shi*), written by Fujio Komura, published by 日本イスラーム友好連盟 (*nihon Islamu-yuko-renmei*), the first ever place of worship for Muslims in Japan was in Nagoya. It is reported that this was established by a group of Muslims in Nagoya that formed a group, 名古屋回教徒団 (Nagoya kaikyo-kyoudan), in March 1931.
 

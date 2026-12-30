@@ -8,8 +8,8 @@ tags:
 published_at: "2015-01-01"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／原典URL: https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6290005019984
-> convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール／原典URL: https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=6290005019984
+> 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 # 一般社団法人ＰＣＩ ＭＵＨＡＭＭＡＤＩＹＡＨ ＪＡＰＡＮの情報
 

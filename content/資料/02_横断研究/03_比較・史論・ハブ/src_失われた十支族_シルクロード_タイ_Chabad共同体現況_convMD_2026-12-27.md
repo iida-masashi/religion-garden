@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2026-03-13"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得記録：原典URL https://www.chabad.org/library/article_cdo/aid/7282625/jewish/14-Facts-About-the-Jews-of-Thailand.htm／取得日 2026-12-27／取得経路 convMD／水準 宗教団体公式解説（補助・現況確認用）原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.chabad.org/library/article_cdo/aid/7282625/jewish/14-Facts-About-the-Jews-of-Thailand.htm／取得日 2026-12-27／取得経路 保存ツール／水準 宗教団体公式解説（補助・現況確認用）原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.chabad.org/library/article_cdo/aid/7282625/jewish/14-Facts-About-the-Jews-of-Thailand.htm
+> Web取得サービス経由（原典ではない）。原典URL: https://www.chabad.org/library/article_cdo/aid/7282625/jewish/14-Facts-About-the-Jews-of-Thailand.htm
 
 [Appeal Please partner with Chabad.org to help us continue to serve. Join Today! Thank you:](https://www.chabad.org/tools/donate/donate.asp?sc=banner_eoy_26_687549)
 

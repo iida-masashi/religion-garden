@@ -7,14 +7,14 @@ tags:
   - "parallel"
 published_at: "1998-07-20"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 二次資料（Britannica）のParallel web_fetch経由テキスト。原典ではない。取得日: 2026-12-20。取得経路: convMD（Parallelフォールバックの場合は本文frontmatter参照）。原典URLはfrontmatterのsource参照。
+> エビデンス水準: 二次資料（Britannica）のWeb取得サービス経由テキスト。原典ではない。取得日: 2026-12-20。取得経路: 保存ツール（Web取得サービスフォールバックの場合は本文冒頭記録参照）。原典URLは冒頭記録の原典URL参照。
 
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/Bahai-Faith
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/Bahai-Faith
 
 At a Glance
 

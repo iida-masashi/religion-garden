@@ -12,9 +12,9 @@ published_at: "2021-09-17"
 > [!info] エビデンス情報
 > - 原典URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8448447/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - 水準: 査読論文全文（PMC版のconvMD抽出。原典そのものではない）
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 取得経路: 保存ツール
+> - 水準: 査読論文全文（PMC版の保存ツールで抽出。原典そのものではない）
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 Ancient genomes uncover multiple migratory pulses to Japan with the spread of wet rice farming and the rise of the state.
 

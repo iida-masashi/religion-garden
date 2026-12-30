@@ -24,7 +24,7 @@ color: "#D81B60"
 
 | 項目 | 結果 | 出典・水準 |
 |---|---|---|
-| 所在地・営業／活動状況 | 公式サイト（Wix）は存続し、店名の由来や自家製パン・コーヒーの案内が掲載されている。所在地・営業時間は今回取得した本文では確認できず未確認。 | [[src_cafe Living Room 61_公式案内再確認2026-12-29]]（公式サイト本文（convMD取得）。原典URL: https://livingroom61.wixsite.com/cafe-living-room61。取得日: 2026-12-29。取得経路: convMD） |
+| 所在地・営業／活動状況 | 公式サイト（Wix）は存続し、店名の由来や自家製パン・コーヒーの案内が掲載されている。所在地・営業時間は今回取得した本文では確認できず未確認。 | [[src_cafe Living Room 61_公式案内再確認2026-12-29]]（公式サイト本文（保存ツールで取得）。原典URL: https://livingroom61.wixsite.com/cafe-living-room61。取得日: 2026-12-29。取得経路: 保存ツール） |
 
 ---
 
@@ -116,7 +116,7 @@ color: "#D81B60"
 
 | 資料 | 水準 | 原典URL | 取得日 | 取得経路 |
 |---|---|---|---|---|
-| [[src_cafe Living Room 61_公式案内再確認2026-12-29]] | 公式サイト本文（convMD取得） | https://livingroom61.wixsite.com/cafe-living-room61 | 2026-12-29 | convMD |
+| [[src_cafe Living Room 61_公式案内再確認2026-12-29]] | 公式サイト本文（保存ツールで取得） | https://livingroom61.wixsite.com/cafe-living-room61 | 2026-12-29 | 保存ツール |
 ---
 
 ## 10. 参考文献・学術論文

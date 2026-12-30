@@ -7,18 +7,18 @@ tags:
   - "parallel"
 published_at: "2024-03-07"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://academic.oup.com/british-academy-scholarship-online/book/57508/chapter/467272283
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 学術書章の公開抜粋
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://academic.oup.com/british-academy-scholarship-online/book/57508/chapter/467272283
+> Web取得サービス経由（原典ではない）。原典URL: https://academic.oup.com/british-academy-scholarship-online/book/57508/chapter/467272283
 
 Journals
 

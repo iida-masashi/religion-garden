@@ -1,9 +1,9 @@
 > エビデンス情報
 > - 原典URL: https://cir.nii.ac.jp/crid/1050853133755090944
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（Parallel web_fetch経由、原典ではない）
+> - 取得経路: 保存ツール（Web取得サービス経由、原典ではない）
 > - 水準: 書誌スタブ（CiNii Research）
-> - convMD取得テキストは原典そのものではない。
+> - 保存ツールで取得テキストは原典そのものではない。
 
 ---
 
@@ -18,7 +18,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://cir.nii.ac.jp/crid/1050853133755090944
+> Web取得サービス経由（原典ではない）。原典URL: https://cir.nii.ac.jp/crid/1050853133755090944
 
 * [Trial version of CiNii Research Knowledge Graph Search feature is available on CiNii Labs](https://labs.ci.nii.ac.jp/en/detail-knowledgegraph.html)
 * [Regarding the recording of “Research Data” and “Evidence Data”](https://support.nii.ac.jp/en/cir/researchdata_harvest)

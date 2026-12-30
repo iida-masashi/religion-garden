@@ -10,7 +10,7 @@ evidence_flags: "原典URL未記録（未確認）；単一アカウント／単
 # 岡田茂吉大学（okadamokichi-daigaku.com）全ページ取得索引
 
 - 取得日：2026-11-24
-- 取得方法：convMD（サイトマップ post-sitemap.xml / page-sitemap.xml に基づく全件変換）
+- 取得方法：保存ツール（サイトマップ post-sitemap.xml / page-sitemap.xml に基づく全件変換）
 - 対象URL総数：236（投稿213＋固定ページ22＋トップ1）／取得：236／未取得：0
 - 画像について：本文中の画像（images/ 参照）は保存していない（テキストのみをエビデンスとする。Vault の画像ローカル保管方針に準ずる）。
 

@@ -1,17 +1,17 @@
 ---
-title: "src_日本心霊科学協会_心霊科学研究会Wikipedia_convMD_2026-12-28"
+title: "src_日本心霊科学協会_心霊科学研究会Wikipedia_保存ツール_2026-12-28"
 source: "http://ja.wikipedia.org/wiki/心霊科学研究会"
 created_at: "2026-12-28"
 tags: [evidence]
-evidence_level: "二次資料（Wikipedia）。浅野和三郎の大本入信1916・第一次大本事件1921後の独自体制・1923年3月23日創立大会・1925年綾部離脱・1949年浅野正恭ら脱退と心霊科学研究会復活・1959年日本スピリチュアリスト協会改称等の記述の所在確認に限る。脚注は松本健一『神の罠』等を引くが原典未照合。convMD取得テキストであり原典そのものではない"
+evidence_level: "二次資料（Wikipedia）。浅野和三郎の大本入信1916・第一次大本事件1921後の独自体制・1923年3月23日創立大会・1925年綾部離脱・1949年浅野正恭ら脱退と心霊科学研究会復活・1959年日本スピリチュアリスト協会改称等の記述の所在確認に限る。脚注は松本健一『神の罠』等を引くが原典未照合。保存ツールで取得テキストであり原典そのものではない"
 ---
 
-# src_日本心霊科学協会_心霊科学研究会Wikipedia_convMD_2026-12-28
+# src_日本心霊科学協会_心霊科学研究会Wikipedia_保存ツール_2026-12-28
 
 - 原典URL: http://ja.wikipedia.org/wiki/心霊科学研究会
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli "<URL>" --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存。CiNii分はconvMD内Parallel web_fetchフォールバック）
-- エビデンス水準: 二次資料（Wikipedia）。浅野和三郎の大本入信1916・第一次大本事件1921後の独自体制・1923年3月23日創立大会・1925年綾部離脱・1949年浅野正恭ら脱退と心霊科学研究会復活・1959年日本スピリチュアリスト協会改称等の記述の所在確認に限る。脚注は松本健一『神の罠』等を引くが原典未照合。convMD取得テキストであり原典そのものではない。
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli "<URL>" --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存。CiNii分は保存ツール内Web取得サービスフォールバック）
+- エビデンス水準: 二次資料（Wikipedia）。浅野和三郎の大本入信1916・第一次大本事件1921後の独自体制・1923年3月23日創立大会・1925年綾部離脱・1949年浅野正恭ら脱退と心霊科学研究会復活・1959年日本スピリチュアリスト協会改称等の記述の所在確認に限る。脚注は松本健一『神の罠』等を引くが原典未照合。保存ツールで取得テキストであり原典そのものではない。
 - 画像リンクは保存対象外として除去した。
 
 **心霊科学研究会**（しんれいかがくけんきゅうかい）は、[1923年](https://ja.wikipedia.org/wiki/1923年 "1923年")（[大正](https://ja.wikipedia.org/wiki/大正 "大正")12年）[3月](https://ja.wikipedia.org/wiki/3月 "3月")に[浅野和三郎](https://ja.wikipedia.org/wiki/浅野和三郎 "浅野和三郎")によって[東京府](https://ja.wikipedia.org/wiki/東京府 "東京府")[東京市](https://ja.wikipedia.org/wiki/東京市 "東京市")[本郷区](https://ja.wikipedia.org/wiki/本郷区 "本郷区")（現・[東京都](https://ja.wikipedia.org/wiki/東京都 "東京都")[文京区](https://ja.wikipedia.org/wiki/文京区 "文京区")[本郷](https://ja.wikipedia.org/wiki/本郷_(文京区) "本郷 (文京区)")）に設立された[心霊](https://ja.wikipedia.org/wiki/心霊 "心霊")研究団体。

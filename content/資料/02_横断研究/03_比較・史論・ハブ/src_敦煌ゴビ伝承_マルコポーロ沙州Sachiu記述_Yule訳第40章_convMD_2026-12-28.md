@@ -11,9 +11,9 @@ published_at: "2024-11-01"
 > [!info] エビデンス情報
 > - 原典URL: https://freebookia.com/read/the-travels-of-marco-polo-volume-1/chapter-90/
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 一次資料の英訳転載（Yule訳、転載サイト経由）。沙州は偶像崇拝者が大半、ネストリウス派キリスト教徒とサラセン人が若干
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 # Chapter XL
 

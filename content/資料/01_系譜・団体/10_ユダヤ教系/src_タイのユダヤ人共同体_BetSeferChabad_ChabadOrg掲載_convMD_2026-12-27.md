@@ -1,8 +1,8 @@
 > 原典URL: https://www.chabad.org/jewish-centers/118625/Bangkok/Hebrew-School/Bet-Sefer-Chabad
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック経由を含む）
-> 水準: 団体公式掲載本文（Parallel経由）
-> 注: convMD取得テキストであり原典そのものではない。ローカル画像参照は除去した。
+> 取得経路: 保存ツール（Web取得サービスフォールバック経由を含む）
+> 水準: 団体公式掲載本文（Web取得サービス経由）
+> 注: 保存ツールで取得テキストであり原典そのものではない。ローカル画像参照は除去した。
 
 ---
 
@@ -17,7 +17,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.chabad.org/jewish-centers/118625/Bangkok/Hebrew-School/Bet-Sefer-Chabad
+> Web取得サービス経由（原典ではない）。原典URL: https://www.chabad.org/jewish-centers/118625/Bangkok/Hebrew-School/Bet-Sefer-Chabad
 
 [High Holiday Appeal](https://www.chabad.org/tools/donate/donate.asp?aid=161548&sc=t_hh_25_400880)
 

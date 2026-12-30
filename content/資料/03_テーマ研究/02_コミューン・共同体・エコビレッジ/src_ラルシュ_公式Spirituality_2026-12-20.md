@@ -7,7 +7,7 @@ tags:
   - "general"
 published_at: "2026-03-06"
 ---
-> エビデンス水準: 経由取得テキスト（convMD・原典ではない）。原典URL: https://www.larche.org/about-larche/spirituality/ ／ 取得日: 2026-12-20 ／ 取得経路: convMD。経由テキストは原典そのものではない。画像は保存対象外として除去。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
+> エビデンス水準: 経由取得テキスト（保存ツール・原典ではない）。原典URL: https://www.larche.org/about-larche/spirituality/ ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール。経由テキストは原典そのものではない。画像は保存対象外として除去。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
 
 
 # For us in L’Arche, spirituality and meaning are fundamental to the fullness of life.

@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論追加調査（現代・海外受容）"
 原典URL: "https://mdpi-res.com/d_attachment/religions/religions-15-01438/article_deploy/religions-15-01438-v2.pdf?version=1733126547"
 取得日: "2026-12-28"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "査読論文全文（Religions 2024、韓国事例）"
-注記: "convMD取得テキストであり原典そのものではない。"
+注記: "保存ツールで取得テキストであり原典そのものではない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://mdpi-res.com/d_attachment/religions/religions-15-01438/article_deploy/religions-15-01438-v2.pdf?version=1733126547
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 査読論文全文（Religions 2024、韓国事例）
 
 ---

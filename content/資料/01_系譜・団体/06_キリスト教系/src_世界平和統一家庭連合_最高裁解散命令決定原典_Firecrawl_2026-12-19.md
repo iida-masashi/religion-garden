@@ -2,9 +2,9 @@
 aliases: ["資料/01_系譜・団体/06_キリスト教系・異端/src_世界平和統一家庭連合_最高裁解散命令決定原典_Firecrawl_2026-12-19"]
 title: "最高裁判所第三小法廷令和8年6月22日決定（宗教法人解散命令申立事件）決定文PDF"
 source_url: "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-96677.pdf"
-retrieved_via: "Firecrawl scrape/search (api.firecrawl.dev/v2)"
+retrieved_via: "Web取得サービス scrape/search (api.firecrawl.dev/v2)"
 retrieved_at: "2026-12-19"
-note: "Firecrawl経由のテキストは原典ではない。原典URLは source_url を参照。"
+note: "Web取得サービス経由のテキストは原典ではない。原典URLは source_url を参照。"
 evidence_level: "経由取得テキスト（原典ではない。取得経路はretrieved_via参照）"
 ---
 
@@ -14,7 +14,7 @@ evidence_level: "経由取得テキスト（原典ではない。取得経路は
 # 最高裁判所第三小法廷令和8年6月22日決定（宗教法人解散命令申立事件）決定文PDF
 
 - 原典URL: https://www.courts.go.jp/assets/hanrei/hanrei-pdf-96677.pdf
-- 取得経路: Firecrawl経由（2026-12-19）
+- 取得経路: Web取得サービス経由（2026-12-19）
 - Firecrawl経由のテキストは原典ではない。原典は上記URLで確認すること。
 
 ---

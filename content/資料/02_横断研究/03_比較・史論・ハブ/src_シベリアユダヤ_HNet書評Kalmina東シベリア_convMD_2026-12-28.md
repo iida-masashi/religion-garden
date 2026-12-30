@@ -9,7 +9,7 @@ author: "Piotr Wróbel"
 published_at: "2011-01-01"
 ---
 
-> 取得記録：原典URL https://rmtrain.h-net.org/reviews/showrev.php?id=33283／取得日 2026-12-28／取得経路 convMD／水準 H-Net書評（2011）。Lilia Kalmina章の要約を含む二次資料。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://rmtrain.h-net.org/reviews/showrev.php?id=33283／取得日 2026-12-28／取得経路 保存ツール／水準 H-Net書評（2011）。Lilia Kalmina章の要約を含む二次資料。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
  

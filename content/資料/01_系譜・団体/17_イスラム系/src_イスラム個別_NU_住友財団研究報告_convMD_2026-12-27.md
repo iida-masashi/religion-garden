@@ -8,8 +8,8 @@ tags:
 quality_score: 100
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／原典URL: https://www.sumitomo.or.jp/pdf/jare/22_jare_seika/jare-22-34.pdf
-> convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール／原典URL: https://www.sumitomo.or.jp/pdf/jare/22_jare_seika/jare-22-34.pdf
+> 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 ## COMPLETION REPORT
 

@@ -2,11 +2,11 @@
 evidence_for: ドルーズ派
 original_url: "http://ja.wikipedia.org/wiki/ドゥルーズ派"
 retrieved: "2026-12-27"
-route: "convMD（直接抽出）"
-evidence_level: "二次資料（日本語版Wikipedia）のconvMD抽出。版は取得時点のもの"
+route: "保存ツール（直接抽出）"
+evidence_level: "二次資料（日本語版Wikipedia）の保存ツールで抽出。版は取得時点のもの"
 ---
 
-> エビデンス記録：原典URL http://ja.wikipedia.org/wiki/ドゥルーズ派 ／ 取得日 2026-12-27 ／ 取得経路 convMD（直接抽出） ／ エビデンス水準：二次資料（日本語版Wikipedia）のconvMD抽出。版は取得時点のもの。本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> エビデンス記録：原典URL http://ja.wikipedia.org/wiki/ドゥルーズ派 ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（直接抽出） ／ エビデンス水準：二次資料（日本語版Wikipedia）の保存ツールで抽出。版は取得時点のもの。本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "ドゥルーズ派"

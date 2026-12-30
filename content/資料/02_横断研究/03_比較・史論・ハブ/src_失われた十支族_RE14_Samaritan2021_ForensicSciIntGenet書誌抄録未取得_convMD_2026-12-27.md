@@ -1,6 +1,6 @@
 # Genetic relationships of Southwest Asian and Mediterranean populations.
 
-> 取得記録：原典URL https://pubmed.ncbi.nlm.nih.gov/34020230/ （DOI 10.1016/j.fsigen.2021.102528）／取得日 2026-12-27／取得経路 PubMed E-utilities（efetch）による書誌・抄録取得。convMDによるPubMedページ取得はCookie必須表示のため失敗した／水準 査読付き学術論文の書誌・抄録水準。本文は未取得。有料誌（Elsevier）のため本文未取得。convMDでDOI経由取得を試みたがMarkdown生成に至らず（2026-12-27）。購入していない。サマリア人単独の標本数は抄録からは確定できず未確認（全体は95集団、Kidd研究室分は72集団3,790人）。
+> 取得記録：原典URL https://pubmed.ncbi.nlm.nih.gov/34020230/ （DOI 10.1016/j.fsigen.2021.102528）／取得日 2026-12-27／取得経路 PubMed E-utilities（efetch）による書誌・抄録取得。保存ツールによるPubMedページ取得はCookie必須表示のため失敗した／水準 査読付き学術論文の書誌・抄録水準。本文は未取得。有料誌（Elsevier）のため本文未取得。保存ツールでDOI経由取得を試みたがMarkdown生成に至らず（2026-12-27）。購入していない。サマリア人単独の標本数は抄録からは確定できず未確認（全体は95集団、Kidd研究室分は72集団3,790人）。
 
 | 項目 | 内容 |
 |---|---|

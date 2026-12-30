@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論・海外研究"
 原典URL: "https://www.cambridge.org/core/journals/historical-journal/issue/0B6BE08AEFB737E92121FF2D5AE495B3"
 取得日: "2026-12-27"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "出版社目次・要旨（論文本文は有料のため未取得）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://www.cambridge.org/core/journals/historical-journal/issue/0B6BE08AEFB737E92121FF2D5AE495B3
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 出版社目次・要旨（論文本文は有料のため未取得）
 
 ---

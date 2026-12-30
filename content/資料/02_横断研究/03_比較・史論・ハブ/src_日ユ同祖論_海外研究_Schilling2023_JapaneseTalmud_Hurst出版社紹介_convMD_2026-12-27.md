@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論・海外研究"
 原典URL: "https://hurstpublishers.com/book/the-japanese-talmud/"
 取得日: "2026-12-27"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "出版社紹介・書誌（書籍本文は有料のため未取得）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://hurstpublishers.com/book/the-japanese-talmud/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 出版社紹介・書誌（書籍本文は有料のため未取得）
 
 ---

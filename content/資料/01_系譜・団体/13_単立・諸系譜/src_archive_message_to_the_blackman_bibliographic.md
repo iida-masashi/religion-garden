@@ -9,7 +9,7 @@ author: "Elijah Muhammad"
 published_at: "2022-03-17"
 ---
 
-> エビデンス水準: 書誌スタブ（Internet Archive書誌ページ抽出。原典本文は未取得）。原典URL: https://archive.org/details/messagetoblackma0000elij。取得日: 2026-12-20。取得経路: convMD直接取得（書誌ページのみ）。経由テキストは原典そのものではない。
+> エビデンス水準: 書誌スタブ（Internet Archive書誌ページ抽出。原典本文は未取得）。原典URL: https://archive.org/details/messagetoblackma0000elij。取得日: 2026-12-20。取得経路: 保存ツール直接取得（書誌ページのみ）。経由テキストは原典そのものではない。
 
 **Please Don't Scroll Past This** Can you chip in? As an independent nonprofit, the Internet Archive is fighting for universal access to quality information. We build and maintain all our own systems, but we don’t charge for access, sell user information, or run ads. Instead, we're powered by online donations averaging about $14. We'd be deeply grateful if you'd join the one in a thousand users that support us financially. We understand that not everyone can donate right now, but if you can afford to contribute this Sunday, we promise it will be put to good use. Our resources are crucial for knowledge lovers everywhere—so if you find all these bits and bytes useful, **please pitch in.**
 

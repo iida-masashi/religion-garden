@@ -2,9 +2,9 @@
 
 - 原典URL: https://muse.jhu.edu/article/247352/summary
 - 取得日: 2026-12-27
-- 取得経路: convMD（no_proxy指定、uv経由）
+- 取得経路: 保存ツール（no_proxy指定、uv経由）
 - 水準: 学術誌書評・抄録水準
-- 注意: 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。引用時は原典URLで照合すること。
+- 注意: 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。引用時は原典URLで照合すること。
 
 ---
 
@@ -20,7 +20,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://muse.jhu.edu/article/247352/summary
+> Web取得サービス経由（原典ではない）。原典URL: https://muse.jhu.edu/article/247352/summary
 
 [Skip to main content]()
 

@@ -4,7 +4,7 @@ source_urls:
   - "https://luckymankun.hatenablog.com/entry/53576835"
   - "https://luckymankun.hatenablog.com/entry/53576852"
   - "https://worldpeacesgi.livedoor.blog/archives/cat_382639.html?p=2"
-acquired: "2026-11-27（browser取得。convMDでは広告のみで本文取得不可だったため手作業で保存）"
+acquired: "2026-11-27（browser取得。保存ツールでは広告のみで本文取得不可だったため手作業で保存）"
 note: "原典は池田大作『新・人間革命』第26巻「厚田」の章。以下は同書の抜粋を転載する個人ブログからの引用であり、原典そのものの直接確認ではない。"
 evidence_level: "水準・原典URL未記録（要約・所在調査・スタブのいずれかを含む。確定根拠にしない）"
 evidence_flags: "原典URL未記録（未確認）"

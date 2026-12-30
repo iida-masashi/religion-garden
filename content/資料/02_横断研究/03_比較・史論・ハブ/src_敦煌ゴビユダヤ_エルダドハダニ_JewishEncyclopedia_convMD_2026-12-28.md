@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://jewishencyclopedia.com/articles/5515／取得日 2026-12-28／取得経路 convMD／水準 Jewish Encyclopedia（1901-06）項目本文のconvMD取得テキスト。9世紀エルダド伝承の要約であり原典翻訳ではない。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://jewishencyclopedia.com/articles/5515／取得日 2026-12-28／取得経路 保存ツール／水準 Jewish Encyclopedia（1901-06）項目本文の保存ツールで取得テキスト。9世紀エルダド伝承の要約であり原典翻訳ではない。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "ELDAD BEN MAHLI HA-DANI:"

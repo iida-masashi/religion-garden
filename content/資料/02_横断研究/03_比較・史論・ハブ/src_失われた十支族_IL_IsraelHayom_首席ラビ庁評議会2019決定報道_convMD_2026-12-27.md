@@ -6,13 +6,13 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得記録: 原典URL https://www.israelhayom.co.il/article/726119 ／ 取得日 2026-12-27 ／ 取得経路 convMDのParallel web_fetchフォールバック経由（原典ではない。直接取得はHTTP 403） ／ エビデンス水準 報道本文（Parallel経由、2020-01-20公開・01-21更新）。会議議事録第8項とされる文言の引用を含むが、議事録原文そのものではない。convMD取得テキストであり原典そのものではない。
+> 取得記録: 原典URL https://www.israelhayom.co.il/article/726119 ／ 取得日 2026-12-27 ／ 取得経路 保存ツールのWeb取得サービスフォールバック経由（原典ではない。直接取得はHTTP 403） ／ エビデンス水準 報道本文（Web取得サービス経由、2020-01-20公開・01-21更新）。会議議事録第8項とされる文言の引用を含むが、議事録原文そのものではない。保存ツールで取得テキストであり原典そのものではない。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.israelhayom.co.il/article/726119
+> Web取得サービス経由（原典ではない）。原典URL: https://www.israelhayom.co.il/article/726119
 
 * [היום](https://www.israelhayom.co.il/)
 

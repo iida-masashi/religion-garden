@@ -1,7 +1,7 @@
 > 原典URL: https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/raelians
 > 取得日: 2026-12-27
-> 取得経路: convMD（一般抽出）
-> エビデンス水準: 学術寄り事典項目のconvMD取得テキスト。原典そのものではない。
+> 取得経路: 保存ツール（一般抽出）
+> エビデンス水準: 学術寄り事典項目の保存ツールで取得テキスト。原典そのものではない。
 
 ---
 title: "Raëlians"

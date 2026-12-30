@@ -1,8 +1,8 @@
 > 原典URL: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4229899
 > 取得日: 2026-12-27
-> 取得経路: convMD
-> 水準: 査読付き論文本文（PMC）のconvMD取得テキスト
-> 注: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得経路: 保存ツール
+> 水準: 査読付き論文本文（PMC）の保存ツールで取得テキスト
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "\n            Mitochondrial and Y chromosome haplotype motifs as diagnostic markers of Jewish ancestry: a reconsideration - PMC\n        "
@@ -15,7 +15,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4229899
+> Web取得サービス経由（原典ではない）。原典URL: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4229899
 
 An official website of the United States government
 

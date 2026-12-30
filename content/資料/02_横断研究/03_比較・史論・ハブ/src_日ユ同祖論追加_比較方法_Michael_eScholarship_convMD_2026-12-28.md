@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://escholarship.org/content/qt6nb81527/qt6nb81527_noSplash_3a33992c17fcf46f008b08106520bed1.pdf?t=r0crn7
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）
-> - 水準: 学術論文抽出（Parallel経由とconvMDが記録。原典そのものではない）
-> - 注意: convMD抽出テキストは原典そのものではない。画像は保存対象外として除去した。
+> - 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）
+> - 水準: 学術論文抽出（Web取得サービス経由と保存ツールが記録。原典そのものではない）
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。画像は保存対象外として除去した。
 
 ---
 title: "The Classification of South American Languages by Lev Michael"
@@ -16,7 +16,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://escholarship.org/content/qt6nb81527/qt6nb81527_noSplash_3a33992c17fcf46f008b08106520bed1.pdf?t=r0crn7
+> Web取得サービス経由（原典ではない）。原典URL: https://escholarship.org/content/qt6nb81527/qt6nb81527_noSplash_3a33992c17fcf46f008b08106520bed1.pdf?t=r0crn7
 
 ### 1
 

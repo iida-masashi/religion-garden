@@ -7,18 +7,18 @@ tags:
   - "parallel"
 published_at: "2024-10-20"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!note] エビデンス記録
 > - 原典URL: https://www.iranicaonline.org/articles/mandaeans/mandaeans-iv-community-in-iran/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（403のためParallel web_fetchフォールバック）
+> - 取得経路: 保存ツール（403のためWeb取得サービスフォールバック）
 > - エビデンス水準: 学術事典項目の経由テキスト（原典そのものではない）
-> - convMD取得テキストであり原典そのものではない。
+> - 保存ツールで取得テキストであり原典そのものではない。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.iranicaonline.org/articles/mandaeans/mandaeans-iv-community-in-iran/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.iranicaonline.org/articles/mandaeans/mandaeans-iv-community-in-iran/
 
 Search Iranica...
 

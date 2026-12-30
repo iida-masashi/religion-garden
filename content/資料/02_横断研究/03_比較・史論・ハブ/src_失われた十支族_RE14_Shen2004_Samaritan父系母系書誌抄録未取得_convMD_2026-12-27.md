@@ -1,6 +1,6 @@
 # Reconstruction of patrilineages and matrilineages of Samaritans and other Israeli populations from Y-chromosome and mitochondrial DNA sequence variation.
 
-> 取得記録：原典URL https://pubmed.ncbi.nlm.nih.gov/15300852/ （DOI 10.1002/humu.20077）／取得日 2026-12-27／取得経路 PubMed E-utilities（efetch）による書誌・抄録取得。convMDによるPubMedページ取得はCookie必須表示のため失敗した／水準 査読付き学術論文の書誌・抄録水準。本文は未取得。有料誌のため本文未取得（購入していない）。サマリア人標本はY染色体12検体、mtDNA16検体（男性9人・女性7人）と小さい。祭司家系連続性の推論はこの標本規模の範囲で読む。
+> 取得記録：原典URL https://pubmed.ncbi.nlm.nih.gov/15300852/ （DOI 10.1002/humu.20077）／取得日 2026-12-27／取得経路 PubMed E-utilities（efetch）による書誌・抄録取得。保存ツールによるPubMedページ取得はCookie必須表示のため失敗した／水準 査読付き学術論文の書誌・抄録水準。本文は未取得。有料誌のため本文未取得（購入していない）。サマリア人標本はY染色体12検体、mtDNA16検体（男性9人・女性7人）と小さい。祭司家系連続性の推論はこの標本規模の範囲で読む。
 
 | 項目 | 内容 |
 |---|---|

@@ -1,10 +1,10 @@
-# src_日ユ同祖論論拠_批判_秦氏弓月君史料批判_加藤百一JSTAGE_convMD_2026-12-27
+# src_日ユ同祖論論拠_批判_秦氏弓月君史料批判_加藤百一JSTAGE_保存ツール_2026-12-27
 
 - 原典URL: https://www.jstage.jst.go.jp/article/jbrewsocjapan1915/77/4/77_4_244/_pdf/-char/ja
 - 取得日: 2026-12-27
-- 取得経路: convMD（Parallel web_fetch経由。原典ではない）
-- エビデンス水準: 学術誌論文の抽出テキスト（Parallel経由、OCR崩れあり）
-- 用途: 日ユ同祖論の批判的論拠（追加分）。既存ノート未編集、材料収集のみ。convMD取得テキストは原典そのものではない。
+- 取得経路: 保存ツール（Web取得サービス経由。原典ではない）
+- エビデンス水準: 学術誌論文の抽出テキスト（Web取得サービス経由、OCR崩れあり）
+- 用途: 日ユ同祖論の批判的論拠（追加分）。既存ノート未編集、材料収集のみ。保存ツールで取得テキストは原典そのものではない。
 
 ---
 
@@ -19,7 +19,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.jstage.jst.go.jp/article/jbrewsocjapan1915/77/4/77_4_244/_pdf/-char/ja
+> Web取得サービス経由（原典ではない）。原典URL: https://www.jstage.jst.go.jp/article/jbrewsocjapan1915/77/4/77_4_244/_pdf/-char/ja
 
 ### 続酒 神 社
 

@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> convMD取得テキストであり原典そのものではない。原典URL: https://en.wikipedia.org/wiki/People_of_the_Book ／ 取得日: 2026-12-27 ／ 取得経路: convMD ／ 水準: 二次資料（英語版Wikipedia）
+> 保存ツールで取得テキストであり原典そのものではない。原典URL: https://en.wikipedia.org/wiki/People_of_the_Book ／ 取得日: 2026-12-27 ／ 取得経路: 保存ツール ／ 水準: 二次資料（英語版Wikipedia）
 
 
 Islamic term originally used to refer to Jews and Christians

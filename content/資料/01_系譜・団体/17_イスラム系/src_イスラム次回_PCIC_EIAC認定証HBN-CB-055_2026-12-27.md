@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: UAE公的機関認定証（Parallel web_fetch経由テキスト、原典そのものではない）。原典URLはfrontmatterのsource参照。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: UAE公的機関認定証（Web取得サービス経由テキスト、原典そのものではない）。原典URLは冒頭記録の原典URL参照。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://eservices.moiat.gov.ae/backend/api/v1.1/UploadAttachment/GetAttachmentByRecordId?recordAttachmentId=544178&download=true
+> Web取得サービス経由（原典ではない）。原典URL: https://eservices.moiat.gov.ae/backend/api/v1.1/UploadAttachment/GetAttachmentByRecordId?recordAttachmentId=544178&download=true
 
 **HBN-CB-055**
 

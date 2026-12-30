@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://mercifulplate.org/guides/is-fish-halal
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（一般抽出）
+> - 取得経路: 保存ツール（一般抽出）
 > - エビデンス水準: 二次要約（非公式サイト。学術機関・公式機関ではない）
-> - 注意: convMD変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
+> - 注意: 変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
 
 ---
 title: "Is fish halal? Schools, scales and farmed fish"

@@ -1,10 +1,10 @@
-# エビデンス: src_ユダヤ教宗派_イスラエル宗教帰属_PewResearch_convMD_2026-12-27.md
+# エビデンス: src_ユダヤ教宗派_イスラエル宗教帰属_PewResearch_保存ツール_2026-12-27.md
 
 - 原典URL: https://www.pewresearch.org/religion/2016/03/08/religious-affiliation-and-conversion/
 - 取得日: 2026-12-27
-- 取得経路: convMD
+- 取得経路: 保存ツール
 - 水準: 調査報告（Pew Research Center、Israel’s Religiously Divided Society 2016 の一章）
-- 注記: convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+- 注記: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 

@@ -7,17 +7,17 @@ tags:
   - "parallel"
 published_at: "1998-07-20"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 > [!note] エビデンス情報
 > - 原典URL: https://www.britannica.com/biography/Jeremiah-Hebrew-prophet
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: 百科事典項目のconvMD取得テキスト（Parallelフォールバック経由）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール
+> - エビデンス水準: 百科事典項目の保存ツールで取得テキスト（Web取得サービスフォールバック経由）
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/biography/Jeremiah-Hebrew-prophet
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/biography/Jeremiah-Hebrew-prophet
 
 [Jeremiah](https://www.britannica.com/biography/Jeremiah-Hebrew-prophet)
 

@@ -1,14 +1,14 @@
 ---
-evidence_level: "経由取得テキスト（convMD、原典ではない）"
+evidence_level: "経由取得テキスト（保存ツール、原典ではない）"
 evidence_note: "東松島市公式ウェブサイトの宿泊施設紹介"
 title: "KIBOTCHA （キボッチャ）"
 source: "https://www.city.higashimatsushima.miyagi.jp/jikan/tomaru/kibotcha.html"
 取得日: "2026-12-20"
-取得経路: "convMD"
+取得経路: "保存ツール"
 tags: [web_clip, コミューン共同体]
 ---
 
-> エビデンス水準: 経由取得テキスト（convMD、原典ではない）。原典URL: https://www.city.higashimatsushima.miyagi.jp/jikan/tomaru/kibotcha.html ／ 取得日: 2026-12-20 ／ 取得経路: convMD。経由テキストは原典そのものではない。東松島市公式ウェブサイトの宿泊施設紹介。画像は保存対象外として除去した。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
+> エビデンス水準: 経由取得テキスト（保存ツール、原典ではない）。原典URL: https://www.city.higashimatsushima.miyagi.jp/jikan/tomaru/kibotcha.html ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール。経由テキストは原典そのものではない。東松島市公式ウェブサイトの宿泊施設紹介。画像は保存対象外として除去した。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
 
 # KIBOTCHA （キボッチャ）
 

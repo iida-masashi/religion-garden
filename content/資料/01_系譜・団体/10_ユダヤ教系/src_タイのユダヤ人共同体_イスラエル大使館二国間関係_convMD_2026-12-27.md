@@ -1,8 +1,8 @@
 > 原典URL: https://embassies.gov.il/thailand/en/the-embassy/bilateral-relations
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック経由を含む）
-> 水準: 公的資料本文（イスラエル外務省・在タイ大使館。Parallel経由）
-> 注: convMD取得テキストであり原典そのものではない。ローカル画像参照は除去した。
+> 取得経路: 保存ツール（Web取得サービスフォールバック経由を含む）
+> 水準: 公的資料本文（イスラエル外務省・在タイ大使館。Web取得サービス経由）
+> 注: 保存ツールで取得テキストであり原典そのものではない。ローカル画像参照は除去した。
 
 ---
 
@@ -18,7 +18,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://embassies.gov.il/thailand/en/the-embassy/bilateral-relations
+> Web取得サービス経由（原典ではない）。原典URL: https://embassies.gov.il/thailand/en/the-embassy/bilateral-relations
 
 * [English](https://embassies.gov.il/thailand/en/the-embassy/bilateral-relations)
 * [Thai](https://embassies.gov.il/thailand/th/the-embassy/bilateral-relations)

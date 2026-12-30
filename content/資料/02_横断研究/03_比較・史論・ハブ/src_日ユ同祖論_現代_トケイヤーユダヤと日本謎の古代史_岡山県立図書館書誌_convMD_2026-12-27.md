@@ -12,9 +12,9 @@ published_at: "2021-01-01"
 > [!info] エビデンス情報
 > 原典URL: https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1005010004371
 > 取得日: 2026-12-27
-> 取得経路: convMD
+> 取得経路: 保存ツール
 > 水準: 図書館書誌
-> 留保: 所蔵版は1989年表示。初版1975年とは分ける。convMD取得テキストは原典そのものではない。
+> 留保: 所蔵版は1989年表示。初版1975年とは分ける。保存ツールで取得テキストは原典そのものではない。
 
 |  | 資料の切り替え 表示する資料を切り替えます。 | 
 

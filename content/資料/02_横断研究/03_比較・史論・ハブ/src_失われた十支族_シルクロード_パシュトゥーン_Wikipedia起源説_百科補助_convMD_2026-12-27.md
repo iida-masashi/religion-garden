@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> 取得記録：原典URL https://en.wikipedia.org/wiki/Theories_of_Pashtun_origin?oldid=746737784／取得日 2026-12-27／取得経路 convMD／水準 百科事典項目原文のconvMD取得テキスト（補助。伝承の成文化経緯の確認用、学術評価はQamar2002既存保存とLacau2012未取得記録を併用）。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://en.wikipedia.org/wiki/Theories_of_Pashtun_origin?oldid=746737784／取得日 2026-12-27／取得経路 保存ツール／水準 百科事典項目原文の保存ツールで取得テキスト（補助。伝承の成文化経緯の確認用、学術評価はQamar2002既存保存とLacau2012未取得記録を併用）。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 Ethnogenesis of the Pashtun people

@@ -8,7 +8,7 @@ tags:
 author: "デジタル版 日本人名大辞典 Plus"
 published_at: "2005-01-01"
 ---
-> エビデンス記録: 原典URL https://kotobank.jp/word/%E4%B8%8A%E9%87%8E%E6%BA%80-1057388 ／ 取得日 2026-12-27 ／ 取得経路 convMD（抽出テキストであり原典そのものではない）／ 画像参照は除去した。
+> エビデンス記録: 原典URL https://kotobank.jp/word/%E4%B8%8A%E9%87%8E%E6%BA%80-1057388 ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（抽出テキストであり原典そのものではない）／ 画像参照は除去した。
 
 
 ## [20世紀日本人名事典](https://kotobank.jp/dictionary/japan20/41/)

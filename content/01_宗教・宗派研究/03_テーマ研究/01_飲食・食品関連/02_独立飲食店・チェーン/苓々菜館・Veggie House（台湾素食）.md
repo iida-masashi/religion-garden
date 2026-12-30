@@ -31,7 +31,7 @@ color: "#D81B60"
 
 | 項目 | 結果 | 出典・水準 |
 |---|---|---|
-| 所在地・営業／活動状況 | 公式サイト（Wix）が存続し、台湾素食レストラン「Veggie House」として案内されている。所在地・営業時間は今回取得した本文では確認できず未確認。 | [[src_苓々菜館・Veggie House_公式案内再確認2026-12-29]]（公式サイト本文（convMD取得）。原典URL: https://home6493.wixsite.com/veggiehousechiba。取得日: 2026-12-29。取得経路: convMD） |
+| 所在地・営業／活動状況 | 公式サイト（Wix）が存続し、台湾素食レストラン「Veggie House」として案内されている。所在地・営業時間は今回取得した本文では確認できず未確認。 | [[src_苓々菜館・Veggie House_公式案内再確認2026-12-29]]（公式サイト本文（保存ツールで取得）。原典URL: https://home6493.wixsite.com/veggiehousechiba。取得日: 2026-12-29。取得経路: 保存ツール） |
 
 ---
 
@@ -115,7 +115,7 @@ color: "#D81B60"
 
 | 資料 | 水準 | 原典URL | 取得日 | 取得経路 |
 |---|---|---|---|---|
-| [[src_苓々菜館・Veggie House_公式案内再確認2026-12-29]] | 公式サイト本文（convMD取得） | https://home6493.wixsite.com/veggiehousechiba | 2026-12-29 | convMD |
+| [[src_苓々菜館・Veggie House_公式案内再確認2026-12-29]] | 公式サイト本文（保存ツールで取得） | https://home6493.wixsite.com/veggiehousechiba | 2026-12-29 | 保存ツール |
 ---
 
 ---

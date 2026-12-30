@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論追加調査（現代・海外受容）"
 原典URL: "https://sicsa.huji.ac.il/publications/acta-no-11"
 取得日: "2026-12-28"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "研究機関公式の書誌・所在ページ（本文は要旨のみ）"
-注記: "convMD取得テキストであり原典そのものではない。"
+注記: "保存ツールで取得テキストであり原典そのものではない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://sicsa.huji.ac.il/publications/acta-no-11
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 研究機関公式の書誌・所在ページ（本文は要旨のみ）
 
 ---
@@ -24,7 +24,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://sicsa.huji.ac.il/publications/acta-no-11
+> Web取得サービス経由（原典ではない）。原典URL: https://sicsa.huji.ac.il/publications/acta-no-11
 
 ACTA NO. 11 | sicsa
 

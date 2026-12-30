@@ -1,9 +1,9 @@
 > [!info] エビデンス記録
 > - 原典URL: https://cojs.org/excavation/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD直接取得（convMD）
-> - 水準: Center for Online Judaic Studies概説のconvMD取得テキスト
-> - convMD取得テキストであり原典そのものではない。画像参照は除去済み。
+> - 取得経路: 保存ツール直接取得（保存ツール）
+> - 水準: Center for Online Judaic Studies概説の保存ツールで取得テキスト
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照は除去済み。
 
 ---
 title: "Excavation"

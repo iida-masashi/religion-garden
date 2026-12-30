@@ -9,7 +9,7 @@ author: "Ayako Mie"
 published_at: "2016-07-20"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: 原文全文（報道、convMD）。トルコ大使の主張と日本側外交筋の見解を併記した記事／原典URLはfrontmatterのsource参照。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: 原文全文（報道、保存ツール）。トルコ大使の主張と日本側外交筋の見解を併記した記事／原典URLは冒頭記録の原典URL参照。
 
 
 Turkish Ambassador Ahmet Bulent Meric on Wednesday called for a crackdown in Japan on Turkish businesses he accuses of raising funds for U.S.-based fugitive cleric Fethullah Gulen. Ankara accuses Gulen of orchestrating Friday’s failed coup.

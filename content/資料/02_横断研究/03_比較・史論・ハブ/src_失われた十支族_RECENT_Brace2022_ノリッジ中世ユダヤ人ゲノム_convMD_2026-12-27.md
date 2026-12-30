@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2022-08-30"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得記録：原典URL https://discovery.ucl.ac.uk/id/eprint/10155321/／取得日 2026-12-27／取得経路 convMD（Parallel web_fetchフォールバック経由）／水準 研究機関（UCL）リポジトリの書誌・抄録ページの取得テキスト。論文原文ではない。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://discovery.ucl.ac.uk/id/eprint/10155321/／取得日 2026-12-27／取得経路 保存ツール（Web取得サービスフォールバック経由）／水準 研究機関（UCL）リポジトリの書誌・抄録ページの取得テキスト。論文原文ではない。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://discovery.ucl.ac.uk/id/eprint/10155321/
+> Web取得サービス経由（原典ではない）。原典URL: https://discovery.ucl.ac.uk/id/eprint/10155321/
 
 UCL Logo
 

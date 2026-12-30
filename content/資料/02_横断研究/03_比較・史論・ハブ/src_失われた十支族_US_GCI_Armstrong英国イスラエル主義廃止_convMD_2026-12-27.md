@@ -2,17 +2,17 @@
 evidence_header: "失われた十支族・アメリカ側調査"
 原典URL: "https://archive.gci.org/articles/the-central-plank-cracks/"
 取得日: "2026-12-27"
-取得経路: "convMD直接取得"
+取得経路: "保存ツール直接取得"
 水準: "宗教団体公式アーカイブ（後継団体の自己説明）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://archive.gci.org/articles/the-central-plank-cracks/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD直接取得
+> - 取得経路: 保存ツール直接取得
 > - 水準: 宗教団体公式アーカイブ（後継団体の自己説明）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "The Central Plank Cracks - GCI Archive"

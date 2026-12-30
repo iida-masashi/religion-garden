@@ -2,11 +2,11 @@
 evidence_for: ドルーズ派
 original_url: "https://www.mdpi.com/2075-4698/9/1/1"
 retrieved: "2026-12-27"
-route: "convMD（直接抽出）"
-evidence_level: "学術論文（オープンアクセス誌掲載）のconvMD抽出"
+route: "保存ツール（直接抽出）"
+evidence_level: "学術論文（オープンアクセス誌掲載）の保存ツールで抽出"
 ---
 
-> エビデンス記録：原典URL https://www.mdpi.com/2075-4698/9/1/1 ／ 取得日 2026-12-27 ／ 取得経路 convMD（直接抽出） ／ エビデンス水準：学術論文（オープンアクセス誌掲載）のconvMD抽出。本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> エビデンス記録：原典URL https://www.mdpi.com/2075-4698/9/1/1 ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（直接抽出） ／ エビデンス水準：学術論文（オープンアクセス誌掲載）の保存ツールで抽出。本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "The Role of Military Service in the Integration/Segregation of Muslims, Christians and Druze within Israel"

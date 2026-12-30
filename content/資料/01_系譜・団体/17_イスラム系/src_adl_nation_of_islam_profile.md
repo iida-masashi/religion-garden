@@ -9,7 +9,7 @@ author: "Nation"
 published_at: "2021-09-01"
 ---
 
-> エビデンス水準: 評価主体資料（ADLによるプロフィール。本文抽出。評価はADLの立場として分離）。原典URL: https://www.adl.org/resources/profile/nation-islam。取得日: 2026-12-20。取得経路: convMD直接取得。経由テキストは原典そのものではない。
+> エビデンス水準: 評価主体資料（ADLによるプロフィール。本文抽出。評価はADLの立場として分離）。原典URL: https://www.adl.org/resources/profile/nation-islam。取得日: 2026-12-20。取得経路: 保存ツール直接取得。経由テキストは原典そのものではない。
 
 Louis Farrakhan
 

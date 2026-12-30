@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> 取得記録：原典URL https://en.wikipedia.org/wiki/Judeo-Zo／取得日 2026-12-27／取得経路 convMD（Parallelフォールバック経由のものはfrontmatterに明記）／水準 百科事典補助。本文はShabashewitz 2025（Journal of Modern Jewish Studies 24:864-868）の書誌確認用で、論文本文は未取得。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://en.wikipedia.org/wiki/Judeo-Zo／取得日 2026-12-27／取得経路 保存ツール（Web取得サービスフォールバック経由のものは冒頭記録に明記）／水準 百科事典補助。本文はShabashewitz 2025（Journal of Modern Jewish Studies 24:864-868）の書誌確認用で、論文本文は未取得。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 Hebrew-influenced varieties of Tibeto-Burman languages spoken by the Bnei Menashe

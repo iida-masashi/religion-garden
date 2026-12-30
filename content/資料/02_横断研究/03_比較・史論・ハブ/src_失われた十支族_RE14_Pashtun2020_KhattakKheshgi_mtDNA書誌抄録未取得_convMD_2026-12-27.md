@@ -1,6 +1,6 @@
 # Mitochondrial DNA diversity in the Khattak and Kheshgi of the Peshawar Valley, Pakistan.
 
-> 取得記録：原典URL https://pubmed.ncbi.nlm.nih.gov/32607672/ （DOI 10.1007/s10709-020-00095-2）／取得日 2026-12-27／取得経路 PubMed E-utilities（efetch）による書誌・抄録取得。convMDによるPubMedページ取得はCookie必須表示のため失敗した／水準 査読付き学術論文の書誌・抄録水準。本文は未取得。有料誌のため本文未取得（購入していない）。対象はペシャーワル渓谷のKhattak・Kheshgi両部族58人のmtDNAであり、イスラエル起源仮説の検証論文ではない。
+> 取得記録：原典URL https://pubmed.ncbi.nlm.nih.gov/32607672/ （DOI 10.1007/s10709-020-00095-2）／取得日 2026-12-27／取得経路 PubMed E-utilities（efetch）による書誌・抄録取得。保存ツールによるPubMedページ取得はCookie必須表示のため失敗した／水準 査読付き学術論文の書誌・抄録水準。本文は未取得。有料誌のため本文未取得（購入していない）。対象はペシャーワル渓谷のKhattak・Kheshgi両部族58人のmtDNAであり、イスラエル起源仮説の検証論文ではない。
 
 | 項目 | 内容 |
 |---|---|

@@ -2,17 +2,17 @@
 evidence_header: "失われた十支族・アメリカ側調査"
 原典URL: "https://help.familytreedna.com/hc/en-us/articles/6202378100751-The-Cohen-Modal-Haplotype-Badge"
 取得日: "2026-12-27"
-取得経路: "convMD（403のためParallel web_fetchフォールバック）"
+取得経路: "保存ツール（403のためWeb取得サービスフォールバック）"
 水準: "商業会社公式説明（主張・製品説明。学術的評価ではない）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://help.familytreedna.com/hc/en-us/articles/6202378100751-The-Cohen-Modal-Haplotype-Badge
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（403のためParallel web_fetchフォールバック）
+> - 取得経路: 保存ツール（403のためWeb取得サービスフォールバック）
 > - 水準: 商業会社公式説明（主張・製品説明。学術的評価ではない）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "The Cohen Modal Haplotype Badge – Help | FamilyTreeDNA"
@@ -25,7 +25,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://help.familytreedna.com/hc/en-us/articles/6202378100751-The-Cohen-Modal-Haplotype-Badge
+> Web取得サービス経由（原典ではない）。原典URL: https://help.familytreedna.com/hc/en-us/articles/6202378100751-The-Cohen-Modal-Haplotype-Badge
 
 # The Cohen Modal Haplotype Badge
 

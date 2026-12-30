@@ -2,9 +2,9 @@
 
 - 原典URL: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bukharan-jews
 - 取得日: 2026-12-27
-- 取得経路: convMD（取得失敗時はconvMD内部Parallel web_fetchフォールバックの場合あり。ログ未個別記録）
+- 取得経路: 保存ツール（取得失敗時は保存ツール内部Web取得サービスフォールバックの場合あり。ログ未個別記録）
 - 水準: 学術百科転載（旧版・人口は古い）
-- 注意: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+- 注意: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 

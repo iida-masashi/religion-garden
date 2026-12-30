@@ -10,9 +10,9 @@ tags:
 > [!note] エビデンス情報
 > - 原典URL: https://www.yochai.wiki/texts/rabbinic_literature/bavli-yevamot/94
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 一次資料の英訳転載（Sefaria community editions経由と明記。原典そのものではない）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 Yevamot, Daf 47b, set out in full — the original Hebrew beside a complete English

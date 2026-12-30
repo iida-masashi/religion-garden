@@ -9,8 +9,8 @@ author: "METI; 経済産業省"
 published_at: "2025-01-01"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／原典URL: https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4050005004780
-> convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール／原典URL: https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4050005004780
+> 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 経済産業省が提供する gBizINFO(Gビズインフォ) は、政府保有の法人情報を法人番号に紐づけてデータ整理を行い、２次利用可能なオープンデータとして情報提供するサイトです。
 

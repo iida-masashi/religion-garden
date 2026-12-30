@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2013-01-13"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 団体系ニュース記事（Chabad.org）。原典URL: https://www.chabad.org/news/article_cdo/aid/2104970/jewish/Tokyo-Jewish-Community-Celebrates-New-Mikvah.htm。取得日: 2026-12-27。取得経路: convMD（convMD変換テキストであり原典そのものではない）。画像は保存対象外として除去した。
+> エビデンス水準: 団体系ニュース記事（Chabad.org）。原典URL: https://www.chabad.org/news/article_cdo/aid/2104970/jewish/Tokyo-Jewish-Community-Celebrates-New-Mikvah.htm。取得日: 2026-12-27。取得経路: 保存ツール（変換テキストであり原典そのものではない）。画像は保存対象外として除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.chabad.org/news/article_cdo/aid/2104970/jewish/Tokyo-Jewish-Community-Celebrates-New-Mikvah.htm
+> Web取得サービス経由（原典ではない）。原典URL: https://www.chabad.org/news/article_cdo/aid/2104970/jewish/Tokyo-Jewish-Community-Celebrates-New-Mikvah.htm
 
 [Appeal Please partner with Chabad.org to help us continue to serve. Join Today! Thank you:](https://www.chabad.org/tools/donate/donate.asp?sc=banner_eoy_26_6230)
 

@@ -1,10 +1,10 @@
-# エビデンス: src_ユダヤ教宗派_ハシディズム日常生活_YIVO_convMD_2026-12-27.md
+# エビデンス: src_ユダヤ教宗派_ハシディズム日常生活_YIVO_保存ツール_2026-12-27.md
 
 - 原典URL: https://encyclopedia.yivo.org/article/181
 - 取得日: 2026-12-27
-- 取得経路: convMD（Parallel web_fetchフォールバック経由）
+- 取得経路: 保存ツール（Web取得サービスフォールバック経由）
 - 水準: 学術二次資料（YIVO Encyclopedia of Jews in Eastern Europe）
-- 注記: convMD取得テキストであり原典そのものではない。Parallel経由テキストは原典そのものではない。画像参照行は除去した。
+- 注記: 保存ツールで取得テキストであり原典そのものではない。Parallel経由テキストは原典そのものではない。画像参照行は除去した。
 
 ---
 
@@ -20,7 +20,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://encyclopedia.yivo.org/article/181
+> Web取得サービス経由（原典ではない）。原典URL: https://encyclopedia.yivo.org/article/181
 
 [YIVO Logo](https://encyclopedia.yivo.org/)
 

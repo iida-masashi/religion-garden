@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2018-05-02"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得記録：原典URL https://chinachannel.lareviewofbooks.org/2018/05/02/yi-intro/／取得日 2026-12-27／取得経路 convMD／水準 研究者（Stevan Harrell）寄稿原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://chinachannel.lareviewofbooks.org/2018/05/02/yi-intro/／取得日 2026-12-27／取得経路 保存ツール／水準 研究者（Stevan Harrell）寄稿原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://chinachannel.lareviewofbooks.org/2018/05/02/yi-intro/
+> Web取得サービス経由（原典ではない）。原典URL: https://chinachannel.lareviewofbooks.org/2018/05/02/yi-intro/
 
 [China Channel](https://chinachannel.lareviewofbooks.org/)
 

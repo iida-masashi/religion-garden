@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 公式一次情報の経由取得テキスト（convMD経由Parallel web_fetch、原典ではない）。原典URL: https://damanhur.org/damanhur-timeline/ ／ 取得日: 2026-12-20 ／ 取得経路: convMD。経由テキストは原典そのものではない。画像は保存対象外として除去した。
+> エビデンス水準: 公式一次情報の経由取得テキスト（保存ツール経由Web取得サービス、原典ではない）。原典URL: https://damanhur.org/damanhur-timeline/ ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール。経由テキストは原典そのものではない。画像は保存対象外として除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://damanhur.org/damanhur-timeline/
+> Web取得サービス経由（原典ではない）。原典URL: https://damanhur.org/damanhur-timeline/
 
 ## Damanhur Timeline
 

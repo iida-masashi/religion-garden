@@ -11,9 +11,9 @@ published_at: "2024-04-14"
 > [!info] エビデンス情報
 > - 原典URL: https://en.wikisource.org/wiki/Page:Commentaries_of_Ishodad_of_Merv,_volume_1.djvu/30
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 古典的校訂序文の翻刻1頁（Wikisource、Margaret Dunlop Gibson編）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 Not less interesting are the Midrashic comments upon Old Testament passages, some of which are taken from Ephrem and some, apparently, from an independent source. For example, there is the story of an idol with four faces made by Manasseh, King of Israel. This is taken from Ephrem (*Mös.* p. 122): it occurs again, apparently from an independent source in Bar-Hebraeus' *Hist. Dyn.*<sup>[\[1\]](https://en.wikisource.org/wiki/Page:Commentaries_of_Ishodad_of_Merv,_volume_1.djvu/30#cite_note-1)</sup> in the form

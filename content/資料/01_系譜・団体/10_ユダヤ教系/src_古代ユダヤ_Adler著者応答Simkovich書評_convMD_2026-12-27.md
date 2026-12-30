@@ -12,9 +12,9 @@ published_at: "2024-05-24"
 > [!note] エビデンス情報
 > - 原典URL: https://jewishreviewofbooks.com/bible/16463/a-torah-exchange-yonatan-adler-responds-to-malka-simkovich/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 著者自身による公開応答・要約（書評誌）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # A Torah Exchange: Yonatan Adler Responds to Malka Simkovich

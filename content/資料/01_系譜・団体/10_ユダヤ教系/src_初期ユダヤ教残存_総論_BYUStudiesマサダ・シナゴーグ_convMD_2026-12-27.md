@@ -2,9 +2,9 @@
 
 - 原典URL: https://byustudies.byu.edu/article/the-masada-synagogue-and-its-relationship-to-jewish-worship-during-the-second-temple-period
 - 取得日: 2026-12-27
-- 取得経路: convMD（no_proxy指定、uv経由）
+- 取得経路: 保存ツール（no_proxy指定、uv経由）
 - 水準: 大学紀要記事全文
-- 注意: 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。引用時は原典URLで照合すること。
+- 注意: 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。引用時は原典URLで照合すること。
 
 ---
 

@@ -9,7 +9,7 @@ author: "Bangkok Post Public Company Limited; Reuters"
 published_at: "2024-04-06"
 ---
 
-> エビデンス水準: 報道（Reuters、Bangkok Post転載）の経由取得テキスト（convMD、原典ではない）。原典URL: https://www.bangkokpost.com/world/2772084/denmark-shuts-down-pusher-street ／ 取得日: 2026-12-20 ／ 取得経路: convMD。経由テキストは原典そのものではない。画像は保存対象外として除去した。
+> エビデンス水準: 報道（Reuters、Bangkok Post転載）の経由取得テキスト（保存ツール、原典ではない）。原典URL: https://www.bangkokpost.com/world/2772084/denmark-shuts-down-pusher-street ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール。経由テキストは原典そのものではない。画像は保存対象外として除去した。
 
  
 

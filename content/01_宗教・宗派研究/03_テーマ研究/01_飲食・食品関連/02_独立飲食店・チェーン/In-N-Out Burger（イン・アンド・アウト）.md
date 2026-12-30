@@ -24,7 +24,7 @@ color: "#D81B60"
 
 | 項目 | 結果 | 出典・水準 |
 |---|---|---|
-| 所在地・営業／活動状況 | 公式サイトのHistoryページが存続し、創業以来の沿革が掲載されている。店舗数等の現行数値は今回取得範囲では確認しておらず、本文中の出典年つき数値を維持する。 | [[src_In-N-Out Burger_公式案内再確認2026-12-29]]（公式サイト本文（convMD取得）。原典URL: https://www.in-n-out.com/history。取得日: 2026-12-29。取得経路: convMD） |
+| 所在地・営業／活動状況 | 公式サイトのHistoryページが存続し、創業以来の沿革が掲載されている。店舗数等の現行数値は今回取得範囲では確認しておらず、本文中の出典年つき数値を維持する。 | [[src_In-N-Out Burger_公式案内再確認2026-12-29]]（公式サイト本文（保存ツールで取得）。原典URL: https://www.in-n-out.com/history。取得日: 2026-12-29。取得経路: 保存ツール） |
 
 ---
 
@@ -121,14 +121,14 @@ In-N-Out Burgerは1948年、ハリー・スナイダーがカリフォルニア�
 
 ## 9. 出典
 
-- [[src_In-N-Out Burger_Wikipedia]]（Wikipedia英語版「In-N-Out Burger」、convMD取込 2026-11-15）
+- [[src_In-N-Out Burger_Wikipedia]]（Wikipedia英語版「In-N-Out Burger」、保存ツール取込 2026-11-15）
 - [[src_In-N-Out Burger_Lynsi Snyder著書・Wikipedia現行]]
 - ※日本語版Wikipediaに「イン・アンド・アウト・バーガー」の独立記事は存在しない（2026-11-15確認）。
 
 
 | 資料 | 水準 | 原典URL | 取得日 | 取得経路 |
 |---|---|---|---|---|
-| [[src_In-N-Out Burger_公式案内再確認2026-12-29]] | 公式サイト本文（convMD取得） | https://www.in-n-out.com/history | 2026-12-29 | convMD |
+| [[src_In-N-Out Burger_公式案内再確認2026-12-29]] | 公式サイト本文（保存ツールで取得） | https://www.in-n-out.com/history | 2026-12-29 | 保存ツール |
 ---
 
 ---

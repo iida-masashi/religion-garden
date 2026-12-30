@@ -1,8 +1,8 @@
 > 原典URL: https://jewishvirtuallibrary.org/ethiopia-virtual-jewish-tour
 > 取得日: 2026-12-27
-> 取得経路: convMD
+> 取得経路: 保存ツール
 > 水準: 二次資料本文
-> 注: convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 ---
 

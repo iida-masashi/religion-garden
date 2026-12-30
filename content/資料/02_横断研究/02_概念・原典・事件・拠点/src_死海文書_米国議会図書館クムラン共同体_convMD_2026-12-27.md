@@ -1,11 +1,11 @@
 ---
 原典URL: https://www.loc.gov/exhibits/scrolls/late.html
 取得日: 2026-12-27
-取得経路: convMD
+取得経路: 保存ツール
 エビデンス水準: 公的機関（米国議会図書館）展示解説本文
 ---
 
-> convMD取得テキストであり、原典そのものではない。
+> 保存ツールで取得テキストであり、原典そのものではない。
 
 ---
 ---
@@ -19,7 +19,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.loc.gov/exhibits/scrolls/late.html
+> Web取得サービス経由（原典ではない）。原典URL: https://www.loc.gov/exhibits/scrolls/late.html
 
 skip navigation
 

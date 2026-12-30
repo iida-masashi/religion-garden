@@ -6,14 +6,14 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 公式BICページのParallel web_fetch経由テキスト（convMDフォールバック）。原典ではない。取得日: 2026-12-20。取得経路: convMD（Parallelフォールバックの場合は本文frontmatter参照）。原典URLはfrontmatterのsource参照。
+> エビデンス水準: 公式BICページのWeb取得サービス経由テキスト（保存ツールフォールバック）。原典ではない。取得日: 2026-12-20。取得経路: 保存ツール（Web取得サービスフォールバックの場合は本文冒頭記録参照）。原典URLは冒頭記録の原典URL参照。
 
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.bic.org/about/about-us
+> Web取得サービス経由（原典ではない）。原典URL: https://www.bic.org/about/about-us
 
 ---
 description: About usOur visionWho we areOur approachRepresentatives History Our Vision  All human beings “have been created to carry forward an ever-advancing civilization,” according to the sacred scriptures of the Baha'i Faith. The notion that every nation, community, and person has a part to play in building a peaceful and prosperous global society is central to the work of the Baha'i

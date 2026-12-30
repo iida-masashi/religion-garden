@@ -2,10 +2,10 @@
 evidence_header:
   原典URL: "https://rule.sunmoon.ac.kr/service/law/detailArticlePrint.do?seq=9&historySeq=1374&contentSeq=73320"
   取得日: "2026-12-29"
-  取得経路: "convMD（no_proxy指定、uv run python -m convmd.cli）"
+  取得経路: "保存ツール（no_proxy指定、uv run python -m convmd.cli）"
   エビデンス水準: "原文抽出（条項部分）"
   資料名: "鮮文大学公式学則（学校企業선문코나킹条項）"
-  注記: "convMD抽出テキストであり原典そのものではない。画像リンクは抽出先相対パスの場合がある"
+  注記: "保存ツールで抽出テキストであり原典そのものではない。画像リンクは抽出先相対パスの場合がある"
 ---
 
 ---

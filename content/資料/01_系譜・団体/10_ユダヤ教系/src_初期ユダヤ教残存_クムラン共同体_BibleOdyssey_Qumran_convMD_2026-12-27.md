@@ -1,15 +1,15 @@
 ---
-title: "src_初期ユダヤ教残存_クムラン共同体_BibleOdyssey_Qumran_convMD_2026-12-27"
+title: "src_初期ユダヤ教残存_クムラン共同体_BibleOdyssey_Qumran_保存ツール_2026-12-27"
 source_url: "https://www.bibleodyssey.org/articles/qumran/"
 取得日: "2026-12-27"
-取得経路: "convMD直接取得"
+取得経路: "保存ツール直接取得"
 水準: "学術普及項目本文（Society of Biblical Literature Bible Odyssey、Jodi Magness）"
 ---
 
 > [!note] エビデンス記録
 > 原典URL: https://www.bibleodyssey.org/articles/qumran/
-> 取得日: 2026-12-27／取得経路: convMD直接取得／水準: 学術普及項目本文（Society of Biblical Literature Bible Odyssey、Jodi Magness）
-> convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール直接取得／水準: 学術普及項目本文（Society of Biblical Literature Bible Odyssey、Jodi Magness）
+> 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Qumran"

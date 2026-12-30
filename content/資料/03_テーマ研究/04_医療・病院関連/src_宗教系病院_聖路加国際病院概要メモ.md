@@ -1,7 +1,7 @@
 ---
 title: "聖路加国際病院 病院概要（公式サイト、browser.open取得 2026-11-27）"
 source: "https://hospital.luke.ac.jp/about/overview/index.html"
-acquisition: "browser.open（convMDはHTTP 403のため代替取得）"
+acquisition: "browser.open（保存ツールはHTTP 403のため代替取得）"
 evidence_level: "Web取得テキスト（水準・取得経路未記録。原典ではない）"
 evidence_flags: "スタブ候補（1KB未満）。未作成・要約・所在調査のみの可能性"
 ---

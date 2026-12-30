@@ -11,9 +11,9 @@ published_at: "2026-12-19"
 > [!info] エビデンス情報
 > - 原典URL: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/assyrian-church-east
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallelフォールバック使用分はfrontmatter extraction参照）
+> - 取得経路: 保存ツール（Web取得サービスフォールバック使用分は冒頭記録 extraction参照）
 > - 水準: 百科項目（New Catholic Encyclopedia系の転載とみられる二次資料。410・424・486年会議）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。画像埋め込みは省略した。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。画像埋め込みは省略した。
 
 
 # Assyrian Church of the East

@@ -16,7 +16,7 @@ ocr_engine: null
 external_service: null
 paid_service_used: false
 ---
-> エビデンス来歴: 原典URL https://www.hisbeans.com/company ／ 取得日 2026-12-29 ／ 取得経路 convMD（direct extraction）／ 水準 公式原文。以下はconvMD抽出本文で、原典そのものではない。
+> エビデンス来歴: 原典URL https://www.hisbeans.com/company ／ 取得日 2026-12-29 ／ 取得経路 保存ツール（direct extraction）／ 水準 公式原文。以下は保存ツールで抽出本文で、原典そのものではない。
 
 
 HISBEANS

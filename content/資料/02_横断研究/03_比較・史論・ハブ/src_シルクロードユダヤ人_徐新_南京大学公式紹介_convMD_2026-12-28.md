@@ -8,7 +8,7 @@ tags:
 published_at: "2023-05-11"
 ---
 
-> 取得記録：原典URL https://philosophy.nju.edu.cn/info/1007/2704.htm／取得日 2026-12-28／取得経路 convMD／水準 南京大学公式の研究者紹介のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://philosophy.nju.edu.cn/info/1007/2704.htm／取得日 2026-12-28／取得経路 保存ツール／水準 南京大学公式の研究者紹介の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 # Faculty
 

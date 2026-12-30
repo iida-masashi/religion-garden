@@ -1,9 +1,9 @@
 > エビデンス情報
 > - 原典URL: https://graphicarts.princeton.edu/2016/01/30/illustrations-to-the-epitome-of-the-ancient-history-of-japan/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（general web engine）
+> - 取得経路: 保存ツール（general web engine）
 > - 水準: 要約（大学図書館所蔵品紹介。原書全文ではない）
-> - convMD取得テキストは原典そのものではない。
+> - 保存ツールで取得テキストは原典そのものではない。
 
 ---
 

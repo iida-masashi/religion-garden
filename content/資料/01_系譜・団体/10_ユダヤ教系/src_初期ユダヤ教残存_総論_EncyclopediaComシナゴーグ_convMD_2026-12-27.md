@@ -2,9 +2,9 @@
 
 - 原典URL: https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/synagogue
 - 取得日: 2026-12-27
-- 取得経路: convMD（no_proxy指定、uv経由）
+- 取得経路: 保存ツール（no_proxy指定、uv経由）
 - 水準: 百科事典補助（Encyclopedia of Religion系転載）
-- 注意: 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。引用時は原典URLで照合すること。
+- 注意: 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。引用時は原典URLで照合すること。
 
 ---
 

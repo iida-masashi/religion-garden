@@ -7,17 +7,17 @@ tags:
   - "parallel"
 published_at: "2024-09-22"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!info] エビデンス情報
 > 原典URL: https://www.kirishin.com/book/68331/
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetch経由、原典ではない）
-> 水準: 書評（convMD内Parallel web_fetch経由、原典ではない）
-> 留保: クラウタウ本の要約・引用を含む二次資料。本自体の原文ではない。convMD取得テキストは原典そのものではない。
+> 取得経路: 保存ツール（Web取得サービス経由、原典ではない）
+> 水準: 書評（保存ツール内Web取得サービス経由、原典ではない）
+> 留保: クラウタウ本の要約・引用を含む二次資料。本自体の原文ではない。保存ツールで取得テキストは原典そのものではない。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.kirishin.com/book/68331/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.kirishin.com/book/68331/
 
 # [Kirishin](https://www.kirishin.com/)
 

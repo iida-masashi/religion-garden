@@ -1,6 +1,6 @@
 # Maternal and paternal lineages of the Samaritan isolate: mutation rates and time to most recent common male ancestor.
 
-> 取得記録：原典URL https://pubmed.ncbi.nlm.nih.gov/12675690/ （DOI 10.1046/j.1469-1809.2003.00024.x）／取得日 2026-12-27／取得経路 PubMed E-utilities（efetch）による書誌・抄録取得。convMDによるPubMedページ取得はCookie必須表示のため失敗した／水準 査読付き学術論文の書誌・抄録水準。本文は未取得。有料誌のため本文未取得（購入していない）。mtDNA124検体、Y-STR男性74検体。父系共通祖先80世代前という推定は突然変異率の前提に依存する。
+> 取得記録：原典URL https://pubmed.ncbi.nlm.nih.gov/12675690/ （DOI 10.1046/j.1469-1809.2003.00024.x）／取得日 2026-12-27／取得経路 PubMed E-utilities（efetch）による書誌・抄録取得。保存ツールによるPubMedページ取得はCookie必須表示のため失敗した／水準 査読付き学術論文の書誌・抄録水準。本文は未取得。有料誌のため本文未取得（購入していない）。mtDNA124検体、Y-STR男性74検体。父系共通祖先80世代前という推定は突然変異率の前提に依存する。
 
 | 項目 | 内容 |
 |---|---|

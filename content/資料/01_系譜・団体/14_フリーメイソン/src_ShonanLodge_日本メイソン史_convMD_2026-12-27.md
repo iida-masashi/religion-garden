@@ -6,13 +6,13 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: convMD取得テキスト（2026-12-27取得。原典そのものではない。原典URLはfrontmatterのsource欄）。画像参照は除去した。
+> エビデンス水準: 保存ツールで取得テキスト（2026-12-27取得。原典そのものではない。原典URLは冒頭記録の原典URL欄）。画像参照は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://shonanlodge.org/history/
+> Web取得サービス経由（原典ではない）。原典URL: https://shonanlodge.org/history/
 
 Open/Close Menu [Shonan Masonic Lodge #25](https://shonanlodge.org/ "Shonan Masonic Lodge #25") F&AM
 

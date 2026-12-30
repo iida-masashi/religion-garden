@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://repositorio.uca.edu.ar/bitstream/123456789/8018/1/forgotten-kingdom-archaeology.pdf／取得日 2026-12-27／取得経路 convMD／水準：学術書（Finkelstein, The Forgotten Kingdom, SBL 2013）機関リポジトリPDFの該当箇所抜粋のみ保存（全書ではない）。前8世紀中頃、ヨルダン川両岸のイスラエル人口350,000人でユダの約3倍、出典Broshi & Finkelstein 1992と明記。ユダ約110,000人の直接数値は本抜粋にない。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://repositorio.uca.edu.ar/bitstream/123456789/8018/1/forgotten-kingdom-archaeology.pdf／取得日 2026-12-27／取得経路 保存ツール／水準：学術書（Finkelstein, The Forgotten Kingdom, SBL 2013）機関リポジトリPDFの該当箇所抜粋のみ保存（全書ではない）。前8世紀中頃、ヨルダン川両岸のイスラエル人口350,000人でユダの約3倍、出典Broshi & Finkelstein 1992と明記。ユダ約110,000人の直接数値は本抜粋にない。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "forgotten-kingdom-archaeology.pdf"

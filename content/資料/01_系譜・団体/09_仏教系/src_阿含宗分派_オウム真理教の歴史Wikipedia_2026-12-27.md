@@ -10,9 +10,9 @@ evidence_level: "二次資料（Wikipedia日本語版。麻原の在籍期間・
 
 > 原典URL: https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%A6%E3%83%A0%E7%9C%9F%E7%90%86%E6%95%99%E3%81%AE%E6%AD%B4%E5%8F%B2
 > 取得日: 2026-12-27
-> 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）
+> 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）
 > エビデンス水準: 二次資料（Wikipedia日本語版。麻原の在籍期間・元信者の移行に関する報道・研究書引用を含むが原文照合は未了）
-> 注意: convMD抽出テキストであり、原典そのものではない。
+> 注意: 保存ツールで抽出テキストであり、原典そのものではない。
 
 本項では、**オウム真理教の歴史**について記述する。日本の[新宗教](https://ja.wikipedia.org/wiki/新宗教 "新宗教")[オウム真理教](https://ja.wikipedia.org/wiki/オウム真理教 "オウム真理教")の成立から崩壊までの教団史、および、教祖の[麻原彰晃](https://ja.wikipedia.org/wiki/麻原彰晃 "麻原彰晃")（[松本智津夫](https://ja.wikipedia.org/wiki/松本智津夫 "松本智津夫")）の活動歴なども視野に入れて解説する。
 

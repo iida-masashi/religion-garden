@@ -1,9 +1,9 @@
 ---
-title: "幸福の科学学園・週刊新潮訴訟 東京地裁判決文写し（Firecrawl取得・抜粋保存）"
+title: "幸福の科学学園・週刊新潮訴訟 東京地裁判決文写し（Web取得サービス取得・抜粋保存）"
 source_url: "https://drive.google.com/file/d/0BxQqDQ8VBlGcQXhCd1IzRGVyZHc/view?usp=sharing"
-retrieved_via: "Firecrawl scrape (api.firecrawl.dev/v2/scrape)"
+retrieved_via: "Web取得サービス scrape (api.firecrawl.dev/v2/scrape)"
 retrieved_at: "2026-12-19"
-note: "Firecrawl経由のテキストは原典ではない。当事者側が公開する判決文写しであり、裁判所の公式掲載分ではない。全文転載を避けるため、本ファイルには要約と短い引用のみを保存する。全文は原典URLを参照。"
+note: "Web取得サービス経由のテキストは原典ではない。当事者側が公開する判決文写しであり、裁判所の公式掲載分ではない。全文転載を避けるため、本ファイルには要約と短い引用のみを保存する。全文は原典URLを参照。"
 evidence_level: "経由取得テキスト（原典ではない。取得経路はretrieved_via参照）"
 evidence_flags: "OCRを含む。誤字があり得るため「全文」表示でも逐語照合済みとは扱わない"
 ---
@@ -14,7 +14,7 @@ evidence_flags: "OCRを含む。誤字があり得るため「全文」表示で
 # 幸福の科学学園・週刊新潮訴訟 東京地裁判決文写し
 
 - 原典URL: https://drive.google.com/file/d/0BxQqDQ8VBlGcQXhCd1IzRGVyZHc/view?usp=sharing
-- 取得経路: Firecrawl経由（2026-12-19）
+- 取得経路: Web取得サービス経由（2026-12-19）
 - 従来の失敗内容: SPAシェル判定で本文抽出失敗、生成ファイル0件
 
 | 項目 | 内容 |

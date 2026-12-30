@@ -1,13 +1,13 @@
 ---
-description: "ほんみち拠点調査のエビデンス。原典URL: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/shinto-1、取得日: 2026-12-27、取得経路: convMD。経由テキストは原典そのものではない。"
+description: "ほんみち拠点調査のエビデンス。原典URL: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/shinto-1、取得日: 2026-12-27、取得経路: 保存ツール。経由テキストは原典そのものではない。"
 ---
 
 # src_ほんみちロサンゼルス_EncyclopediaCom_2026-12-27
 
 - 原典URL: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/shinto-1
 - 取得日: 2026-12-27
-- 取得経路: convMD
-- エビデンス水準: convMD抽出テキスト（原典そのものではない）
+- 取得経路: 保存ツール
+- エビデンス水準: 保存ツールで抽出テキスト（原典そのものではない）
 
 ---
 title: "Shinto"

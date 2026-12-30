@@ -6,7 +6,7 @@ tags:
   - "wikipedia"
   - "en"
 ---
-> 取得記録：原典URL https://en.wikipedia.org/wiki/History_of_the_Jews_in_Thailand／取得日 2026-12-27／取得経路 convMD／水準 百科事典補助（Wikipedia英語版）原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://en.wikipedia.org/wiki/History_of_the_Jews_in_Thailand／取得日 2026-12-27／取得経路 保存ツール／水準 百科事典補助（Wikipedia英語版）原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 [](https://en.wikipedia.org/wiki/File:Chabad_Bangkok.jpg)

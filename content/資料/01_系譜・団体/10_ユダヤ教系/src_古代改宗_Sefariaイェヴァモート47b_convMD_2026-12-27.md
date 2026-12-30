@@ -6,17 +6,17 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 > [!note] エビデンス情報
 > - 原典URL: https://www.sefaria.org/Yevamot.47b
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（直接取得403のためParallelフォールバック）
-> - エビデンス水準: 所在調査のみ（本文未取得。直接取得403、Parallel経由でも本文は取得できず画面部品のみ）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール（直接取得403のためWeb取得サービスフォールバック）
+> - エビデンス水準: 所在調査のみ（本文未取得。直接取得403、Web取得サービス経由でも本文は取得できず画面部品のみ）
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.sefaria.org/Yevamot.47b
+> Web取得サービス経由（原典ではない）。原典URL: https://www.sefaria.org/Yevamot.47b
 
 ×
 

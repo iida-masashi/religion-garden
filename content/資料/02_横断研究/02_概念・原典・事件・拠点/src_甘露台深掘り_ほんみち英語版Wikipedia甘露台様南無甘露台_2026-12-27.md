@@ -1,9 +1,9 @@
 ---
 title: "src_甘露台深掘り_ほんみち英語版Wikipedia甘露台様南無甘露台_2026-12-27"
-evidence_level: "convMD抽出テキスト（原典そのものではない）"
+evidence_level: "保存ツールで抽出テキスト（原典そのものではない）"
 ---
 
-> エビデンス水準: 二次資料（英語版Wikipedia）convMD抽出。甘露台様・南無甘露台（出典p.33引用）・三軒三棟（Forbes 2005 p.133引用）・大西泰彦故人記述。泰彦存否は宗教年鑑令和7年版の代表掲載と食い違うため両論併記、確定根拠にしない。原典URL: https://en.wikipedia.org/wiki/Honmichi ／ 取得日: 2026-12-27 ／ 取得経路: convMD（no_proxy指定、画像は未保存）
+> エビデンス水準: 二次資料（英語版Wikipedia）保存ツールで抽出。甘露台様・南無甘露台（出典p.33引用）・三軒三棟（Forbes 2005 p.133引用）・大西泰彦故人記述。泰彦存否は宗教年鑑令和7年版の代表掲載と食い違うため両論併記、確定根拠にしない。原典URL: https://en.wikipedia.org/wiki/Honmichi ／ 取得日: 2026-12-27 ／ 取得経路: 保存ツール（no_proxy指定、画像は未保存）
 
 ---
 title: "Honmichi"

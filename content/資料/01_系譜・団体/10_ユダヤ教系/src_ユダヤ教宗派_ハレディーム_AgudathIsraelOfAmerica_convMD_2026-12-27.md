@@ -1,10 +1,10 @@
-# エビデンス: src_ユダヤ教宗派_ハレディーム_AgudathIsraelOfAmerica_convMD_2026-12-27.md
+# エビデンス: src_ユダヤ教宗派_ハレディーム_AgudathIsraelOfAmerica_保存ツール_2026-12-27.md
 
 - 原典URL: https://agudah.org/about
 - 取得日: 2026-12-27
-- 取得経路: convMD（Parallel web_fetchフォールバック経由）
+- 取得経路: 保存ツール（Web取得サービスフォールバック経由）
 - 水準: 公式原文（Agudath Israel of America自己紹介）
-- 注記: convMD取得テキストであり原典そのものではない。Parallel経由テキストは原典そのものではない。画像参照行は除去した。
+- 注記: 保存ツールで取得テキストであり原典そのものではない。Parallel経由テキストは原典そのものではない。画像参照行は除去した。
 
 ---
 
@@ -19,7 +19,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://agudah.org/about
+> Web取得サービス経由（原典ではない）。原典URL: https://agudah.org/about
 
 About [Esther Evans](https://agudah.org/members/eevans) 2025-09-29T10:07:20-04:00
 

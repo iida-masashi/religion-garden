@@ -1,5 +1,5 @@
 ---
-evidence_level: "経由取得テキスト（convMD取得・原典ではない）"
+evidence_level: "経由取得テキスト（保存ツールで取得・原典ではない）"
 evidence_flags: "原典URL・取得日・取得経路は本文冒頭注記参照。画像は保存対象外として除去"
 title: "Press_Info_sheet_English_June_2020.pdf"
 source: "https://auroville.org/auroville-org/system/file_attachments/files/000/004/457/original/Press_Info_sheet_English_June_2020.pdf?1593581409"
@@ -10,7 +10,7 @@ tags:
 quality_score: 100
 ---
 
-> エビデンス水準: 経由取得テキスト（convMD取得・原典ではない）。原典URL: https://auroville.org/auroville-org/system/file_attachments/files/000/004/457/original/Press_Info_sheet_English_June_2020.pdf?1593581409 ／ 取得日: 2026-12-20 ／ 取得経路: convMD（直接取得）。経由テキストは原典そのものではない。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
+> エビデンス水準: 経由取得テキスト（保存ツールで取得・原典ではない）。原典URL: https://auroville.org/auroville-org/system/file_attachments/files/000/004/457/original/Press_Info_sheet_English_June_2020.pdf?1593581409 ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール（直接取得）。経由テキストは原典そのものではない。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
 
 # Auroville press sheet
 

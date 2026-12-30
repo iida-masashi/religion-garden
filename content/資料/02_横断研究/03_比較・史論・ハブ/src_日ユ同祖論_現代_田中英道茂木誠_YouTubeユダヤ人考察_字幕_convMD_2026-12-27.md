@@ -10,9 +10,9 @@ tags:
 > [!info] エビデンス情報
 > 原典URL: https://www.youtube.com/watch?v=Z9nyNB7ePkY
 > 取得日: 2026-12-27
-> 取得経路: convMD
-> 水準: 動画字幕抽出（convMD YouTube transcript）
-> 留保: 主張側動画。再生数等の数値は本ファイルで確定しない。convMD取得テキストは原典そのものではない。
+> 取得経路: 保存ツール
+> 水準: 動画字幕抽出（保存ツール YouTube transcript）
+> 留保: 主張側動画。再生数等の数値は本ファイルで確定しない。保存ツールで取得テキストは原典そのものではない。
 
 ![Thumbnail](images/maxresdefault_9d1424ac.jpg)
 

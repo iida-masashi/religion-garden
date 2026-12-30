@@ -1,18 +1,18 @@
 ---
-title: "src_レムリア・ルネッサンス_国税庁インボイス公表_convMD_2026-12-27"
+title: "src_レムリア・ルネッサンス_国税庁インボイス公表_保存ツール_2026-12-27"
 source: "https://www.invoice-kohyo.nta.go.jp/regno-search/detail?selRegNo=6011105003996"
 created_at: "2026-12-27"
 tags: [evidence]
-evidence_level: "国税庁公表本文（公的資料）。登録番号・名称・所在地・登録年月日・最終更新年月日の確認に限る。convMD取得テキストであり原典そのものではない"
+evidence_level: "国税庁公表本文（公的資料）。登録番号・名称・所在地・登録年月日・最終更新年月日の確認に限る。保存ツールで取得テキストであり原典そのものではない"
 ---
 
-# src_レムリア・ルネッサンス_国税庁インボイス公表_convMD_2026-12-27
+# src_レムリア・ルネッサンス_国税庁インボイス公表_保存ツール_2026-12-27
 
 - 原典URL: https://www.invoice-kohyo.nta.go.jp/regno-search/detail?selRegNo=6011105003996
 - 取得日: 2026-12-27
-- 取得経路: convMD（~/workspace/convMD、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli、--output-dir /tmp/groupC_conv 経由で本ファイルへ保存）
-- エビデンス水準: 国税庁公表本文（公的資料）。登録番号・名称・所在地・登録年月日・最終更新年月日の確認に限る。convMD取得テキストであり原典そのものではない。
-- 画像リンクはconvMD出力の相対パス（images/）のままで、本資料フォルダへ画像は保存していない。
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli、--output-dir /tmp/groupC_conv 経由で本ファイルへ保存）
+- エビデンス水準: 国税庁公表本文（公的資料）。登録番号・名称・所在地・登録年月日・最終更新年月日の確認に限る。保存ツールで取得テキストであり原典そのものではない。
+- 画像リンクは保存ツール出力の相対パス（images/）のままで、本資料フォルダへ画像は保存していない。
 
 このサイトでは、適格請求書発行事業者登録を行っている事業者の情報を公表しています。
 

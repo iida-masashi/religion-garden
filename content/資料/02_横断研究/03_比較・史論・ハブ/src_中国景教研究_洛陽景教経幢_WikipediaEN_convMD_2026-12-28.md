@@ -10,9 +10,9 @@ tags:
 > [!info] エビデンス情報
 > - 原典URL: https://en.wikipedia.org/wiki/Nestorian_pillar_of_Luoyang
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Wikipedia抽出）
+> - 取得経路: 保存ツール（Wikipedia抽出）
 > - 水準: 百科事典二次資料。経幢の年代・発見の確認用
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 Tang Chinese stele erected in 781
 

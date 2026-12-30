@@ -1,8 +1,8 @@
-# src_ユダヤ教の変遷_Britannica実践と制度_convMD_2026-12-27
+# src_ユダヤ教の変遷_Britannica実践と制度_保存ツール_2026-12-27
 
 - 原典URL: https://www.britannica.com/topic/Judaism/Basic-practices-and-institutions
 - 取得日: 2026-12-27
-- 取得経路: convMD Parallelフォールバック経由（convMD取得テキストであり原典そのものではない）
+- 取得経路: 保存ツール Web取得サービスフォールバック経由（保存ツールで取得テキストであり原典そのものではない）
 - エビデンス水準: 二次資料（百科事典）本文
 
 ---
@@ -19,7 +19,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/Judaism/Basic-practices-and-institutions
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/Judaism/Basic-practices-and-institutions
 
 [Judaism](https://www.britannica.com/topic/Judaism)
 

@@ -8,12 +8,12 @@ tags:
   - "parallel"
 published_at: "2025-12-23"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: convMD取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 convMD。原典URLはfrontmatterのsource欄。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/06_中国系・呼喊派系/真イエス教会|真イエス教会]]
+> エビデンス水準: 保存ツールで取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 保存ツール。原典URLは冒頭記録の原典URL欄。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/06_中国系・呼喊派系/真イエス教会|真イエス教会]]
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://us.tjc.org/blog/2025/12/23/report-on-the-establishment-of-the-japan-general-assembly/
+> Web取得サービス経由（原典ではない）。原典URL: https://us.tjc.org/blog/2025/12/23/report-on-the-establishment-of-the-japan-general-assembly/
 
 Manage Cookie Consent
 

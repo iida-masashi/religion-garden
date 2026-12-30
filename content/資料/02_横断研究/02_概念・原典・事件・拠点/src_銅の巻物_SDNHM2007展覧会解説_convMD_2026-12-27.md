@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
-> エビデンス記録: 原典URL https://archive.sdnhm.org/scrolls/description_3.html ／ 取得日 2026-12-27 ／ 取得経路 convMD（抽出テキストであり原典そのものではない）／ 画像参照は除去した。
+> エビデンス記録: 原典URL https://archive.sdnhm.org/scrolls/description_3.html ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（抽出テキストであり原典そのものではない）／ 画像参照は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://archive.sdnhm.org/scrolls/description_3.html
+> Web取得サービス経由（原典ではない）。原典URL: https://archive.sdnhm.org/scrolls/description_3.html
 
 | |[San Diego Natural History Museum--Your Nature Connection](https://archive.sdnhm.org/index.html) [Dead Sea Scrolls exhibition](https://archive.sdnhm.org/scrolls/index.html)
 

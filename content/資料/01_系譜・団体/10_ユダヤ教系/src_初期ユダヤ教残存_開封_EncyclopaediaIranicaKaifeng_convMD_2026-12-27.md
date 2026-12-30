@@ -2,9 +2,9 @@
 
 - 原典URL: https://www.iranicaonline.org/articles/kaifeng/
 - 取得日: 2026-12-27
-- 取得経路: convMD（取得失敗時はconvMD内部Parallel web_fetchフォールバックの場合あり。ログ未個別記録）
+- 取得経路: 保存ツール（取得失敗時は保存ツール内部Web取得サービスフォールバックの場合あり。ログ未個別記録）
 - 水準: 学術百科（Leslie執筆）
-- 注意: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+- 注意: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 
@@ -20,7 +20,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.iranicaonline.org/articles/kaifeng/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.iranicaonline.org/articles/kaifeng/
 
 Search Iranica...
 

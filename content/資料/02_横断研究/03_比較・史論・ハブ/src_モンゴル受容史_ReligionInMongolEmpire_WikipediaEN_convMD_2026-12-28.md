@@ -10,9 +10,9 @@ tags:
 > [!info] エビデンス情報
 > - 原典URL: https://en.wikipedia.org/wiki/Religion_in_the_Mongol_Empire
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 百科事典二次資料。免税勅令文言の引用を含むが原典照合は未実施
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 （画像省略）(https://en.wikipedia.org/wiki/File:GhazanConversionToIslam.JPG)
 

@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://tealtld.ds.lib.uw.edu/items/show/6／取得日 2026-12-28／取得経路 convMD／水準 ワシントン大学TEAL展示目録本文のconvMD取得テキスト。二次目録。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://tealtld.ds.lib.uw.edu/items/show/6／取得日 2026-12-28／取得経路 保存ツール／水準 ワシントン大学TEAL展示目録本文の保存ツールで取得テキスト。二次目録。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Page of Hebrew Prayer"

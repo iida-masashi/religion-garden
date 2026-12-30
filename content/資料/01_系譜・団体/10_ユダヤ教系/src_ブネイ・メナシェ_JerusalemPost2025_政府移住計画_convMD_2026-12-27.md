@@ -9,7 +9,7 @@ author: "ALEX WINSTON"
 published_at: "2025-11-23"
 ---
 
-> 取得記録：原典URL https://www.jpost.com/onlybody/article/874914／取得日 2026-12-27／取得経路 convMD／水準 報道記事原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.jpost.com/onlybody/article/874914／取得日 2026-12-27／取得経路 保存ツール／水準 報道記事原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 Israel's government approved a plan on Sunday to bring the majority of the remaining members of the [Bnei Menashe](https://www.jpost.com/tags/indian-jews) community from [India to Israel](https://www.jpost.com/opinion/article-849051) over the next five years.
 

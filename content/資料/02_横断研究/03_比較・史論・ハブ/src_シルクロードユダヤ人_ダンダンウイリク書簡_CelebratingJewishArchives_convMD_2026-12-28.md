@@ -8,7 +8,7 @@ tags:
 published_at: "2026-01-06"
 ---
 
-> 取得記録：原典URL https://celebratingjewisharchives.org/treasures/8th-century-judaeo-persian-letter-from-kaifeng-henan-province-china/／取得日 2026-12-28／取得経路 convMD／水準 British Library所蔵文書の機関解説（Ursula Sims-Williams稿の翻案と明記）。題名のKaifengは出土地ではない点に注意のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://celebratingjewisharchives.org/treasures/8th-century-judaeo-persian-letter-from-kaifeng-henan-province-china/／取得日 2026-12-28／取得経路 保存ツール／水準 British Library所蔵文書の機関解説（Ursula Sims-Williams稿の翻案と明記）。題名のKaifengは出土地ではない点に注意の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 This document fragment, from the [British Library](https://celebratingjewisharchives.org/archives_locations/the-british-librarys-hebrew-collection/), and part of the [International Dunhuang Project](http://idp.bl.uk/), is one of the oldest items of Jewish history in Britain. It was discovered by Sir Aurel Stein at Dandan-Uiliq in 1901. A group of his workmen were indulging in some independent ‘treasure-seeking’ after the completion of formal excavations at Dandan-Uiliq, the site of a former Buddhist monastery and Imperial garrison located to the northeast of Khotan between the Khotan and Keriya rivers in what is now the autonomous region of Xinjiang in China. While searching the debris left in the sand outside the broken east wall of an ancient dwelling-house, they came across a document which Stein described:
 

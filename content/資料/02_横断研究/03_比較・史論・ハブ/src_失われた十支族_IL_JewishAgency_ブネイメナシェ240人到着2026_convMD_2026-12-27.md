@@ -2,14 +2,14 @@
 evidence_for: 失われた十支族（イスラエル側の調査・制度）
 original_url: "https://www.jewishagency.org/240-bnei-menashe-arrive-in-israel/"
 retrieved: "2026-12-27"
-route: "convMD（一般Web抽出）"
+route: "保存ツール（一般Web抽出）"
 level: "実施主体（ユダヤ機関）の公式発表原文の取得テキスト"
 ---
 
 > [!note] エビデンス水準
 > 原典URL: https://www.jewishagency.org/240-bnei-menashe-arrive-in-israel/
-> 取得日: 2026-12-27／取得経路: convMD（一般Web抽出）／水準: 実施主体（ユダヤ機関）の公式発表原文の取得テキスト。
-> 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール（一般Web抽出）／水準: 実施主体（ユダヤ機関）の公式発表原文の取得テキスト。
+> 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "240 Bnei Menashe Indian Jews Arrive in Israel"

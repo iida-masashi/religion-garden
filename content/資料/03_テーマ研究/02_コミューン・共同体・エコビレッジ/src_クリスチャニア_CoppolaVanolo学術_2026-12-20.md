@@ -8,7 +8,7 @@ tags:
 quality_score: 100
 ---
 
-> エビデンス水準: 学術論文著者稿PDFの経由取得テキスト（convMD／markitdown、原典ではない）。原典URL: https://iris.unito.it/bitstream/2318/144482/8/Normalizing_autonomous_spaces_ongoing_tr.pdf ／ 取得日: 2026-12-20 ／ 取得経路: convMD。経由テキストは原典そのものではない。画像は保存対象外として除去した。
+> エビデンス水準: 学術論文著者稿PDFの経由取得テキスト（保存ツール／markitdown、原典ではない）。原典URL: https://iris.unito.it/bitstream/2318/144482/8/Normalizing_autonomous_spaces_ongoing_tr.pdf ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール。経由テキストは原典そのものではない。画像は保存対象外として除去した。
 
 AperTO-Archivio Istituzionale Open Access dell'Università di Torino
 

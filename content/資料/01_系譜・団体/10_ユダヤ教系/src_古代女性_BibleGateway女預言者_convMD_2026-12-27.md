@@ -10,9 +10,9 @@ published_at: "1995-01-01"
 > [!note] エビデンス情報
 > - 原典URL: https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Prophetess
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 二次資料（聖書辞典項目）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 **PROPHETESS** (נְבִיאָה, H5567; προφῆτις, G4739). A female prophet, possibly also the wife of a prophet.

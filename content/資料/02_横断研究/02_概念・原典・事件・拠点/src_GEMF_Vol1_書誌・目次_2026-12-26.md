@@ -15,7 +15,7 @@ evidence_level: "書誌・目次・序文の要約と短い抜粋（全文転載
 | 原典URL（提示URL） | https://escholarship.org/content/qt9650x69r/qt9650x69r_noSplash_1d4b1e8b7736fb4eceb82f67d9b0721a.pdf?t=ran6o1 |
 | パーマリンク | https://escholarship.org/uc/item/9650x69r |
 | 取得日 | 2026-12-26 |
-| 取得経路 | 提示URLは直接取得でHTTP 202/403となったため、同一アイテムのPDF（`https://escholarship.org/content/qt9650x69r/qt9650x69r.pdf`）をダウンロード（6,428,160バイト、560ページ）。convMDでローカルPDFをMarkdown化した。あわせてconvMDのParallel web_fetchフォールバック版も生成されたが、そちらは原典ではなく経由テキストである |
+| 取得経路 | 提示URLは直接取得でHTTP 202/403となったため、同一アイテムのPDF（`https://escholarship.org/content/qt9650x69r/qt9650x69r.pdf`）をダウンロード（6,428,160バイト、560ページ）。保存ツールでローカルPDFをMarkdown化した。あわせて保存ツールのWeb取得サービスフォールバック版も生成されたが、そちらは原典ではなく経由テキストである |
 | 全文の扱い | 著作権への配慮として、校訂・英訳の全文転載と日本語訳全文はこの公開対象フォルダへ入れない。全文MDと日本語訳MDはワークスペース `~/workspace/escholarship-qt9650x69r/` にローカル保持する |
 | エビデンス水準 | 本ファイルは書誌情報・目次・序文の要約と短い抜粋である。主張の照合範囲はこの範囲に限る |
 

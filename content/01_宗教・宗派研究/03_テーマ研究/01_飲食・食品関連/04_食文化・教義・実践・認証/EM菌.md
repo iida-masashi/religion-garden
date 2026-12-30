@@ -69,7 +69,7 @@ color: "#D81B60"
 | みろく菜園 | 世界救世教系派生団体ミロクコミュニティ救世神教の農園ネットワークが、EM技術活用事例としてEMグループ公式に掲載される | 公式事例（[[src_miroku_saien_emro_case]]） |
 | 比嘉の宗教的言説 | 「EMは神様だと考えること」を効果を極める条件とし、感謝や祈りが微生物の活動を活発にするという言説が紹介される | Wikipedia経由の二次要約。原典本文は未取得 |
 
-EM菌自体は宗教団体ではない。ただし、自然農法という宗教的実践の「科学性」の裏付けとして機能し、教団系組織・農園・食品流通を通じて広がった点が、本Vaultで扱う理由である。世界救世教系の全派が採用しているわけではなく、採用と不採用が分かれる。
+EM菌自体は宗教団体ではない。ただし、自然農法という宗教的実践の「科学性」の裏付けとして機能し、教団系組織・農園・食品流通を通じて広がった点が、本サイトで扱う理由である。世界救世教系の全派が採用しているわけではなく、採用と不採用が分かれる。
 
 ## 5. 効果主張と学術的評価
 
@@ -126,13 +126,13 @@ EM菌自体は宗教団体ではない。ただし、自然農法という宗教
 
 | エビデンス | 水準 | 原典URL | 取得日・経路 |
 |---|---|---|---|
-| [[src_EM菌_EM研究機構公式会社案内_2026-12-27]] | 公式サイト本文 | http://www.emro.co.jp/emro/ | 2026-12-27・convMD |
+| [[src_EM菌_EM研究機構公式会社案内_2026-12-27]] | 公式サイト本文 | http://www.emro.co.jp/emro/ | 2026-12-27・保存ツール |
 | [[src_em_wellness_em]] | 公式系施設案内 | https://kurashinohakko.jp/em/ | 既存保存 |
-| [[src_EM菌_Mayer2010_温帯圃場試験要旨_2026-12-27]] | 学術論文の書誌・要旨 | https://orgprints.org/id/eprint/17863/ | 2026-12-27・convMD |
-| [[src_EM菌_OlleWilliams2013_野菜生産レビュー_2026-12-27]] | 学術レビュー本文のParallel経由テキスト | https://www.researchgate.net/publication/287632206_Effective_microorganisms_and_their_influence_on_vegetable_production_-_A_review | 2026-12-27・convMD（403のためParallel代替） |
-| [[src_EM菌_片瀬久美子_第三文明2014_2026-12-27]] | 批判側論考の転載本文 | https://www.d3b.jp/society/2956 | 2026-12-27・convMD |
-| [[src_EM菌_丸川珠代国会答弁2016_転載_2026-12-27]] | 国会発言の第三者転載 | https://seiji-db.jp/members/sangiin/marukawa-tamayo/statements/?pos=%E5%86%85%E9%96%A3%E5%BA%9C%E7%89%B9%E5%91%BD%E6%8B%85%E5%BD%93%E5%A4%A7%E8%87%A3%EF%BC%88%E5%8E%9F%E5%AD%90%E5%8A%9B%E9%98%B2%E7%81%BD%EF%BC%89&page=29 | 2026-12-27・convMD |
-| [[src_EM菌_左巻健男_EMXGOLD裁判_2026-12-27]] | 当事者・批判側論考本文 | https://samakita.hatenablog.com/entry/2023/10/01/134409 | 2026-12-27・convMD |
+| [[src_EM菌_Mayer2010_温帯圃場試験要旨_2026-12-27]] | 学術論文の書誌・要旨 | https://orgprints.org/id/eprint/17863/ | 2026-12-27・保存ツール |
+| [[src_EM菌_OlleWilliams2013_野菜生産レビュー_2026-12-27]] | 学術レビュー本文のWeb取得サービス経由テキスト | https://www.researchgate.net/publication/287632206_Effective_microorganisms_and_their_influence_on_vegetable_production_-_A_review | 2026-12-27・保存ツール（403のためWeb取得サービス代替） |
+| [[src_EM菌_片瀬久美子_第三文明2014_2026-12-27]] | 批判側論考の転載本文 | https://www.d3b.jp/society/2956 | 2026-12-27・保存ツール |
+| [[src_EM菌_丸川珠代国会答弁2016_転載_2026-12-27]] | 国会発言の第三者転載 | https://seiji-db.jp/members/sangiin/marukawa-tamayo/statements/?pos=%E5%86%85%E9%96%A3%E5%BA%9C%E7%89%B9%E5%91%BD%E6%8B%85%E5%BD%93%E5%A4%A7%E8%87%A3%EF%BC%88%E5%8E%9F%E5%AD%90%E5%8A%9B%E9%98%B2%E7%81%BD%EF%BC%89&page=29 | 2026-12-27・保存ツール |
+| [[src_EM菌_左巻健男_EMXGOLD裁判_2026-12-27]] | 当事者・批判側論考本文 | https://samakita.hatenablog.com/entry/2023/10/01/134409 | 2026-12-27・保存ツール |
 | [[src_EM菌_吉野航一2009_書誌_2026-12-27]] | 書誌スタブ（検索抜粋） | https://doi.org/10.20594/religionandsociety.15.0_91 | 2026-12-27・Web検索抜粋 |
 | [[src_EM菌_Wikipedia]] | 二次資料（百科事典） | https://ja.wikipedia.org/wiki/EM菌 | 既存保存 |
 | [[src_EM菌_EMRO公式沿革・CiNii]] | 要約・所在調査 | 未記録 | 既存保存 |
@@ -140,7 +140,7 @@ EM菌自体は宗教団体ではない。ただし、自然農法という宗教
 | [[src_em_marche_top]] | 公式通販サイト | 既存エビデンス参照 | 既存保存 |
 | [[src_miroku_saien_emro_case]] | EMグループ公式事例紹介 | 既存エビデンス参照 | 既存保存 |
 
-convMD変換テキストとParallel経由テキストは原典そのものではない。
+変換テキストとWeb取得サービス経由テキストは原典そのものではない。
 
 ## 10. 未確認事項
 

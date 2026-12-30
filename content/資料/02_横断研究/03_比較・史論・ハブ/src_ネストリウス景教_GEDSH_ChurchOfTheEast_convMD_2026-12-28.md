@@ -11,9 +11,9 @@ published_at: "1999-02-22"
 > [!info] エビデンス情報
 > - 原典URL: https://gedsh.bethmardutho.org/Church-of-the-East.html
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallelフォールバック使用分はfrontmatter extraction参照）
+> - 取得経路: 保存ツール（Web取得サービスフォールバック使用分は冒頭記録 extraction参照）
 > - 水準: 学術辞典項目原文HTML（Gorgias Encyclopedic Dictionary of the Syriac Heritage、Brock & Coakley）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。画像埋め込みは省略した。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。画像埋め込みは省略した。
 
 
 The Church of the East traces its history to the earliest planting of

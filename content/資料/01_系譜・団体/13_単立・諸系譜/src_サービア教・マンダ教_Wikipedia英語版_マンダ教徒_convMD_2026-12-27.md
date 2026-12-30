@@ -10,9 +10,9 @@ tags:
 > [!note] エビデンス記録
 > - 原典URL: https://en.wikipedia.org/wiki/Mandeans
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: 二次資料（Wikipedia英語版）のconvMD抽出テキスト（原典そのものではない）
-> - convMD取得テキストであり原典そのものではない。
+> - 取得経路: 保存ツール
+> - エビデンス水準: 二次資料（Wikipedia英語版）の保存ツールで抽出テキスト（原典そのものではない）
+> - 保存ツールで取得テキストであり原典そのものではない。
 
 
 Middle Eastern ethnoreligious group

@@ -6,13 +6,13 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: convMD取得テキスト（2026-12-27取得。原典そのものではない。原典URLはfrontmatterのsource欄）。画像参照は除去した。
+> エビデンス水準: 保存ツールで取得テキスト（2026-12-27取得。原典そのものではない。原典URLは冒頭記録の原典URL欄）。画像参照は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: http://www.mastermason.com/hempstead749/JapanMas.htm
+> Web取得サービス経由（原典ではない）。原典URL: http://www.mastermason.com/hempstead749/JapanMas.htm
 
 |**[Email this page](mailto:?subject=Look%20at%20thefollowing%20link)** |[](http://www.freetranslation.com/) [Traduzca esta página al español](http://fets3.freetranslation.com/?Sequence=core&Language=English%2FSpanish&Url=http://mastermason.com/hempstead749/lodge.htm) [Traduire Cette Page A Français](http://fets3.freetranslation.com/?Sequence=core&Language=English%2FFrench&Url=http://mastermason.com/hempstead749/lodge.htm) [Übersetzen Sie Diese Seite Zu Deutsch](http://fets3.freetranslation.com/?Sequence=core&Language=English%2FGerman&Url=http://mastermason.com/hempstead749/lodge.htm) **Print this page** |
 | --- | --- |

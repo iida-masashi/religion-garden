@@ -11,7 +11,7 @@ evidence_flags: "原典URL未記録（未確認）；「公式」はファイル
 
 - 原典URL: https://hatirakukai.wixsite.com/hatirakukai/about-us
 - 取得日: 2026-12-14
-- 取得経路: Parallel web_fetch経由（原典ではない。原典は上記URL）
+- 取得経路: Web取得サービス経由（原典ではない。原典は上記URL）
 
 top of page
 

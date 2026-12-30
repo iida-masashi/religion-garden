@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2026-02-16"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準：団体公式ページ。Parallel web_fetch経由テキストであり原典そのものではない（frontmatterのextraction参照）。ICOJが「non-ethnic, non-sectarian」と自己記述する箇所を含む。取得日：2026-12-27。取得経路：convMD（原典URLはfrontmatterのsource欄）。画像埋め込み行は保存対象外として除去した。
+> エビデンス水準：団体公式ページ。Web取得サービス経由テキストであり原典そのものではない（冒頭記録のextraction参照）。ICOJが「non-ethnic, non-sectarian」と自己記述する箇所を含む。取得日：2026-12-27。取得経路：保存ツール（原典URLは冒頭記録の原典URL欄）。画像埋め込み行は保存対象外として除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://islaminjapan.org/2062-2/
+> Web取得サービス経由（原典ではない）。原典URL: https://islaminjapan.org/2062-2/
 
 **The Motto:**
 

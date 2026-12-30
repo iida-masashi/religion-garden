@@ -10,7 +10,7 @@ evidence_flags: "原典URL未記録（未確認）"
 # 未解決再調査バッチB 検索記録
 
 - 取得日: 2026-12-14
-- 取得方法: Parallel MCP web_search（下記Q0〜Q5の6検索。Q6でHTTP 429が発生したためParallel系統は使用停止し、browser.searchへ切替）およびbrowser.search。Parallel経由・検索抜粋は原典ではない。原典URLを併記するが、抜粋のみで確認した項目は判定総覧で「部分解決」以下とした。
+- 取得方法: Web取得サービス web_search（下記Q0〜Q5の6検索。Q6でHTTP 429が発生したためWeb取得サービス系統は使用停止し、browser.searchへ切替）およびbrowser.search。Web取得サービス経由・検索抜粋は原典ではない。原典URLを併記するが、抜粋のみで確認した項目は判定総覧で「部分解決」以下とした。
 - browser.openによる原典頁の直接取得は、教派神道連合会・RIRCの3件で取得失敗（ネットワークエラー）のため未了。同一請求の再試行は行っていない。
 
 ## Parallel検索（Q0〜Q5）

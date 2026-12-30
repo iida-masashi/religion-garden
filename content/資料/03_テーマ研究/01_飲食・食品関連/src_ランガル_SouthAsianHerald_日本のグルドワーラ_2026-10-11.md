@@ -9,7 +9,7 @@ author: "Prabhjot Singh"
 published_at: "2026-10-11"
 ---
 
-> エビデンス水準: 報道記事本文（convMD抽出、原典そのものではない）。原典URL・取得日2026-12-27・取得経路convMDはfrontmatterと冒頭行に記録。画像埋め込みはバイナリ未保存のため除去した。境町グルドワーラ訪問に基づく2026年10月11日公開記事。
+> エビデンス水準: 報道記事本文（保存ツールで抽出、原典そのものではない）。原典URL・取得日2026-12-27・取得経路保存ツールは冒頭記録と冒頭行に記録。画像埋め込みはバイナリ未保存のため除去した。境町グルドワーラ訪問に基づく2026年10月11日公開記事。
 > 原典URL: https://southasianherald.com/japans-gurdwaras-bring-indian-diaspora-together-through-faith-and-service/
 
 Japan’s gurdwaras serve as places of worship and community gathering for members of the Indian diaspora, welcoming people across religious backgrounds through prayer, fellowship, and langar, the traditional Sikh community kitchen.

@@ -7,18 +7,18 @@ tags:
   - "parallel"
 published_at: "1998-09-23"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!info] エビデンス情報
 > - 原典URL: https://www.britannica.com/topic/patristic-literature/The-post-Nicene-period
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
-> - 水準: 百科事典項目（Britannica、Parallel経由）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 取得経路: 保存ツール
+> - 水準: 百科事典項目（Britannica、Web取得サービス経由）
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/patristic-literature/The-post-Nicene-period
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/patristic-literature/The-post-Nicene-period
 
 [Patristic literature](https://www.britannica.com/topic/patristic-literature)
 

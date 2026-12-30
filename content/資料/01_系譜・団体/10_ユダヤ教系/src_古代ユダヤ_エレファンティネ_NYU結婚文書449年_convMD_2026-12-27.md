@@ -11,9 +11,9 @@ published_at: "2014-10-03"
 > [!note] エビデンス情報
 > - 原典URL: https://isaw.nyu.edu/exhibitions/wgre/highlights/marriage-document-from-ananiah-to-meshullam-aramaic
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: 大学（NYU ISAW）展示解説のconvMD取得テキスト。結婚文書の日付449年・Brooklyn Museum 47.218.89
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール
+> - エビデンス水準: 大学（NYU ISAW）展示解説の保存ツールで取得テキスト。結婚文書の日付449年・Brooklyn Museum 47.218.89
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # Marriage Document from Ananiah to Meshullam (Aramaic)

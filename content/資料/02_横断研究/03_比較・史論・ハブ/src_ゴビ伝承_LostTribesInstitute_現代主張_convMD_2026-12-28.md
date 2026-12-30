@@ -12,9 +12,9 @@ published_at: "2026-10-20"
 > [!info] エビデンス情報
 > - 原典URL: https://losttribesinstitute.com/essays/2026-10-20-oral-histories-intersecting
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallel web_fetch経由の場合は本文frontmatterのextraction欄参照）
+> - 取得経路: 保存ツール（Web取得サービス経由の場合は本文冒頭記録のextraction欄参照）
 > - 水準: 現代の主張側一次資料（Lost Tribes Institute、2023年シンポジウム原稿）。学術的評価ではない。Taklamakan=Sambatyon説等
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 # Oral Histories Intersecting to Build a Picture of Ancient Israelites throughout Asia

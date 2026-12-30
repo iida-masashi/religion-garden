@@ -8,7 +8,7 @@ tags:
 quality_score: 100
 ---
 
-> 取得記録：原典URL https://gilah.com/wp-content/uploads/2017/07/Mind-to-Meme_Gilah-Yelin-Hirsch_2004.pdf／取得日 2026-12-27／取得経路 convMD／水準 会議発表PDF（主張側・非査読として分離）convMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://gilah.com/wp-content/uploads/2017/07/Mind-to-Meme_Gilah-Yelin-Hirsch_2004.pdf／取得日 2026-12-27／取得経路 保存ツール／水準 会議発表PDF（主張側・非査読として分離）保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 # Mind to Meme: Uncovering the Origins of Shared Consciousness
 

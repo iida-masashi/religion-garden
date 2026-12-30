@@ -7,17 +7,17 @@ tags:
   - "parallel"
 published_at: "2024-03-11"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!info] エビデンス情報
 > - 原典URL: https://ccsnet.cc/6669.html
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallel web_fetch経由、原典ではない）
+> - 取得経路: 保存ツール（Web取得サービス経由、原典ではない）
 > - 水準: 研究史述評のウェブ転載全文（抽出）。原誌情報は本文注記で確認
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://ccsnet.cc/6669.html
+> Web取得サービス経由（原典ではない）。原典URL: https://ccsnet.cc/6669.html
 
 站内
 

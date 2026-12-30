@@ -11,9 +11,9 @@ published_at: "2024-11-01"
 > [!info] エビデンス情報
 > 原典URL: https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/htmlsheet/bunka29.html
 > 取得日: 2026-12-27
-> 取得経路: convMD
+> 取得経路: 保存ツール
 > 水準: 自治体公式解説（タペストリーの年代・題材の事実確認用）
-> 留保: 主張側論拠ではなく、素材の年代確認用。 convMD取得テキストは原典そのものではない。主張側の解釈であり事実として扱わない。
+> 留保: 主張側論拠ではなく、素材の年代確認用。 保存ツールで取得テキストは原典そのものではない。主張側の解釈であり事実として扱わない。
 
 
 | ![](images/listn_b4b701bf.gif) 知る ![上へ](images/topn_b31dda90.gif) ![](images/listn_b4b701bf.gif) 歩く・見る ![上へ](images/topn_b31dda90.gif) (c) 2003-2008 京都市 | 

@@ -11,9 +11,9 @@ published_at: "2026-01-12"
 > [!info] エビデンス情報
 > - 原典URL: https://jewishvirtuallibrary.org/ten-lost-tribes
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallel web_fetch経由の場合は本文frontmatterのextraction欄参照）
+> - 取得経路: 保存ツール（Web取得サービス経由の場合は本文冒頭記録のextraction欄参照）
 > - 水準: Encyclopaedia Judaica由来の二次要約（Jewish Virtual Library転載）。Sambatyon・Eldad・Benjamin記述
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 **TEN LOST TRIBES**, legend concerning the fate of the ten tribes constituting the northern Kingdom of Israel. The Kingdom of Israel, consisting of the ten tribes (the twelve tribes excluding Judah and Benjamin who constituted the southern Kingdom of Judah), which fell in 722 B.C.E. and its inhabitants were exiled to “Halah and Habor by the river Gozan, and in the cities of the Medes” (II Kings 17:6 and 18:11; for details and conjectures as to their ultimate fate, see Assyrian Exile), but in general it can be said that they disappeared from the stage of history. However, the parallel passage in I Chronicles 5:26 to the effect that the ten tribes were there “unto this day” and the prophecies of Isaiah (11:11), Jeremiah (31:8), and above all of Ezekiel (37: 19–24) kept alive the belief that they had maintained a separate existence and that the time would come when they would be rejoined with their brethren, the descendants of the Exile of Judah to Babylon. Their place in history, however, is substituted by legend, and the legend of the Ten Lost Tribes is one of the most fascinating and persistent in Judaism and beyond it.

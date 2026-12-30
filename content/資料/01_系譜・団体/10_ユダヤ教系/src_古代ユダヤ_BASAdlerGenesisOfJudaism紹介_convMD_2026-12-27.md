@@ -7,18 +7,18 @@ tags:
   - "parallel"
 published_at: "2026-05-12"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://www.biblicalarchaeology.org/daily/biblical-topics/origins-of-judaism/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 著者要約記事の出版社紹介頁（公開範囲）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.biblicalarchaeology.org/daily/biblical-topics/origins-of-judaism/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.biblicalarchaeology.org/daily/biblical-topics/origins-of-judaism/
 
 SEARCH
 

@@ -7,8 +7,8 @@ tags:
   - "general"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／原典URL: https://digitalwallet.global/news/digital-wallet-indonesia-team-joins-inauguration-of-japans-first-pesantren-and-nu-at-taqwa-mosque
-> convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール／原典URL: https://digitalwallet.global/news/digital-wallet-indonesia-team-joins-inauguration-of-japans-first-pesantren-and-nu-at-taqwa-mosque
+> 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 [Contact Us](../contact)
 

@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論・海外研究"
 原典URL: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/japan"
 取得日: "2026-12-27"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "事典項目（Encyclopaedia Judaica第2版『Japan』の転載ページ。該当節の抜粋のみ保存し、項目全文は保存していない）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/japan
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 事典項目（Encyclopaedia Judaica第2版『Japan』の転載ページ。該当節の抜粋のみ保存し、項目全文は保存していない）
 
 ---

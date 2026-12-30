@@ -10,7 +10,7 @@ quality_flags:
   - "表の崩れの疑い（27 箇所）"
 ---
 
-> 取得記録：原典URL https://jzus.zju.edu.cn/opentxt.php?doi=10.1631/jzus.B2400576／取得日 2026-12-27／取得経路 convMD／水準 査読付き学術論文PDFのconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://jzus.zju.edu.cn/opentxt.php?doi=10.1631/jzus.B2400576／取得日 2026-12-27／取得経路 保存ツール／水準 査読付き学術論文PDFの保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 *Journal of Zhejiang University-SCIENCE B 2026 27(4):402-415* www.jzus.zju.edu.cn; www.springer.com/journal/11585 E-mail: jzus_b@zju.edu.cn
 

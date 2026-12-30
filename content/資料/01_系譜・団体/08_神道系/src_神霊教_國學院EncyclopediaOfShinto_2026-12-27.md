@@ -7,7 +7,7 @@ tags:
   - "general"
 ---
 
-> 取得記録（2026-12-27）：國學院大學デジタルミュージアム Encyclopedia of Shinto「Shinreikyō」（convMD取得、2026-12-27 JST）。エビデンス水準：学術事典項目の原文取得（英語）。
+> 取得記録（2026-12-27）：國學院大學デジタルミュージアム Encyclopedia of Shinto「Shinreikyō」（保存ツールで取得、2026-12-27 JST）。エビデンス水準：学術事典項目の原文取得（英語）。
 
 
  

@@ -2,7 +2,7 @@
 
 - 原典URL: https://www.ucg.org/learn/bible-study-tools/bible-study-aids/united-states-and-britain-bible-prophecy
 - 取得日: 2026-12-27
-- 取得経路: convMD（公式サイト直接取得、HTTP 200）
+- 取得経路: 保存ツール（公式サイト直接取得、HTTP 200）
 - 水準: 宗教団体公式（団体主張水準）
 - 注意: United Church of God公式の小冊子案内。英国・米国をアブラハムの約束の継承者とする団体主張の現行掲載を確認できる。
 - 区別: 本ファイルは販売者／団体の主張の保存であり、主張内容の真偽の証明ではない。学術的評価は本文ノート側の既存結論（支族単位同定は原理的に不可、英国・イスラエル主義は学術的に支持なし）と分けて扱う。

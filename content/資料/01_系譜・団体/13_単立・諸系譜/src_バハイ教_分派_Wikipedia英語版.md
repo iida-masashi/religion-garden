@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> エビデンス水準: 二次資料（英語版Wikipedia）のconvMD抽出。版未記録。取得日: 2026-12-20。取得経路: convMD（Parallelフォールバックの場合は本文frontmatter参照）。原典URLはfrontmatterのsource参照。
+> エビデンス水準: 二次資料（英語版Wikipedia）の保存ツールで抽出。版未記録。取得日: 2026-12-20。取得経路: 保存ツール（Web取得サービスフォールバックの場合は本文冒頭記録参照）。原典URLは冒頭記録の原典URL参照。
 
 
 

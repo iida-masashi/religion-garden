@@ -10,9 +10,9 @@ published_at: "2010-02-01"
 > [!info] エビデンス情報
 > - 原典URL: https://wtwwhc.domainkunden.de/inhalt_english/projekt_2.htm
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 発掘プロジェクト報告HTML（Society for the Exploration of EurAsia）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 |  |  |  |  | 

@@ -10,7 +10,7 @@ quality_flags:
   - "表の崩れの疑い（3 箇所）"
 ---
 
-> 取得記録：原典URL https://www.research.unipd.it/bitstream/11577/3552838/1/2024_Squitieri_Assyrian%20conquest%20and%20ruralization.pdf／取得日 2026-12-27／取得経路 convMD（Parallelフォールバック経由のものはfrontmatterに明記）／水準 査読付き論文原文（Levant 2024）のconvMD取得テキスト。Magiddu・Samerina属州の集落変容。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://www.research.unipd.it/bitstream/11577/3552838/1/2024_Squitieri_Assyrian%20conquest%20and%20ruralization.pdf／取得日 2026-12-27／取得経路 保存ツール（Web取得サービスフォールバック経由のものは冒頭記録に明記）／水準 査読付き論文原文（Levant 2024）の保存ツールで取得テキスト。Magiddu・Samerina属州の集落変容。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 ### Levant

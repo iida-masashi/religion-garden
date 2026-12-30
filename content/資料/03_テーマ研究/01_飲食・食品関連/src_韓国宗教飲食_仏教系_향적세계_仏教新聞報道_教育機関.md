@@ -19,8 +19,8 @@ paid_service_used: false
 ---
 
 > [!note] エビデンス来歴（2026-12-29調査）
-> - 取得日: 2026-12-29（convMD frontmatterのcreated_atはUTC表示）
-> - 取得経路: convMD（uv run python -m convmd.cli、direct抽出）。原典URLはfrontmatter `source` を参照。画像は保存対象外のため画像リンクを除去した。
+> - 取得日: 2026-12-29（保存ツール 冒頭記録のcreated_atはUTC表示）
+> - 取得経路: 保存ツール（uv run python -m convmd.cli、direct抽出）。原典URLは冒頭記録 `source` を参照。画像は保存対象外のため画像リンクを除去した。
 > - エビデンス水準: 報道（仏教新聞2025-01-10）
 > - 要訳（該当箇所のみ、韓国語原文は本文保持）: 「한국불교문화사업단이 운영하는 사찰음식교육관 ‘향적세계’」＝韓国仏教文化事業団が運営する寺院料理教育館。飲食店ではなく教育機関として除外判定の典拠。
 

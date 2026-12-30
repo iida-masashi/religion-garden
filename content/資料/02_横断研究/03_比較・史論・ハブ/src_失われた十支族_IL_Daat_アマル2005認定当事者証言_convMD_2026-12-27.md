@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
-> 取得記録：原典URL https://www.daat.ac.il/he-il/history/yehudi-olami/bney-menashe3.htm／取得日 2026-12-27／取得経路 convMD／Daat（宗教教育機関サイト）掲載のエリヤフ・ビルンボイム師記事のconvMD取得テキスト。水準：当事者（2006年インド改宗法廷の裁判官）の回想・主張側資料であり、シュロモ・アマル2005年判定文書そのものではない。判定文書原文は未取得。画像参照行は除去した。
+> 取得記録：原典URL https://www.daat.ac.il/he-il/history/yehudi-olami/bney-menashe3.htm／取得日 2026-12-27／取得経路 保存ツール／Daat（宗教教育機関サイト）掲載のエリヤフ・ビルンボイム師記事の保存ツールで取得テキスト。水準：当事者（2006年インド改宗法廷の裁判官）の回想・主張側資料であり、シュロモ・アマル2005年判定文書そのものではない。判定文書原文は未取得。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.daat.ac.il/he-il/history/yehudi-olami/bney-menashe3.htm
+> Web取得サービス経由（原典ではない）。原典URL: https://www.daat.ac.il/he-il/history/yehudi-olami/bney-menashe3.htm
 
 [](https://www.daat.ac.il/) [ביקור בקהילות יהודיות](https://www.daat.ac.il/he-il/history/)
 

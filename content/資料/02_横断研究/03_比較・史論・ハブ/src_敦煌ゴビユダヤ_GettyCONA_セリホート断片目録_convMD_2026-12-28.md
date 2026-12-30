@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700008976／取得日 2026-12-28／取得経路 convMD／水準 Getty CONA目録本文のconvMD取得テキスト（Agnew/Reed/Ball『Cave Temples of Dunhuang』2016に基づく記述を含む）。二次目録であり写本原文ではない。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700008976／取得日 2026-12-28／取得経路 保存ツール／水準 Getty CONA目録本文の保存ツールで取得テキスト（Agnew/Reed/Ball『Cave Temples of Dunhuang』2016に基づく記述を含む）。二次目録であり写本原文ではない。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "CONA Full Record"

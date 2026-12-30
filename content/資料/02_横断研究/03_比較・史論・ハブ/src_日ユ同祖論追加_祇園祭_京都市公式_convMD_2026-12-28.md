@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://ja.kyoto.travel/event/major/gion/understand.php
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）
+> - 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）
 > - 水準: 自治体公式解説本文
-> - 注意: convMD抽出テキストは原典そのものではない。画像は保存対象外として除去した。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。画像は保存対象外として除去した。
 
 ---
 title: "祇園祭「山鉾一覧・用語解説」｜【京都市公式】京都観光Navi"

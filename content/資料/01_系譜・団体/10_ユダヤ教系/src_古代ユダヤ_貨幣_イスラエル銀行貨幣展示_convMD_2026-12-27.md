@@ -1,9 +1,9 @@
 > [!info] エビデンス記録
 > - 原典URL: https://www.boi.org.il/en/bank-of-israel/education-and-visitors-center/the-currency-exhibit-development-of-money/part3
 > - 取得日: 2026-12-27
-> - 取得経路: convMD直接取得（convMD）
-> - 水準: イスラエル銀行（中央銀行）公式展示解説のconvMD取得テキスト
-> - convMD取得テキストであり原典そのものではない。画像参照は除去済み。
+> - 取得経路: 保存ツール直接取得（保存ツール）
+> - 水準: イスラエル銀行（中央銀行）公式展示解説の保存ツールで取得テキスト
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照は除去済み。
 
 ---
 title: "Part 3 – Currency Exhibition"

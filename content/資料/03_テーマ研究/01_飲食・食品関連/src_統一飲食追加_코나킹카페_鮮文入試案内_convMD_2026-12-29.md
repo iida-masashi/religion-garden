@@ -2,10 +2,10 @@
 evidence_header:
   原典URL: "https://ilove.sunmoon.ac.kr/detail.do?board_seq=3950&categoryid=0&menuurl=k8b%2FCUaWlntKYwhT%2Fh%2BKUA%3D%3D&pageNo=1"
   取得日: "2026-12-29"
-  取得経路: "convMD（no_proxy指定、uv run python -m convmd.cli）"
+  取得経路: "保存ツール（no_proxy指定、uv run python -m convmd.cli）"
   エビデンス水準: "原文抽出"
   資料名: "鮮文大学入試処公式案内（本館1階코나킹카페）"
-  注記: "convMD抽出テキストであり原典そのものではない。画像リンクは抽出先相対パスの場合がある"
+  注記: "保存ツールで抽出テキストであり原典そのものではない。画像リンクは抽出先相対パスの場合がある"
 ---
 
 ---

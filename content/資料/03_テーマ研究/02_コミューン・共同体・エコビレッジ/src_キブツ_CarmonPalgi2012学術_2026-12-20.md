@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2017-12-24"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 学術章の経由取得テキスト（convMD経由Parallel web_fetch、原典ではない）。原典URL: https://naomi-carmon.net.technion.ac.il/files/2017/12/Kibbutz-2012.-for-my-site.pdf ／ 取得日: 2026-12-20 ／ 取得経路: convMD。経由テキストは原典そのものではない。画像は保存対象外として除去した。
+> エビデンス水準: 学術章の経由取得テキスト（保存ツール経由Web取得サービス、原典ではない）。原典URL: https://naomi-carmon.net.technion.ac.il/files/2017/12/Kibbutz-2012.-for-my-site.pdf ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール。経由テキストは原典そのものではない。画像は保存対象外として除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://naomi-carmon.net.technion.ac.il/files/2017/12/Kibbutz-2012.-for-my-site.pdf
+> Web取得サービス経由（原典ではない）。原典URL: https://naomi-carmon.net.technion.ac.il/files/2017/12/Kibbutz-2012.-for-my-site.pdf
 
 ### 12/24/2017 1
 

@@ -9,7 +9,7 @@ author: "World Jewish Congress"
 published_at: "2021-02-16"
 ---
 
-> 取得記録：原典URL https://www.worldjewishcongress.org/en/about/communities/GE／取得日 2026-12-27／取得経路 convMD（no_proxy指定）／水準 宗教・共同体団体（WJC）補助。2023年データ約1,500人はグルジア在住ユダヤ人全体の推計で、グルジア・ユダヤ人のみの数ではない。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.worldjewishcongress.org/en/about/communities/GE／取得日 2026-12-27／取得経路 保存ツール（no_proxy指定）／水準 宗教・共同体団体（WJC）補助。2023年データ約1,500人はグルジア在住ユダヤ人全体の推計で、グルジア・ユダヤ人のみの数ではない。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 Georgia is home to around 1,500 Jews, based on data from 2023. Georgian Jews are a separate ethnic group with distinctive customs, as they are one of the oldest Jewish groups in the Diaspora. Despite recent improvements to Jewish life in Georgia, many Georgian Jews have relocated to Israel.
 

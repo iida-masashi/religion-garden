@@ -1,11 +1,11 @@
-# src_秦氏海外研究_欧米_Como2009Weaving書評JJRS_convMD_2026-12-28
+# src_秦氏海外研究_欧米_Como2009Weaving書評JJRS_保存ツール_2026-12-28
 
 - 原典URL: https://nirc.nanzan-u.ac.jp/journal/6/article/1328/pdf/download
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）で取得し本ファイル名で保存。画像ファイルは保存対象外として参照を置換した
-- エビデンス水準: 書評原文PDFのconvMD変換（Como著書自体ではない）
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）で取得し本ファイル名で保存。画像ファイルは保存対象外として参照を置換した
+- エビデンス水準: 書評原文PDFの保存ツール変換（Como著書自体ではない）
 - 書誌・備考: Japanese Journal of Religious Studies 38/1 (2011) pp.216-。Michael Como, Weaving and Binding (2009)書評
-- 注意: convMD変換テキストであり原典PDF/ページそのものではない。引用時は原典URLで照合すること
+- 注意: 変換テキストであり原典PDF/ページそのものではない。引用時は原典URLで照合すること
 
 ---
 

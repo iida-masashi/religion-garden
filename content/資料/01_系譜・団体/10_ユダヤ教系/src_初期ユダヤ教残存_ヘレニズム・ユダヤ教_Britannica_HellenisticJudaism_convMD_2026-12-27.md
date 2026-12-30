@@ -1,15 +1,15 @@
 ---
-title: "src_初期ユダヤ教残存_ヘレニズム・ユダヤ教_Britannica_HellenisticJudaism_convMD_2026-12-27"
+title: "src_初期ユダヤ教残存_ヘレニズム・ユダヤ教_Britannica_HellenisticJudaism_保存ツール_2026-12-27"
 source_url: "https://www.britannica.com/topic/Judaism/Hellenistic-Judaism-4th-century-bce-2nd-century-ce"
 取得日: "2026-12-27"
-取得経路: "convMD内部Parallel経由"
+取得経路: "保存ツール内部Web取得サービス経由"
 水準: "事典本文"
 ---
 
 > [!note] エビデンス記録
 > 原典URL: https://www.britannica.com/topic/Judaism/Hellenistic-Judaism-4th-century-bce-2nd-century-ce
-> 取得日: 2026-12-27／取得経路: convMD内部Parallel経由／水準: 事典本文
-> convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール内部Web取得サービス経由／水準: 事典本文
+> 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Judaism - Hellenistic, 4th-2nd Century | Britannica"
@@ -23,7 +23,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/Judaism/Hellenistic-Judaism-4th-century-bce-2nd-century-ce
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/Judaism/Hellenistic-Judaism-4th-century-bce-2nd-century-ce
 
 [Judaism](https://www.britannica.com/topic/Judaism)
 

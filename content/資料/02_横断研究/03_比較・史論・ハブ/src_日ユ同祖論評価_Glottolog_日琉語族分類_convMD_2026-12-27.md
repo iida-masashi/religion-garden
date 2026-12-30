@@ -10,9 +10,9 @@ tags:
 > [!info] エビデンス情報
 > - 原典URL: https://glottolog.org/files/glottolog-2.7/japo1237.html
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 研究データベース分類ページ（Glottolog 2.7旧版）
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 Glottolog 2.7
 You are browsing an outdated version of Glottolog. The current version can be found at

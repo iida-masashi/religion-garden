@@ -3,8 +3,8 @@
 - 原典URL: https://www.reconstructingjudaism.org/article/what-reconstructionist-judaism-core-answer/
 - 発行主体: Reconstructing Judaism
 - 取得日: 2026-12-27
-- 取得経路: convMD（general web extraction）
-- 水準: 公式サイト本文のconvMD取得テキスト（要約ではないが、ナビゲーション等の混入・欠落があり得る）。convMD取得テキストであり原典そのものではない。引用・数値の確定には原典URLとの照合を要する。
+- 取得経路: 保存ツール（general web extraction）
+- 水準: 公式サイト本文の保存ツールで取得テキスト（要約ではないが、ナビゲーション等の混入・欠落があり得る）。保存ツールで取得テキストであり原典そのものではない。引用・数値の確定には原典URLとの照合を要する。
 - 画像参照行は除去済み。
 
 ---

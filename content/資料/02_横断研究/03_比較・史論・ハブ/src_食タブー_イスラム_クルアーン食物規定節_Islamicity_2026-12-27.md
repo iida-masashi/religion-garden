@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://www.islamicity.org/QuranPlus/topic/health-rules/food/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（Parallel web_fetchフォールバック）
+> - 取得経路: 保存ツール（Web取得サービスフォールバック）
 > - エビデンス水準: 経典本文（アラビア語＋英訳）の二次掲載ページ全文。翻訳者・版の明示は保存範囲では未確認
-> - 注意: convMD変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
+> - 注意: 変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
 
 ---
 title: "Health Rules: Food - 12 verses of the Quran, Arabic with English translation | Quran+"
@@ -16,7 +16,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.islamicity.org/QuranPlus/topic/health-rules/food/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.islamicity.org/QuranPlus/topic/health-rules/food/
 
 IslamiCity
 

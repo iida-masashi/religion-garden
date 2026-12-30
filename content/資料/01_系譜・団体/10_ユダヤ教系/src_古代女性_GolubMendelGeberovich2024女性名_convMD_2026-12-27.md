@@ -12,9 +12,9 @@ published_at: "2024-10-10"
 > [!note] エビデンス情報
 > - 原典URL: https://journals.uu.se/orientaliasuecana/article/view/595
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 査読付き学術論文の公開頁（抄録・書誌）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # Cherchez la femme: Ancient Israelite Women’s Religion in Light of their Personal Names

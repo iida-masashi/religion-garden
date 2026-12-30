@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2019-05-20"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 公式サイト本文（convMD取得）。原典URL: https://tsukijihongwanji.jp/enjoy/meal-stay/。取得日: 2026-12-29。取得経路: convMD。画像は保存対象外のため省略した箇所がある。
+> エビデンス水準: 公式サイト本文（保存ツールで取得）。原典URL: https://tsukijihongwanji.jp/enjoy/meal-stay/。取得日: 2026-12-29。取得経路: 保存ツール。画像は保存対象外のため省略した箇所がある。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://tsukijihongwanji.jp/enjoy/meal-stay/
+> Web取得サービス経由（原典ではない）。原典URL: https://tsukijihongwanji.jp/enjoy/meal-stay/
 
 # 築地本願寺を 楽しむ
 

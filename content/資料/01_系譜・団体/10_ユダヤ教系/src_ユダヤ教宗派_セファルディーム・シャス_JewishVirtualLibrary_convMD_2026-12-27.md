@@ -1,10 +1,10 @@
-# エビデンス: src_ユダヤ教宗派_セファルディーム・シャス_JewishVirtualLibrary_convMD_2026-12-27.md
+# エビデンス: src_ユダヤ教宗派_セファルディーム・シャス_JewishVirtualLibrary_保存ツール_2026-12-27.md
 
 - 原典URL: https://jewishvirtuallibrary.org/shas-political-party
 - 取得日: 2026-12-27
-- 取得経路: convMD
+- 取得経路: 保存ツール
 - 水準: 二次資料（Jewish Virtual Library）
-- 注記: convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+- 注記: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 

@@ -13,9 +13,9 @@ quality_flags:
 > [!info] エビデンス情報
 > - 原典URL: https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/12295F8989C3AEF14CF56F9EDE9D4BEF/S0041977X25100633a.pdf/farewell_to_the_bishop_of_hami_locating_the_thirteenthcentury_bishop_of_kamul.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術論文全文（PDF抽出）。1266年ハミ司教ヨハネ説の系譜批判、ポーロのCamul記述、1420年十字架目撃談
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 *Bulletin of the School of Oriental and African Studies* (2025),**88**, 555–573 doi:10.1017/S0041977X25100633
 

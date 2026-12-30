@@ -2,14 +2,14 @@
 evidence_for: 失われた十支族（イスラエル側の調査・制度）
 original_url: "https://bog.jewishagency.org/_files/ugd/b83ca8_7580a9e53d5243288f4772886ea3eed5.pdf"
 retrieved: "2026-12-27"
-route: "convMD（PDF変換）"
+route: "保存ツール（PDF変換）"
 level: "実施主体の事業更新文書原文の取得テキスト"
 ---
 
 > [!note] エビデンス水準
 > 原典URL: https://bog.jewishagency.org/_files/ugd/b83ca8_7580a9e53d5243288f4772886ea3eed5.pdf
-> 取得日: 2026-12-27／取得経路: convMD（PDF変換）／水準: 実施主体の事業更新文書原文の取得テキスト。
-> 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール（PDF変換）／水準: 実施主体の事業更新文書原文の取得テキスト。
+> 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "b83ca8_7580a9e53d5243288f4772886ea3eed5.pdf"

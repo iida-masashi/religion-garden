@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2024-11-25"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
-> エビデンス水準：原文全文（convMD変換テキスト、画像は未保存のため参照除去）。取得日：2026-12-27。取得経路：convMD直接取得（原典URLはfrontmatterのsource欄、ない場合は未取得記録参照）。J-STAGE掲載論文要旨ページ。Parallel経由テキスト（原典ではない）。要旨水準であり本文全文ではない。 変換過程で表の崩れ・文字化けがあり得るため、数値・固有名詞は原典と照合して使うこと。
+> エビデンス水準：原文全文（変換テキスト、画像は未保存のため参照除去）。取得日：2026-12-27。取得経路：保存ツール直接取得（原典URLは冒頭記録の原典URL欄、ない場合は未取得記録参照）。J-STAGE掲載論文要旨ページ。Web取得サービス経由テキスト（原典ではない）。要旨水準であり本文全文ではない。 変換過程で表の崩れ・文字化けがあり得るため、数値・固有名詞は原典と照合して使うこと。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.jstage.jst.go.jp/article/tss/53/0/53_65/_article/-char/en
+> Web取得サービス経由（原典ではない）。原典URL: https://www.jstage.jst.go.jp/article/tss/53/0/53_65/_article/-char/en
 
 The Annual Reports of the Tohoku Sociological Society
 

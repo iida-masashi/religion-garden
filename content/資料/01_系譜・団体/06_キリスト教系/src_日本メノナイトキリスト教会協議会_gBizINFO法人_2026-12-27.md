@@ -9,7 +9,7 @@ author: "METI; 経済産業省"
 published_at: "2026-01-01"
 ---
 
-> エビデンス水準: 公的資料（gBizINFO）のconvMD抽出テキスト。原典URL: https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4460105000102。取得日: 2026-12-27。取得経路: convMD（抽出テキストであり原典そのものではない）。
+> エビデンス水準: 公的資料（gBizINFO）の保存ツールで抽出テキスト。原典URL: https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4460105000102。取得日: 2026-12-27。取得経路: 保存ツール（抽出テキストであり原典そのものではない）。
 
 
 経済産業省が提供する gBizINFO(Gビズインフォ) は、政府保有の法人情報を法人番号に紐づけてデータ整理を行い、２次利用可能なオープンデータとして情報提供するサイトです。

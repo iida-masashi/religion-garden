@@ -2,14 +2,14 @@
 evidence_for: 失われた十支族（イスラエル側の調査・制度）
 original_url: "https://books.google.com/books?id=UBXX7ZiPcOIC&source=gbs_navlinks_s"
 retrieved: "2026-12-27"
-route: "convMD（一般Web抽出）"
+route: "保存ツール（一般Web抽出）"
 level: "Google Booksの書誌・出版社要約。著書本文ではない"
 ---
 
 > [!note] エビデンス水準
 > 原典URL: https://books.google.com/books?id=UBXX7ZiPcOIC&source=gbs_navlinks_s
-> 取得日: 2026-12-27／取得経路: convMD（一般Web抽出）／水準: Google Booksの書誌・出版社要約。著書本文ではない。
-> 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール（一般Web抽出）／水準: Google Booksの書誌・出版社要約。著書本文ではない。
+> 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "The Beta Israel (Falasha) in Ethiopia"

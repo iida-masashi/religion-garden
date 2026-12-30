@@ -1,17 +1,17 @@
 ---
 原典URL: "https://religionnews.com/2018/08/30/indias-bnei-menashe-community-sets-sights-on-immigrating-to-israel/"
 取得日: "2026-12-27"
-取得経路: "convMD（Parallel web_fetchフォールバック）"
+取得経路: "保存ツール（Web取得サービスフォールバック）"
 水準: "報道（Religion News Service 2018-08-30）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://religionnews.com/2018/08/30/indias-bnei-menashe-community-sets-sights-on-immigrating-to-israel/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（Parallel web_fetchフォールバック）
+> - 取得経路: 保存ツール（Web取得サービスフォールバック）
 > - 水準: 報道（Religion News Service 2018-08-30）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "India's Bnei Menashe community sets sights on immigrating to Israel"
@@ -25,7 +25,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://religionnews.com/2018/08/30/indias-bnei-menashe-community-sets-sights-on-immigrating-to-israel/
+> Web取得サービス経由（原典ではない）。原典URL: https://religionnews.com/2018/08/30/indias-bnei-menashe-community-sets-sights-on-immigrating-to-israel/
 
 Skip to content [Mastodon](https://mastodon.social/@religionnews)
 

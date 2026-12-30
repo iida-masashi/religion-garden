@@ -11,9 +11,9 @@ published_at: "2026-01-01"
 > [!note] エビデンス情報
 > - 原典URL: https://www.bsw.org/biblica/vol-97-2016/canonicity-and-gender-roles-tobit-and-judith-as-test-cases/615/article-p219.html
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 学術論文の公開頁（219頁、結論部分）＋抄録
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 Geoffrey D. Miller, «Canonicity and Gender Roles: Tobit and Judith as Test Cases», Vol. 97 (2016) 199-221

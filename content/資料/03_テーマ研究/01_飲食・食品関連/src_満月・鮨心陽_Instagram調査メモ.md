@@ -9,7 +9,7 @@ evidence_flags: "原典URL未記録（未確認）；本文中にもURLなし"
 
 # Instagram調査メモ（2026-11-27、Instagramコネクタで取得した公開情報の記録）
 
-※本ファイルは convMD 変換物ではなく、Instagramコネクタ（instagram-cli）で取得した公開アカウント情報・投稿キャプションを調査者が転記・集計した派生記録である。
+※本ファイルは 保存ツール 変換物ではなく、Instagramコネクタ（instagram-cli）で取得した公開アカウント情報・投稿キャプションを調査者が転記・集計した派生記録である。
 
 ## 1. 信濃町満月 公式アカウント @mangetsu_shinanomachi
 

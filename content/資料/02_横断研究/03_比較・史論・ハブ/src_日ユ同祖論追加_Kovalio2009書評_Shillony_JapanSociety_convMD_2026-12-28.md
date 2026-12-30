@@ -1,9 +1,9 @@
 > エビデンス情報
 > - 原典URL: https://www.japansociety.org.uk/review?review=294
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術書評（Japan Society。Kovalio 2009へのShillony書評。田中智学1924年反ユダヤ綱領での立候補等）
-> - convMD取得テキストは原典そのものではない。
+> - 保存ツールで取得テキストは原典そのものではない。
 
 ---
 

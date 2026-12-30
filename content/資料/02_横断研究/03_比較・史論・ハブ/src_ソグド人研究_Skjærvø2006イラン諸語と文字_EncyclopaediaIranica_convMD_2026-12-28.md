@@ -7,17 +7,17 @@ tags:
   - "parallel"
 published_at: "2006-12-15"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!info] エビデンス情報
 > - 原典URL: https://www.iranicaonline.org/articles/iran-vi3-writing-systems/?generate_pdf=1
 > - 取得日: 2026-12-28
-> - 取得経路: convMD経由Parallel web_fetch（直接取得403のため）
+> - 取得経路: 保存ツール経由Web取得サービス（直接取得403のため）
 > - 水準: 百科事典項目の経由テキスト。原典そのものではない
-> - 注意: convMD／経由抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツール／経由抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.iranicaonline.org/articles/iran-vi3-writing-systems/?generate_pdf=1
+> Web取得サービス経由（原典ではない）。原典URL: https://www.iranicaonline.org/articles/iran-vi3-writing-systems/?generate_pdf=1
 
 Vol. XIII, Fasc. 4, pp. 366-370
 

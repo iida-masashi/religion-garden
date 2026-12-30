@@ -9,9 +9,9 @@ tags:
 > [!info] エビデンス情報
 > - 原典URL: https://en.wikipedia.org/wiki/Church_of_the_East
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallelフォールバック使用分はfrontmatter extraction参照）
+> - 取得経路: 保存ツール（Web取得サービスフォールバック使用分は冒頭記録 extraction参照）
 > - 水準: 二次資料・概説（Wikipedia英語版、出典付きだが単独根拠にしない）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。画像埋め込みは省略した。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。画像埋め込みは省略した。
 
 
 Church organised as the national church of the Persian Empire

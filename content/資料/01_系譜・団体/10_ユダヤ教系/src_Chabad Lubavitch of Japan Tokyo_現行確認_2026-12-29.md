@@ -2,13 +2,13 @@
 title: "src_Chabad Lubavitch of Japan Tokyo_現行確認_2026-12-29"
 source: "https://www.chabad.jp/"
 created_at: "2026-12-29"
-evidence_level: "公式ページ本文（convMD抽出）。Parallel web_fetch経由テキストであり原典ではない"
+evidence_level: "公式ページ本文（保存ツールで抽出）。Web取得サービス経由テキストであり原典ではない"
 ---
 
-> エビデンス水準: 公式ページ本文（convMD抽出）。Parallel web_fetch経由テキストであり原典ではない。原典URL: https://www.chabad.jp/。取得日: 2026-12-29。取得経路: convMD。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad Lubavitch of Japan Tokyo|Chabad Lubavitch of Japan Tokyo]]。
+> エビデンス水準: 公式ページ本文（保存ツールで抽出）。Web取得サービス経由テキストであり原典ではない。原典URL: https://www.chabad.jp/。取得日: 2026-12-29。取得経路: 保存ツール。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad Lubavitch of Japan Tokyo|Chabad Lubavitch of Japan Tokyo]]。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.chabad.jp/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.chabad.jp/
 
 Printed from **Chabad.jp**
 

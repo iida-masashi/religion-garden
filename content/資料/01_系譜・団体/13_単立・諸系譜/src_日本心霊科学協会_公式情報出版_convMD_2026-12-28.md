@@ -1,17 +1,17 @@
 ---
-title: "src_日本心霊科学協会_公式情報出版_convMD_2026-12-28"
+title: "src_日本心霊科学協会_公式情報出版_保存ツール_2026-12-28"
 source: "https://www.shinrei.or.jp/activities/publication/index.html"
 created_at: "2026-12-28"
 tags: [evidence]
-evidence_level: "協会公式サイト本文（主張者側一次発信）。機関誌の発行形態・購入価格等の確認に限る。振込先口座番号を含むが公式公開情報。convMD取得テキストであり原典そのものではない"
+evidence_level: "協会公式サイト本文（主張者側一次発信）。機関誌の発行形態・購入価格等の確認に限る。振込先口座番号を含むが公式公開情報。保存ツールで取得テキストであり原典そのものではない"
 ---
 
-# src_日本心霊科学協会_公式情報出版_convMD_2026-12-28
+# src_日本心霊科学協会_公式情報出版_保存ツール_2026-12-28
 
 - 原典URL: https://www.shinrei.or.jp/activities/publication/index.html
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli --input-file /tmp/shinrei_urls.txt --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存）
-- エビデンス水準: 協会公式サイト本文（主張者側一次発信）。機関誌の発行形態・購入価格等の確認に限る。振込先口座番号を含むが公式公開情報。convMD取得テキストであり原典そのものではない。
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli --input-file /tmp/shinrei_urls.txt --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存）
+- エビデンス水準: 協会公式サイト本文（主張者側一次発信）。機関誌の発行形態・購入価格等の確認に限る。振込先口座番号を含むが公式公開情報。保存ツールで取得テキストであり原典そのものではない。
 - 画像リンクは保存対象外として除去した。
 
 ### 機関誌『心霊研究』

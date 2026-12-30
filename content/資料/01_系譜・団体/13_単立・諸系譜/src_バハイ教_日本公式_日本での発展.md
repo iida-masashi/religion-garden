@@ -4,7 +4,7 @@ source: "https://www.bahaijp.org/history/%e6%97%a5%e6%9c%ac%e3%81%a8%e3%83%90%e3
 created_at: "2026-12-20"
 ---
 
-> エビデンス水準: 日本バハイ共同体公式ページのFirecrawl scrape経由テキスト（原典ではない）。取得日: 2026-12-20。取得経路: Firecrawl（convMD直接取得はHTTP 406のため）。原典URL: https://www.bahaijp.org/history/%e6%97%a5%e6%9c%ac%e3%81%a8%e3%83%90%e3%83%8f%e3%82%a4/%e6%97%a5%e6%9c%ac%e3%81%a7%e3%81%ae%e3%83%90%e3%83%8f%e3%82%a4%e5%85%b1%e5%90%8c%e4%bd%93%e3%81%ae%e7%99%ba%e5%b1%95/
+> エビデンス水準: 日本バハイ共同体公式ページのWeb取得サービス scrape経由テキスト（原典ではない）。取得日: 2026-12-20。取得経路: Web取得サービス（保存ツール直接取得はHTTP 406のため）。原典URL: https://www.bahaijp.org/history/%e6%97%a5%e6%9c%ac%e3%81%a8%e3%83%90%e3%83%8f%e3%82%a4/%e6%97%a5%e6%9c%ac%e3%81%a7%e3%81%ae%e3%83%90%e3%83%8f%e3%82%a4%e5%85%b1%e5%90%8c%e4%bd%93%e3%81%ae%e7%99%ba%e5%b1%95/
 
 # 日本でのバハイ共同体の発展
 

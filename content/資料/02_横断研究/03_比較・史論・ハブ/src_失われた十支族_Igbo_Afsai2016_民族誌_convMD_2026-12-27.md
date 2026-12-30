@@ -10,7 +10,7 @@ quality_flags:
   - "表の崩れの疑い（1 箇所）"
 ---
 
-> 取得記録：原典URL https://shaiafsai.com/s/Nigerias-Igbo-Jews-Anthropology-Today-Shai-Afsai.pdf／取得日 2026-12-27／取得経路 convMD（Parallelフォールバック経由のものはfrontmatterに明記）／水準 学術誌記事原文（Anthropology Today 2016、著者配布PDF）のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://shaiafsai.com/s/Nigerias-Igbo-Jews-Anthropology-Today-Shai-Afsai.pdf／取得日 2026-12-27／取得経路 保存ツール（Web取得サービスフォールバック経由のものは冒頭記録に明記）／水準 学術誌記事原文（Anthropology Today 2016、著者配布PDF）の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # Nigeria’s Igbo Jews

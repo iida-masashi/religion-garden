@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2014-10-15"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 公式一次資料のParallel web_fetch経由テキスト（原典そのものではない）（Webクリップ本文）。原典URL: https://www.izunome.jp/base/j_center/ ／ 取得日: 2026-12-27 ／ 取得経路: convMD（Parallel web_fetchフォールバック）。対象ノート: [[01_宗教・宗派研究/02_横断研究/02_概念・原典・事件・拠点/04_拠点・施設・聖地/浄霊センター|浄霊センター]]。画像埋め込みは保存対象外として除去した。
+> エビデンス水準: 公式一次資料のWeb取得サービス経由テキスト（原典そのものではない）（Webクリップ本文）。原典URL: https://www.izunome.jp/base/j_center/ ／ 取得日: 2026-12-27 ／ 取得経路: 保存ツール（Web取得サービスフォールバック）。対象ノート: [[01_宗教・宗派研究/02_横断研究/02_概念・原典・事件・拠点/04_拠点・施設・聖地/浄霊センター|浄霊センター]]。画像埋め込みは保存対象外として除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.izunome.jp/base/j_center/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.izunome.jp/base/j_center/
 
 MENU
 

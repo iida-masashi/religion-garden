@@ -11,9 +11,9 @@ published_at: "2026-12-16"
 > [!info] エビデンス情報
 > - 原典URL: https://gtr.ukri.org/find-research-and-innovation/project/a5682a9f-0c17-497f-95b7-0b334274e4f8
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 研究プロジェクト概要（二次資料）。Bulayiq出土1000点超のシリア語・キリスト教ソグド語断片、Hudra写本年代
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 **Project**
 

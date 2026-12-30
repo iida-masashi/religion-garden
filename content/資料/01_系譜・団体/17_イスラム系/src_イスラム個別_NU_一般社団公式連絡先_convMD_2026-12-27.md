@@ -7,8 +7,8 @@ tags:
   - "general"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／原典URL: https://nuippanshadan.org/contact.html
-> convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール／原典URL: https://nuippanshadan.org/contact.html
+> 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 ホーム
 法人概要

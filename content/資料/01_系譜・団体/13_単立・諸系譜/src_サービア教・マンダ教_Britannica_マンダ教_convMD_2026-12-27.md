@@ -7,18 +7,18 @@ tags:
   - "parallel"
 published_at: "1998-07-20"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!note] エビデンス記録
 > - 原典URL: https://www.britannica.com/topic/Mandaeanism
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（取得失敗のためParallel web_fetchフォールバック）
+> - 取得経路: 保存ツール（取得失敗のためWeb取得サービスフォールバック）
 > - エビデンス水準: 事典項目の経由テキスト（原典そのものではない）
-> - convMD取得テキストであり原典そのものではない。
+> - 保存ツールで取得テキストであり原典そのものではない。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/Mandaeanism
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/Mandaeanism
 
 [Mandaeanism](https://www.britannica.com/topic/Mandaeanism)
 

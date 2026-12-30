@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://www.jewsofchina.org/jewish-diaspora-in-china／取得日 2026-12-28／取得経路 convMD／水準 徐新（Xu Xin）論考のJewish Community of Chinaサイト掲載本文のconvMD取得テキスト。学術二次資料。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://www.jewsofchina.org/jewish-diaspora-in-china／取得日 2026-12-28／取得経路 保存ツール／水準 徐新（Xu Xin）論考のJewish Community of Chinaサイト掲載本文の保存ツールで取得テキスト。学術二次資料。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "JEWISH DIASPORA IN CHINA"

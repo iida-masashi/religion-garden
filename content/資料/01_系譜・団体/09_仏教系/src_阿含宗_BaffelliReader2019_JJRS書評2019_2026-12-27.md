@@ -10,8 +10,8 @@ quality_score: 100
 
 > 原典URL: https://nirc.nanzan-u.ac.jp/journal/6/article/1510/pdf/download
 > 取得日: 2026-12-27
-> 取得経路: convMD（PDF抽出）
-> エビデンス水準: 学術書評の原文抽出（Japanese Journal of Religious Studies 46/2, 2019, pp.323-324相当）。OCR/抽出誤りがあり得る。convMD抽出テキストは原典そのものではない。画像は保存対象外。
+> 取得経路: 保存ツール（PDF抽出）
+> エビデンス水準: 学術書評の原文抽出（Japanese Journal of Religious Studies 46/2, 2019, pp.323-324相当）。OCR/抽出誤りがあり得る。保存ツールで抽出テキストは原典そのものではない。画像は保存対象外。
 
 
 ## reviews | 323

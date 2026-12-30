@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論・海外研究"
 原典URL: "https://books.google.com/books?id=6RM6AQAAQBAJ&printsec=frontcover"
 取得日: "2026-12-27"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "書誌スタブ・出版社紹介（書籍本文は未取得。日本への言及は二次引用の検索抜粋水準）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://books.google.com/books?id=6RM6AQAAQBAJ&printsec=frontcover
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 書誌スタブ・出版社紹介（書籍本文は未取得。日本への言及は二次引用の検索抜粋水準）
 
 ---

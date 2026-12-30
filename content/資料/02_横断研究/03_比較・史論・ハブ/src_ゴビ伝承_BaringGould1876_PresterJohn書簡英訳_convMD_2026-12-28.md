@@ -12,9 +12,9 @@ published_at: "2024-06-12"
 > [!info] エビデンス情報
 > - 原典URL: https://en.wikisource.org/wiki/Curious_Myths_of_the_Middle_Ages_(1876)/Prester_John
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallel web_fetch経由の場合は本文frontmatterのextraction欄参照）
+> - 取得経路: 保存ツール（Web取得サービス経由の場合は本文冒頭記録のextraction欄参照）
 > - 水準: 19世紀二次著作の翻刻（Wikisource）。Otto of Freising要約とPrester John書簡の部分英訳を含むが、校訂本ではない
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 # Curious Myths of the Middle Ages (1876)/Prester John

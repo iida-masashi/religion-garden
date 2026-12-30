@@ -1,9 +1,9 @@
 > [!info] エビデンス記録
 > - 原典URL: https://bibleinterp.arizona.edu/articles/archaeology-qumran-and-dead-sea-scrolls-grand-rapids-mi-eerdmans-2002
 > - 取得日: 2026-12-27
-> - 取得経路: convMD直接取得（convMD）
-> - 水準: 研究者（Jodi Magness）による概説記事のconvMD取得テキスト
-> - convMD取得テキストであり原典そのものではない。画像参照は除去済み。
+> - 取得経路: 保存ツール直接取得（保存ツール）
+> - 水準: 研究者（Jodi Magness）による概説記事の保存ツールで取得テキスト
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照は除去済み。
 
 ---
 title: "The Archaeology Of Qumran And The Dead Sea Scrolls (Grand Rapids, MI: Eerdmans, 2002)"

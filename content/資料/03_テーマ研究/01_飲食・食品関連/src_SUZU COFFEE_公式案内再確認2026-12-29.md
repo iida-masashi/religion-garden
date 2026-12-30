@@ -7,7 +7,7 @@ tags:
   - "general"
 ---
 
-> エビデンス水準: 公式サイト本文（convMD取得）。原典URL: http://www.museum-art.torek.jp/cafe/suzucoffee.html。取得日: 2026-12-29。取得経路: convMD。画像は保存対象外のため省略した箇所がある。
+> エビデンス水準: 公式サイト本文（保存ツールで取得）。原典URL: http://www.museum-art.torek.jp/cafe/suzucoffee.html。取得日: 2026-12-29。取得経路: 保存ツール。画像は保存対象外のため省略した箇所がある。
 
 コンセプトは
 

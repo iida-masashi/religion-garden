@@ -25,7 +25,7 @@ color: "#D81B60"
 
 | 項目 | 結果 | 出典・水準 |
 |---|---|---|
-| 所在地・営業／活動状況 | 公式案内では営業時間10:30〜15:45（ラストオーダー15:30）、東京黎明アートルーム閉室日は休業と掲載されている。 | [[src_SUZU COFFEE_公式案内再確認2026-12-29]]（公式サイト本文（convMD取得）。原典URL: http://www.museum-art.torek.jp/cafe/suzucoffee.html。取得日: 2026-12-29。取得経路: convMD） |
+| 所在地・営業／活動状況 | 公式案内では営業時間10:30〜15:45（ラストオーダー15:30）、東京黎明アートルーム閉室日は休業と掲載されている。 | [[src_SUZU COFFEE_公式案内再確認2026-12-29]]（公式サイト本文（保存ツールで取得）。原典URL: http://www.museum-art.torek.jp/cafe/suzucoffee.html。取得日: 2026-12-29。取得経路: 保存ツール） |
 
 ---
 
@@ -123,7 +123,7 @@ color: "#D81B60"
 
 | 資料 | 水準 | 原典URL | 取得日 | 取得経路 |
 |---|---|---|---|---|
-| [[src_SUZU COFFEE_公式案内再確認2026-12-29]] | 公式サイト本文（convMD取得） | http://www.museum-art.torek.jp/cafe/suzucoffee.html | 2026-12-29 | convMD |
+| [[src_SUZU COFFEE_公式案内再確認2026-12-29]] | 公式サイト本文（保存ツールで取得） | http://www.museum-art.torek.jp/cafe/suzucoffee.html | 2026-12-29 | 保存ツール |
 ---
 
 ## 10. 参考文献・学術論文

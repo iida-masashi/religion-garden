@@ -2,8 +2,8 @@
 title: "円応教 Encyclopedia of Shinto in Korea"
 source: "https://d-museum.kokugakuin.ac.jp/eosk/detail/?id=17754"
 取得日: "2026-12-27"
-取得経路: "convMD（原典そのものではない）"
-エビデンス水準: "学術事典項目のconvMD取得テキスト（韓国語版）"
+取得経路: "保存ツール（原典そのものではない）"
+エビデンス水準: "学術事典項目の保存ツールで取得テキスト（韓国語版）"
 created_at: "2026-12-26T21:21:47Z"
 tags:
   - "web_clip"

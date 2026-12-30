@@ -9,7 +9,7 @@ author: "Lily Agranat-Tamir; Shamam Waldman; Mario Martin; David Gokhman; Nadav 
 published_at: "2020-05-28"
 ---
 
-> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC10212583/／取得日 2026-12-27／取得経路 convMD／水準 学術論文原文（PMC公開版）のconvMD取得テキスト。原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC10212583/／取得日 2026-12-27／取得経路 保存ツール／水準 学術論文原文（PMC公開版）の保存ツールで取得テキスト。原典そのものではない。画像参照は除去した。
 
 
 ## Summary

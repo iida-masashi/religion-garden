@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論・海外研究"
 原典URL: "http://www.aajs.org.au/wp-content/uploads/2025/12/Beinart_AJJS_XXXVIII_2025_146-148.pdf"
 取得日: "2026-12-27"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "学術誌書評（該当箇所の抜粋のみ保存）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: http://www.aajs.org.au/wp-content/uploads/2025/12/Beinart_AJJS_XXXVIII_2025_146-148.pdf
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術誌書評（該当箇所の抜粋のみ保存）
 
 ## The Japanese Talmud: Antisemitism in East Asia

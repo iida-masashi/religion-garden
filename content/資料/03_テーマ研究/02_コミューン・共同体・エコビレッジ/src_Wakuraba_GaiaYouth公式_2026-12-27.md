@@ -1,5 +1,5 @@
 ---
-description: "src_Wakuraba_GaiaYouth公式_2026-12-27 の保存エビデンス。原典URL https://gaiayouth.studio.site/ を2026-12-27にconvMDで取得したテキストであり、原典そのものではない。水準：公式原文（convMDのParallelフォールバック経由テキストであり原典そのものではない）。"
+description: "src_Wakuraba_GaiaYouth公式_2026-12-27 の保存エビデンス。原典URL https://gaiayouth.studio.site/ を2026-12-27に保存ツールで取得したテキストであり、原典そのものではない。水準：公式原文（保存ツールのWeb取得サービスフォールバック経由テキストであり原典そのものではない）。"
 group: 資料
 color: "#757575"
 ---
@@ -10,8 +10,8 @@ color: "#757575"
 | :--- | :--- |
 | 原典URL | https://gaiayouth.studio.site/ |
 | 取得日 | 2026-12-27 |
-| 取得経路 | convMD（経由テキストであり原典そのものではない） |
-| 水準 | 公式原文（convMDのParallelフォールバック経由テキストであり原典そのものではない） |
+| 取得経路 | 保存ツール（経由テキストであり原典そのものではない） |
+| 水準 | 公式原文（保存ツールのWeb取得サービスフォールバック経由テキストであり原典そのものではない） |
 
 ---
 
@@ -26,7 +26,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://gaiayouth.studio.site/
+> Web取得サービス経由（原典ではない）。原典URL: https://gaiayouth.studio.site/
 
 Gaia Youth HP 読み込まれました
 

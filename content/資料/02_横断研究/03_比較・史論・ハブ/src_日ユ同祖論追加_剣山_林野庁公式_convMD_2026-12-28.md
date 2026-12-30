@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/reku/rekumori/tsurugisan.html
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）
+> - 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）
 > - 水準: 機関公式解説（林野庁）。契約の箱伝説への言及なし
-> - 注意: convMD抽出テキストは原典そのものではない。画像は保存対象外として除去した。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。画像は保存対象外として除去した。
 
 ---
 title: "剣山自然休養林：林野庁"

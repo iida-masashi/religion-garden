@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論追加調査（現代・海外受容）"
 原典URL: "https://bibliotekanauki.pl/articles/1832105.pdf"
 取得日: "2026-12-28"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "学術論文全文（Security Dimensions 2015。宇野2冊65万部は引用報道）"
-注記: "convMD取得テキストであり原典そのものではない。"
+注記: "保存ツールで取得テキストであり原典そのものではない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://bibliotekanauki.pl/articles/1832105.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術論文全文（Security Dimensions 2015。宇野2冊65万部は引用報道）
 
 ---

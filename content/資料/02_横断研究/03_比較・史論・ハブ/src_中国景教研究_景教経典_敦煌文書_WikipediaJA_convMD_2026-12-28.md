@@ -10,9 +10,9 @@ tags:
 > [!info] エビデンス情報
 > - 原典URL: https://ja.wikipedia.org/wiki/%E6%99%AF%E6%95%99%E7%B5%8C%E5%85%B8
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Wikipedia抽出）
+> - 取得経路: 保存ツール（Wikipedia抽出）
 > - 水準: 百科事典二次資料。敦煌・杏雨書屋文書一覧の確認用
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 **景教経典**（けいきょうけいてん）は、[唐](https://ja.wikipedia.org/wiki/唐 "唐")代に[漢文](https://ja.wikipedia.org/wiki/漢文 "漢文")で書かれた[景教](https://ja.wikipedia.org/wiki/景教 "景教")（[キリスト教](https://ja.wikipedia.org/wiki/キリスト教 "キリスト教")[ネストリウス派](https://ja.wikipedia.org/wiki/ネストリウス派 "ネストリウス派")）の文書を指す。単に**景典**とも呼ぶ。20世紀前半以降に発見された。
 

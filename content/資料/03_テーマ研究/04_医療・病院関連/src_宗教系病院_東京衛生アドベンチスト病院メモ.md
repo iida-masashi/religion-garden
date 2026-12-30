@@ -1,7 +1,7 @@
 ---
 title: "東京衛生アドベンチスト病院 概要メモ（公式サイト・厚労省医療情報ネット、browser検索取得 2026-11-27）"
 source: "https://www.tokyoeisei.com/guide/philosophy/ ; https://www.tokyoeisei.com/section/nursing/ ; 厚生労働省 医療情報ネット"
-acquisition: "browser.search（convMDはサーバー切断のため代替取得）"
+acquisition: "browser.search（保存ツールはサーバー切断のため代替取得）"
 evidence_level: "Web取得テキスト（水準・取得経路未記録。原典ではない）"
 ---
 

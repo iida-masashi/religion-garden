@@ -9,7 +9,7 @@ author: "Nafeesa Muhammad"
 published_at: "2020-04-02"
 ---
 
-> エビデンス水準: 学術・歴史解説（BlackPast.org、歴史家Nafeesa Muhammad寄稿。本文抽出）。原典URL: https://blackpast.org/african-american-history/the-nation-of-islams-economic-program-1934-1975/。取得日: 2026-12-20。取得経路: convMD直接取得。経由テキストは原典そのものではない。
+> エビデンス水準: 学術・歴史解説（BlackPast.org、歴史家Nafeesa Muhammad寄稿。本文抽出）。原典URL: https://blackpast.org/african-american-history/the-nation-of-islams-economic-program-1934-1975/。取得日: 2026-12-20。取得経路: 保存ツール直接取得。経由テキストは原典そのものではない。
 
 # The Nation of Islam’s Economic Program, 1934-1975
 

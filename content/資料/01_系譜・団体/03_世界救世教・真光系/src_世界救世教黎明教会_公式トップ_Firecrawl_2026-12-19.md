@@ -1,9 +1,9 @@
 ---
-title: "世界救世教黎明教会（Firecrawl取得）"
+title: "世界救世教黎明教会（Web取得サービス取得）"
 source_url: "http://www.reimei.or.jp/"
-retrieved_via: "Firecrawl scrape (api.firecrawl.dev/v2/scrape)"
+retrieved_via: "Web取得サービス scrape (api.firecrawl.dev/v2/scrape)"
 retrieved_at: "2026-12-19"
-note: "Firecrawl経由のテキストは原典ではない。原典URLは source_url を参照。"
+note: "Web取得サービス経由のテキストは原典ではない。原典URLは source_url を参照。"
 firecrawl_http_status: 200
 page_status_code: 200
 credits_used: 1
@@ -17,8 +17,8 @@ evidence_flags: "「公式」はファイル名由来の表示で実体未照合
 # 世界救世教黎明教会
 
 - 原典URL: http://www.reimei.or.jp/
-- 取得経路: Firecrawl経由（2026-12-19、リトライ）
-- 従来の失敗内容: JS中心構成でconvMD保存未実施、詳細本文取得できず
+- 取得経路: Web取得サービス経由（2026-12-19、リトライ）
+- 従来の失敗内容: JS中心構成で保存済み未実施、詳細本文取得できず
 
 ---
 

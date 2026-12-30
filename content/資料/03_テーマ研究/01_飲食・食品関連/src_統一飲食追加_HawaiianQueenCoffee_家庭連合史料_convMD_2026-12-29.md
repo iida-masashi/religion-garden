@@ -2,13 +2,13 @@
 title: "src_統一飲食追加_HawaiianQueenCoffee_家庭連合史料"
 source: "https://history.familyfed.org/tm-sermons/we-must-speak-out-the-messiah-is-here-true-parents-are-here"
 取得日: "2026-12-29"
-取得経路: "convMD（no_proxy指定、~/workspace/convMD）"
+取得経路: "保存ツール（no_proxy指定、~/workspace/保存ツール）"
 エビデンス水準: "教団公式史料サイト原文抽出（2014年発言記録、注記付き）"
-注記: "convMD抽出本文。画像ファイルは資料フォルダへ複写していない。検索抜粋ではなく保存本文の範囲で引用すること。"
+注記: "保存ツールで抽出本文。画像ファイルは資料フォルダへ複写していない。検索抜粋ではなく保存本文の範囲で引用すること。"
 ---
 
 > 原典URL: https://history.familyfed.org/tm-sermons/we-must-speak-out-the-messiah-is-here-true-parents-are-here
-> 取得日: 2026-12-29 / 取得経路: convMD / エビデンス水準: 教団公式史料サイト原文抽出（2014年発言記録、注記付き）
+> 取得日: 2026-12-29 / 取得経路: 保存ツール / エビデンス水準: 教団公式史料サイト原文抽出（2014年発言記録、注記付き）
 
 ---
 title: "We must speak out: \"The Messiah is here! True Parents are here!\""

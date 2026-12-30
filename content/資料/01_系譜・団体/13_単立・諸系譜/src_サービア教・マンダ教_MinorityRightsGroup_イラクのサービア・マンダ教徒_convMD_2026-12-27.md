@@ -7,18 +7,18 @@ tags:
   - "parallel"
 published_at: "2023-10-16"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!note] エビデンス記録
 > - 原典URL: https://minorityrights.org/communities/sabian-mandaeans/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（403のためParallel web_fetchフォールバック）
+> - 取得経路: 保存ツール（403のためWeb取得サービスフォールバック）
 > - エビデンス水準: NGO解説ページの経由テキスト（原典そのものではない）
-> - convMD取得テキストであり原典そのものではない。
+> - 保存ツールで取得テキストであり原典そのものではない。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://minorityrights.org/communities/sabian-mandaeans/
+> Web取得サービス経由（原典ではない）。原典URL: https://minorityrights.org/communities/sabian-mandaeans/
 
 Decline cookies Allow cookies
 

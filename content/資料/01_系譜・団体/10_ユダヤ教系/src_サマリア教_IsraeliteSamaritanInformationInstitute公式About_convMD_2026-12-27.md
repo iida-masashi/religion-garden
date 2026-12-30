@@ -11,9 +11,9 @@ published_at: "2014-11-12"
 > [!note] エビデンス情報
 > - 原典URL: https://www.israelite-samaritans.com/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 共同体側研究所公式ページ本文（自己理解の一次資料）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 #### Israelite Samaritan History, Religion, Music, Art, Food, Festivals, Calendar, Choir and more . . .

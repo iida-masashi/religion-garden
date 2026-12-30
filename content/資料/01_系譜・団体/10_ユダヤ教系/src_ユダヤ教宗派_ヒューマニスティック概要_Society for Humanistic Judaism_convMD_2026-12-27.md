@@ -3,8 +3,8 @@
 - 原典URL: https://shj.org/about-shj/
 - 発行主体: Society for Humanistic Judaism
 - 取得日: 2026-12-27
-- 取得経路: convMD（内部でParallel web_fetch経由）
-- 水準: 公式サイト本文のconvMD取得テキスト（要約ではないが、ナビゲーション等の混入・欠落があり得る）。convMD取得テキストであり原典そのものではない。引用・数値の確定には原典URLとの照合を要する。
+- 取得経路: 保存ツール（内部でWeb取得サービス経由）
+- 水準: 公式サイト本文の保存ツールで取得テキスト（要約ではないが、ナビゲーション等の混入・欠落があり得る）。保存ツールで取得テキストであり原典そのものではない。引用・数値の確定には原典URLとの照合を要する。
 - 画像参照行は除去済み。
 
 ---
@@ -21,7 +21,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://shj.org/about-shj/
+> Web取得サービス経由（原典ではない）。原典URL: https://shj.org/about-shj/
 
 * [Connect](https://shj.org/connect/)
   

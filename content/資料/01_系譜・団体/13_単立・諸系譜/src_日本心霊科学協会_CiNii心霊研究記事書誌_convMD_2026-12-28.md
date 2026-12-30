@@ -1,20 +1,20 @@
 ---
-title: "src_日本心霊科学協会_CiNii心霊研究記事書誌_convMD_2026-12-28"
+title: "src_日本心霊科学協会_CiNii心霊研究記事書誌_保存ツール_2026-12-28"
 source: "https://cir.nii.ac.jp/crid/1523951029494820096"
 created_at: "2026-12-28"
 tags: [evidence]
-evidence_level: "書誌スタブ（CiNii Research、convMD内Parallel web_fetch経由テキストであり原典ではない）。吉田正一「霊視の本質・機構・分類-3-」が『心霊研究』3(1)1-8、1949-01に収録されること、NCID AN00124372・CRID 1523951029494820096の確認に限る。CiNii Booksの雑誌タイトルレコード自体は未取得"
+evidence_level: "書誌スタブ（CiNii Research、保存ツール内Web取得サービス経由テキストであり原典ではない）。吉田正一「霊視の本質・機構・分類-3-」が『心霊研究』3(1)1-8、1949-01に収録されること、NCID AN00124372・CRID 1523951029494820096の確認に限る。CiNii Booksの雑誌タイトルレコード自体は未取得"
 ---
 
-# src_日本心霊科学協会_CiNii心霊研究記事書誌_convMD_2026-12-28
+# src_日本心霊科学協会_CiNii心霊研究記事書誌_保存ツール_2026-12-28
 
 - 原典URL: https://cir.nii.ac.jp/crid/1523951029494820096
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli "<URL>" --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存。CiNii分はconvMD内Parallel web_fetchフォールバック）
-- エビデンス水準: 書誌スタブ（CiNii Research、convMD内Parallel web_fetch経由テキストであり原典ではない）。吉田正一「霊視の本質・機構・分類-3-」が『心霊研究』3(1)1-8、1949-01に収録されること、NCID AN00124372・CRID 1523951029494820096の確認に限る。CiNii Booksの雑誌タイトルレコード自体は未取得。
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli "<URL>" --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存。CiNii分は保存ツール内Web取得サービスフォールバック）
+- エビデンス水準: 書誌スタブ（CiNii Research、保存ツール内Web取得サービス経由テキストであり原典ではない）。吉田正一「霊視の本質・機構・分類-3-」が『心霊研究』3(1)1-8、1949-01に収録されること、NCID AN00124372・CRID 1523951029494820096の確認に限る。CiNii Booksの雑誌タイトルレコード自体は未取得。
 - 画像リンクは保存対象外として除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://cir.nii.ac.jp/crid/1523951029494820096
+> Web取得サービス経由（原典ではない）。原典URL: https://cir.nii.ac.jp/crid/1523951029494820096
 
 * [Trial version of CiNii Research Knowledge Graph Search feature is available on CiNii Labs](https://labs.ci.nii.ac.jp/en/detail-knowledgegraph.html)
 * [Regarding the recording of “Research Data” and “Evidence Data”](https://support.nii.ac.jp/en/cir/researchdata_harvest)

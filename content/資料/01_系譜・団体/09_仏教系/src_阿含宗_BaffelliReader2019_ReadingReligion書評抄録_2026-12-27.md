@@ -7,16 +7,16 @@ tags:
   - "parallel"
 published_at: "2021-06-28"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > 原典URL: https://readingreligion.org/9781350086517/dynamism-and-the-aging-of-a-japanese-new-religion/
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック経由。原典ではない）
-> エビデンス水準: 抄録（convMD抽出は書誌部分中心で書評本文は不完全）。本文主張は検索抜粋スタブと併せて扱い、原文確認済みとしない。convMD抽出テキストは原典そのものではない。画像は保存対象外。
+> 取得経路: 保存ツール（Web取得サービスフォールバック経由。原典ではない）
+> エビデンス水準: 抄録（保存ツールで抽出は書誌部分中心で書評本文は不完全）。本文主張は検索抜粋スタブと併せて扱い、原文確認済みとしない。保存ツールで抽出テキストは原典そのものではない。画像は保存対象外。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://readingreligion.org/9781350086517/dynamism-and-the-aging-of-a-japanese-new-religion/
+> Web取得サービス経由（原典ではない）。原典URL: https://readingreligion.org/9781350086517/dynamism-and-the-aging-of-a-japanese-new-religion/
 
 **_Reading Religion_ [ceased operations](https://aarweb.org/news/important-announcement-reading-religion-to-cease-operations-in-may-2026/) on May 31, 2026, and has transitioned to an archive of book reviews, critical essays, and film reviews. The archive and its maintenance are made possible by the American Academy of Religion and the Henry Luce Foundation.**
 

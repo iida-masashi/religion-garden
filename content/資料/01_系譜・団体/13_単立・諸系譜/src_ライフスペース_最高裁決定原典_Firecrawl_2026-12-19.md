@@ -1,9 +1,9 @@
 ---
 title: "最高裁判所第二小法廷平成17年7月4日決定（シャクティパット事件）判決文PDF"
 source_url: "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-50057.pdf"
-retrieved_via: "Firecrawl scrape/search (api.firecrawl.dev/v2)"
+retrieved_via: "Web取得サービス scrape/search (api.firecrawl.dev/v2)"
 retrieved_at: "2026-12-19"
-note: "Firecrawl経由のテキストは原典ではない。原典URLは source_url を参照。"
+note: "Web取得サービス経由のテキストは原典ではない。原典URLは source_url を参照。"
 evidence_level: "経由取得テキスト（原典ではない。取得経路はretrieved_via参照）"
 ---
 
@@ -13,7 +13,7 @@ evidence_level: "経由取得テキスト（原典ではない。取得経路は
 # 最高裁判所第二小法廷平成17年7月4日決定（シャクティパット事件）判決文PDF
 
 - 原典URL: https://www.courts.go.jp/assets/hanrei/hanrei-pdf-50057.pdf
-- 取得経路: Firecrawl経由（2026-12-19）
+- 取得経路: Web取得サービス経由（2026-12-19）
 - Firecrawl経由のテキストは原典ではない。原典は上記URLで確認すること。
 
 ---

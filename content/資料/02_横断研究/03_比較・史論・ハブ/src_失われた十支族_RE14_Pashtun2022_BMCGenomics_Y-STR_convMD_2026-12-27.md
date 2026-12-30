@@ -9,7 +9,7 @@ author: "Muhammad Salman Ikram; Tahir Mehmood; Allah Rakha; Sareen Akhtar; Muham
 published_at: "2022-11-30"
 ---
 
-> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC9714238/（BMC Genomics 2022、DOI 10.1186/s12864-022-09028-z、PMID 36451116）／取得日 2026-12-27／取得経路 convMD（PMC直接取得）／水準 査読付き学術論文原文（PMC公開版）のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。パキスタン4民族493人（Pathan 122人含む）のY-STR法医学・集団遺伝学であり、イスラエル起源仮説の検証論文ではない。
+> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC9714238/（BMC Genomics 2022、DOI 10.1186/s12864-022-09028-z、PMID 36451116）／取得日 2026-12-27／取得経路 保存ツール（PMC直接取得）／水準 査読付き学術論文原文（PMC公開版）の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。パキスタン4民族493人（Pathan 122人含む）のY-STR法医学・集団遺伝学であり、イスラエル起源仮説の検証論文ではない。
 
 ## Abstract
 

@@ -8,7 +8,7 @@ tags:
 quality_score: 100
 ---
 
-> 取得記録：原典URL http://www.bet-tfila.org/pdf/news-18-w3.pdf／取得日 2026-12-28／取得経路 convMD／水準 学術機関（ヘブライ大学Center for Jewish Art／TU Braunschweig Bet Tfila）調査報告PDFのconvMD抽出テキスト。2段組PDFのため語順に乱れあり。原典そのものではない。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL http://www.bet-tfila.org/pdf/news-18-w3.pdf／取得日 2026-12-28／取得経路 保存ツール／水準 学術機関（ヘブライ大学Center for Jewish Art／TU Braunschweig Bet Tfila）調査報告PDFの保存ツールで抽出テキスト。2段組PDFのため語順に乱れあり。原典そのものではない。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 Informationen der Bet Tfila – Forschungsstelle für jüdische Architektur in Europa

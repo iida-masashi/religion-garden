@@ -10,8 +10,8 @@ quality_score: 100
 
 > 原典URL: https://nanzan-u.repo.nii.ac.jp/record/3936/files/ae8002_13_graf_tim%20.pdf
 > 取得日: 2026-12-27
-> 取得経路: convMD（PDF抽出）
-> エビデンス水準: 学術書評の原文抽出（Asian Ethnology 80/2, 2021, pp.445-446相当）。convMD抽出テキストは原典そのものではない。画像は保存対象外。
+> 取得経路: 保存ツール（PDF抽出）
+> エビデンス水準: 学術書評の原文抽出（Asian Ethnology 80/2, 2021, pp.445-446相当）。保存ツールで抽出テキストは原典そのものではない。画像は保存対象外。
 
 
 reviews | 445 R

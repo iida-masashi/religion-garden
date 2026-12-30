@@ -1,4 +1,4 @@
-> 取得記録：原典URL http://oracc.ub.uni-muenchen.de/atae/durszarrukin/／取得日 2026-12-27／取得経路 convMD／水準：Oracc公式学術解説（ATAE、ミュンヘン大学）本文。ドゥル・シャルキン属州がHalahhu地域を包含したこと、SAA 1 106等の一次文書参照を含む。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL http://oracc.ub.uni-muenchen.de/atae/durszarrukin/／取得日 2026-12-27／取得経路 保存ツール／水準：Oracc公式学術解説（ATAE、ミュンヘン大学）本文。ドゥル・シャルキン属州がHalahhu地域を包含したこと、SAA 1 106等の一次文書参照を含む。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Neo-Assyrian Archival Texts from Dur-Šarrukin"

@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://sj.jst.go.jp/news/202412/n1203-01k.html
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）
+> - 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）
 > - 水準: 公的研究機関解説（JST）。原論文はKim et al. J Hum Genet 2025,70:47-57
-> - 注意: convMD抽出テキストは原典そのものではない。画像は保存対象外として除去した。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。画像は保存対象外として除去した。
 
 ---
 title: "Where did Japanese people come from? The University of Tokyo and Toho University find that immigrants from the Korean Peninsula mixed with Jomon people — Birth of the ancestor of the Japanese"

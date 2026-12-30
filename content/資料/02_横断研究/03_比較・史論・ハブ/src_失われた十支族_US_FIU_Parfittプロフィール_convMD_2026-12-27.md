@@ -2,17 +2,17 @@
 evidence_header: "失われた十支族・アメリカ側調査"
 原典URL: "https://sipa.fiu.edu/people/faculty/religious-studies/parfitt.tudor.html"
 取得日: "2026-12-27"
-取得経路: "convMD直接取得"
+取得経路: "保存ツール直接取得"
 水準: "研究機関（FIU公式プロフィール）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://sipa.fiu.edu/people/faculty/religious-studies/parfitt.tudor.html
 > - 取得日: 2026-12-27
-> - 取得経路: convMD直接取得
+> - 取得経路: 保存ツール直接取得
 > - 水準: 研究機関（FIU公式プロフィール）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Tudor Parfitt"

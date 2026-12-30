@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 公式サイト本文（convMD取得）。原典URL: https://www.in-n-out.com/history。取得日: 2026-12-29。取得経路: convMD。画像は保存対象外のため省略した箇所がある。
+> エビデンス水準: 公式サイト本文（保存ツールで取得）。原典URL: https://www.in-n-out.com/history。取得日: 2026-12-29。取得経路: 保存ツール。画像は保存対象外のため省略した箇所がある。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.in-n-out.com/history
+> Web取得サービス経由（原典ではない）。原典URL: https://www.in-n-out.com/history
 
 [](https://www.in-n-out.com/contact)
 

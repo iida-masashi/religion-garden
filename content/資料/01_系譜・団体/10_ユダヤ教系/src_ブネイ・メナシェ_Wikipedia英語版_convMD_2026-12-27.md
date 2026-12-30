@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> 取得記録：原典URL https://en.wikipedia.org/wiki/Bnei_Menashe／取得日 2026-12-27／取得経路 convMD／水準 二次資料（百科事典）のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://en.wikipedia.org/wiki/Bnei_Menashe／取得日 2026-12-27／取得経路 保存ツール／水準 二次資料（百科事典）の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 Group of self-claimed Jews from northeast India
 

@@ -6,18 +6,18 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!note] エビデンス記録
 > - 原典URL: https://www.islamicity.org/QuranPlus/topic/sabians/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（403のためParallel web_fetchフォールバック）
+> - 取得経路: 保存ツール（403のためWeb取得サービスフォールバック）
 > - エビデンス水準: クルアーン本文・英訳の経由テキスト（原典そのものではない。訳者は同ページ表示による）
-> - convMD取得テキストであり原典そのものではない。
+> - 保存ツールで取得テキストであり原典そのものではない。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.islamicity.org/QuranPlus/topic/sabians/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.islamicity.org/QuranPlus/topic/sabians/
 
 IslamiCity
 

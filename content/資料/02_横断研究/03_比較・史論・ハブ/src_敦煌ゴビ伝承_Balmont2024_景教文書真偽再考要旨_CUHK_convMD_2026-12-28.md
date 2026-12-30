@@ -7,17 +7,17 @@ tags:
   - "parallel"
 published_at: "2026-08-10"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!info] エビデンス情報
 > - 原典URL: https://research.cuhk.edu.hk/en/publications/vrais-ou-faux-de-lauthenticité-des-textes-chrétiens-chinois-du-ha/
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
-> - 水準: 学術論文の書誌・要旨（convMDのParallelフォールバック経由、原典ではない）。9資料中4資料の来歴論争、小島＝20世紀偽作、高楠・富岡文書は中世初期以後の創作困難
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 取得経路: 保存ツール
+> - 水準: 学術論文の書誌・要旨（保存ツールのWeb取得サービスフォールバック経由、原典ではない）。9資料中4資料の来歴論争、小島＝20世紀偽作、高楠・富岡文書は中世初期以後の創作困難
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://research.cuhk.edu.hk/en/publications/vrais-ou-faux-de-lauthenticité-des-textes-chrétiens-chinois-du-ha/
+> Web取得サービス経由（原典ではない）。原典URL: https://research.cuhk.edu.hk/en/publications/vrais-ou-faux-de-lauthenticité-des-textes-chrétiens-chinois-du-ha/
 
 Skip to main navigation Skip to search Skip to main content
 

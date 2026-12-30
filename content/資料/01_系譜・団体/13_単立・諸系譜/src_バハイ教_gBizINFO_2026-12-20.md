@@ -9,7 +9,7 @@ author: "METI; 経済産業省"
 published_at: "2025-01-01"
 ---
 
-> エビデンス水準: gBizINFO（経済産業省）法人ページのconvMD抽出。設立年月日の値は表示されず、事業所情報も空欄だった。取得日: 2026-12-20。取得経路: convMD（一般Web抽出）。convMD経由テキストは原典そのものではない。frontmatterのpublished_atはconvMDの推定値であり原典の公表日として扱わない。 原典URL: https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8011105000728
+> エビデンス水準: gBizINFO（経済産業省）法人ページの保存ツールで抽出。設立年月日の値は表示されず、事業所情報も空欄だった。取得日: 2026-12-20。取得経路: 保存ツール（一般Web抽出）。保存ツール経由テキストは原典そのものではない。冒頭記録のpublished_atは保存ツールの推定値であり原典の公表日として扱わない。 原典URL: https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8011105000728
 
 経済産業省が提供する gBizINFO(Gビズインフォ) は、政府保有の法人情報を法人番号に紐づけてデータ整理を行い、２次利用可能なオープンデータとして情報提供するサイトです。
 

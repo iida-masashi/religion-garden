@@ -6,7 +6,7 @@ tags:
   - "web_clip"
   - "general"
 ---
-> エビデンス記録: 原典URL https://bochibochi-subscription.vercel.app/terms.html ／ 取得日 2026-12-27 ／ 取得経路 convMD（抽出テキストであり原典そのものではない）／ 画像参照は除去した。
+> エビデンス記録: 原典URL https://bochibochi-subscription.vercel.app/terms.html ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（抽出テキストであり原典そのものではない）／ 画像参照は除去した。
 
 
 本規約は、冒険ヴィレッジぼちぼち（以下「当事業者」）が提供する 月額制サブスクリプションサービスの利用条件を定めるものです。

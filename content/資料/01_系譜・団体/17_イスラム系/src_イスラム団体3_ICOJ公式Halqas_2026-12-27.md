@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2017-06-30"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: Parallel経由テキスト（原典ではない、団体公式。直接取得は503）／原典URLはfrontmatterのsource参照。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: Web取得サービス経由テキスト（原典ではない、団体公式。直接取得は503）／原典URLは冒頭記録の原典URL参照。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://islaminjapan.org/services/our-halqas/
+> Web取得サービス経由（原典ではない）。原典URL: https://islaminjapan.org/services/our-halqas/
 
 Our Halqa’s
 

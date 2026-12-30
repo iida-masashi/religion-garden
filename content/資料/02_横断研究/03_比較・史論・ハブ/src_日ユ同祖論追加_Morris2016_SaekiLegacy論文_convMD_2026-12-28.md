@@ -1,9 +1,9 @@
 > エビデンス情報
 > - 原典URL: https://www.journalofacademicperspectives.com/app/download/969973758/Morris_J.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 原文（学術論文PDFのテキスト化。Journal of Academic Perspectives 2016 No.2。佐伯1908年論文の掲載誌・巻号・頁と1911年再録の根拠）
-> - convMD取得テキストは原典そのものではない。
+> - 保存ツールで取得テキストは原典そのものではない。
 
 ---
 
@@ -19,7 +19,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.journalofacademicperspectives.com/app/download/969973758/Morris_J.pdf
+> Web取得サービス経由（原典ではない）。原典URL: https://www.journalofacademicperspectives.com/app/download/969973758/Morris_J.pdf
 
 ## Journal of Academic Perspectives
 

@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://orenstein.net.technion.ac.il/files/2017/11/Orenstein_2013_Population_ChapterBook.pdf／取得日 2026-12-27／取得経路 convMD／水準：学術書章（Technion公開PDF）本文。Broshi & Finkelstein 1992の方法（居住面積×人口密度係数）と鉄器時代II・前800年頃400,000人を二次引用。1992年論文本文そのものではない。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://orenstein.net.technion.ac.il/files/2017/11/Orenstein_2013_Population_ChapterBook.pdf／取得日 2026-12-27／取得経路 保存ツール／水準：学術書章（Technion公開PDF）本文。Broshi & Finkelstein 1992の方法（居住面積×人口密度係数）と鉄器時代II・前800年頃400,000人を二次引用。1992年論文本文そのものではない。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Orenstein_2013_Population_ChapterBook.pdf"

@@ -6,17 +6,17 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!info] エビデンス情報
 > - 原典URL: https://searchworks.stanford.edu/view/5053215
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（Parallelフォールバック）
-> - 水準: 図書館書誌スタブ（Parallel web_fetch経由。書籍本文は未取得、有料購入なし）
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 取得経路: 保存ツール（Web取得サービスフォールバック）
+> - 水準: 図書館書誌スタブ（Web取得サービス経由。書籍本文は未取得、有料購入なし）
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://searchworks.stanford.edu/view/5053215
+> Web取得サービス経由（原典ではない）。原典URL: https://searchworks.stanford.edu/view/5053215
 
 Skip to main content Skip to search
 

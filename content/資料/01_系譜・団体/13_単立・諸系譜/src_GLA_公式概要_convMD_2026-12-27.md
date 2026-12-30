@@ -1,18 +1,18 @@
 ---
-title: "src_GLA_公式概要_convMD_2026-12-27"
+title: "src_GLA_公式概要_保存ツール_2026-12-27"
 source: "https://www.gla.or.jp/outline/"
 created_at: "2026-12-27"
 tags: [evidence]
-evidence_level: "GLA公式サイト本文（主張者側一次発信）。名称・創立・法人成立・主宰／会長／理事長・教典・会員数69,477人（2026年4月1日現在、物故会員18,575人を含む）の確認に限る。convMD取得テキストであり原典そのものではない"
+evidence_level: "GLA公式サイト本文（主張者側一次発信）。名称・創立・法人成立・主宰／会長／理事長・教典・会員数69,477人（2026年4月1日現在、物故会員18,575人を含む）の確認に限る。保存ツールで取得テキストであり原典そのものではない"
 ---
 
-# src_GLA_公式概要_convMD_2026-12-27
+# src_GLA_公式概要_保存ツール_2026-12-27
 
 - 原典URL: https://www.gla.or.jp/outline/
 - 取得日: 2026-12-27
-- 取得経路: convMD（~/workspace/convMD、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli、--output-dir /tmp/groupC_conv 経由で本ファイルへ保存）
-- エビデンス水準: GLA公式サイト本文（主張者側一次発信）。名称・創立・法人成立・主宰／会長／理事長・教典・会員数69,477人（2026年4月1日現在、物故会員18,575人を含む）の確認に限る。convMD取得テキストであり原典そのものではない。
-- 画像リンクはconvMD出力の相対パス（images/）のままで、本資料フォルダへ画像は保存していない。
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli、--output-dir /tmp/groupC_conv 経由で本ファイルへ保存）
+- エビデンス水準: GLA公式サイト本文（主張者側一次発信）。名称・創立・法人成立・主宰／会長／理事長・教典・会員数69,477人（2026年4月1日現在、物故会員18,575人を含む）の確認に限る。保存ツールで取得テキストであり原典そのものではない。
+- 画像リンクは保存ツール出力の相対パス（images/）のままで、本資料フォルダへ画像は保存していない。
 
 # GLAの概要
 

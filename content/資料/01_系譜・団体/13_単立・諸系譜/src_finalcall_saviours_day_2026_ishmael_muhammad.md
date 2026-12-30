@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2026-03-11"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 公式系機関紙資料（The Final Call記事。Parallel web_fetch経由、原典ではない）。原典URL: https://new.finalcall.com/2026/03/11/saviours-day-part-2-message-delivered-by-student-minister-ishmael-muhammad-at-mosque-maryam/。取得日: 2026-12-20。取得経路: convMD（直接取得403のためParallel web_fetchフォールバック）。経由テキストは原典そのものではない。
+> エビデンス水準: 公式系機関紙資料（The Final Call記事。Web取得サービス経由、原典ではない）。原典URL: https://new.finalcall.com/2026/03/11/saviours-day-part-2-message-delivered-by-student-minister-ishmael-muhammad-at-mosque-maryam/。取得日: 2026-12-20。取得経路: 保存ツール（直接取得403のためWeb取得サービスフォールバック）。経由テキストは原典そのものではない。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://new.finalcall.com/2026/03/11/saviours-day-part-2-message-delivered-by-student-minister-ishmael-muhammad-at-mosque-maryam/
+> Web取得サービス経由（原典ではない）。原典URL: https://new.finalcall.com/2026/03/11/saviours-day-part-2-message-delivered-by-student-minister-ishmael-muhammad-at-mosque-maryam/
 
 + [Nation of Islam vs. ADL](https://new.finalcall.com/category/national/noi-vs-adl/)
     + [News/Features](https://new.finalcall.com/category/national/news-features/)

@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2009-10-14"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 評価主体資料（SPLCによるプロフィール。Parallel web_fetch経由、原典ではない。分類・評価はSPLCの立場として分離）。原典URL: https://www.splcenter.org/resources/extremist-files/nation-islam/。取得日: 2026-12-20。取得経路: convMD（直接取得403のためParallel web_fetchフォールバック）。
+> エビデンス水準: 評価主体資料（SPLCによるプロフィール。Web取得サービス経由、原典ではない。分類・評価はSPLCの立場として分離）。原典URL: https://www.splcenter.org/resources/extremist-files/nation-islam/。取得日: 2026-12-20。取得経路: 保存ツール（直接取得403のためWeb取得サービスフォールバック）。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.splcenter.org/resources/extremist-files/nation-islam/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.splcenter.org/resources/extremist-files/nation-islam/
 
 # Nation of Islam
 

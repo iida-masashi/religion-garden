@@ -10,9 +10,9 @@ quality_score: 100
 > [!info] エビデンス情報
 > - 原典URL: https://ccnmtl.columbia.edu/services/dropoff/china_civ_temp/week06/pdfs/religi.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術エッセイPDF原文（Richard Foltz、Columbia配布）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 Encarta Historical Essays reflect the knowledge and insight of leading historians. This collection of essays is assembled to support the National Standards for World History. In this essay, Richard Foltz argues that the dissemination of religions and spiritual beliefs in Asia occurred hand-in-hand with the development of trade along the Silk Road.

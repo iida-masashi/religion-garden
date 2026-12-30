@@ -10,9 +10,9 @@ tags:
 > [!info] エビデンス情報
 > - 原典URL: http://ja.wikipedia.org/wiki/カラ・ホト
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallel web_fetch経由の場合は本文frontmatterのextraction欄参照）
+> - 取得経路: 保存ツール（Web取得サービス経由の場合は本文冒頭記録のextraction欄参照）
 > - 水準: 二次資料・百科事典要約（日本語版）。現地伝承（1372年落城・財宝）を含む
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 [](https://ja.wikipedia.org/wiki/ファイル:Khara-khoto.jpg)

@@ -7,7 +7,7 @@ tags:
   - "general"
 published_at: "2022-04-27"
 ---
-> エビデンス水準: 経由取得テキスト（convMD・原典ではない）。原典URL: https://www.bruderhof.com/history ／ 取得日: 2026-12-20 ／ 取得経路: convMD。経由テキストは原典そのものではない。画像は保存対象外として除去。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
+> エビデンス水準: 経由取得テキスト（保存ツール・原典ではない）。原典URL: https://www.bruderhof.com/history ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール。経由テキストは原典そのものではない。画像は保存対象外として除去。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
 
 
 Founded over a century ago in the small German village of Sannerz, the Bruderhof has been shaped and propelled in part by the political and social events of the Western world. Despite inter-continental migrations and many challenges and changes, we recognize clearly God’s protection and guidance over the years since our beginnings in 1920. Click through the timeline below to see a historical overview of the Bruderhof, from its conception through to the present.

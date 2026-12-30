@@ -8,7 +8,7 @@ tags:
 quality_score: 100
 ---
 
-> 取得記録：原典URL http://mzuhssjournal.in/images/resources/v5n2/hmar.pdf／取得日 2026-12-27／取得経路 convMD／水準 学術誌論文PDFのconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL http://mzuhssjournal.in/images/resources/v5n2/hmar.pdf／取得日 2026-12-27／取得経路 保存ツール／水準 学術誌論文PDFの保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 Vol. V, Issue 2 (December 2019) [http://www.mzuhssjournal.in/](http://www.mzuhssjournal.in/)
 

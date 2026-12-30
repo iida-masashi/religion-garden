@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
-> 取得記録：原典URL http://oracc.museum.upenn.edu/riao/Q006488／取得日 2026-12-27／取得経路 convMD／Oracc RIAo／RINAP 2公式テキスト（Sargon II 007、Q006488、ホルサバード大要約碑文）のconvMD取得テキスト。水準：公式校訂テキスト（翻字・英訳・異本注）。本文23-25行は27,290人・戦車50両、注6に異本4の27,280人、異本5の24,280人とみられる読み。画像参照行は除去した。
+> 取得記録：原典URL http://oracc.museum.upenn.edu/riao/Q006488／取得日 2026-12-27／取得経路 保存ツール／Oracc RIAo／RINAP 2公式テキスト（Sargon II 007、Q006488、ホルサバード大要約碑文）の保存ツールで取得テキスト。水準：公式校訂テキスト（翻字・英訳・異本注）。本文23-25行は27,290人・戦車50両、注6に異本4の27,280人、異本5の24,280人とみられる読み。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: http://oracc.museum.upenn.edu/riao/Q006488
+> Web取得サービス経由（原典ではない）。原典URL: http://oracc.museum.upenn.edu/riao/Q006488
 
 [Oracc:](https://oracc.museum.upenn.edu/) [RIAo — Royal Inscriptions of Assyria online](https://oracc.museum.upenn.edu/riao)
 

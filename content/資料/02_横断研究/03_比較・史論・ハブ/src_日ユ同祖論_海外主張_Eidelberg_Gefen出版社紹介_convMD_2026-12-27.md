@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論・海外研究"
 原典URL: "https://www.gefenpublishing.com/products/the-japanese-and-the-ten-lost-tribes-of-israel?variant=54336676036918&utm_medium=feed&utm_campaign=meta_catalog&utm_content=product_card"
 取得日: "2026-12-27"
-取得経路: "convMD（Parallel web_fetchフォールバック、原典ではない）"
+取得経路: "保存ツール（Web取得サービスフォールバック、原典ではない）"
 水準: "出版社紹介（主張側出版物、本文未取得）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://www.gefenpublishing.com/products/the-japanese-and-the-ten-lost-tribes-of-israel?variant=54336676036918&utm_medium=feed&utm_campaign=meta_catalog&utm_content=product_card
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（Parallel web_fetchフォールバック、原典ではない）
+> - 取得経路: 保存ツール（Web取得サービスフォールバック、原典ではない）
 > - 水準: 出版社紹介（主張側出版物、本文未取得）
 
 ---
@@ -24,7 +24,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.gefenpublishing.com/products/the-japanese-and-the-ten-lost-tribes-of-israel?variant=54336676036918&utm_medium=feed&utm_campaign=meta_catalog&utm_content=product_card
+> Web取得サービス経由（原典ではない）。原典URL: https://www.gefenpublishing.com/products/the-japanese-and-the-ten-lost-tribes-of-israel?variant=54336676036918&utm_medium=feed&utm_campaign=meta_catalog&utm_content=product_card
 
 [RESCUED by Luis Har is now in stock. Order now →](https://www.gefenpublishing.com/products/rescued) Join Our Mailing List
 

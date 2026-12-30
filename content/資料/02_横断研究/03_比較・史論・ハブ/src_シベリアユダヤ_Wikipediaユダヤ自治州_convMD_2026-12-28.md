@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> 取得記録：原典URL https://en.wikipedia.org/wiki/Jewish_Autonomous_Oblast／取得日 2026-12-28／取得経路 convMD／水準 二次資料（Wikipedia英語版）。人口ピーク数値は他資料と食い違いあり未照合。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://en.wikipedia.org/wiki/Jewish_Autonomous_Oblast／取得日 2026-12-28／取得経路 保存ツール／水準 二次資料（Wikipedia英語版）。人口ピーク数値は他資料と食い違いあり未照合。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 Federal subject of Russia in the Far East

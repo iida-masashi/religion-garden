@@ -37,8 +37,8 @@ color: "#4A148C"
 
 | 項目 | 内容 | 水準 |
 |---|---|---|
-| 使命の公式文 | 公式トップは使命を「Gaiaを再び目覚めさせ、その子らを再び結ぶための情報・神話・経験のネットワークを進化させること」と掲げる（要約） | 公式本文（convMD保存） |
-| 会員制度の構造 | 公式サイトの会員メニューには、Seekers（1st RING、Circles 1-3）、Scion Council（2nd RING、Circle 4-6）、Beacon Council（3rd RING、Circle 7-9）の階梯、終身会員、Nest（支部）の新設・ProtoNest申請、聖職者（Minister／Priesthood）申請の各制度が並ぶ。金額は確認範囲に明記がなく未確認である | 公式本文（convMD保存、メニュー構造の確認） |
+| 使命の公式文 | 公式トップは使命を「Gaiaを再び目覚めさせ、その子らを再び結ぶための情報・神話・経験のネットワークを進化させること」と掲げる（要約） | 公式本文（保存済み） |
+| 会員制度の構造 | 公式サイトの会員メニューには、Seekers（1st RING、Circles 1-3）、Scion Council（2nd RING、Circle 4-6）、Beacon Council（3rd RING、Circle 7-9）の階梯、終身会員、Nest（支部）の新設・ProtoNest申請、聖職者（Minister／Priesthood）申請の各制度が並ぶ。金額は確認範囲に明記がなく未確認である | 公式本文（保存済み、メニュー構造の確認） |
 | 運営 | 公式メニューに理事会（Board of Directors）とOberon Zellらの名が掲載される。現行役員の確定はメニュー表示の範囲にとどまる | 公式本文（同上） |
 | 日本接点 | 確認した公式ページに日本のNest・窓口の記載なし。未確認 | 未確認 |
 
@@ -49,9 +49,9 @@ color: "#4A148C"
 
 ## 5. 出典
 
-根拠は[[src_ChurchOfAllWorlds_公式Beltaine2025_convMD_2026-12-27]]（公式ページ、convMD保存）と公式サイト検索抜粋による。取得日は2026-12-27である。検索抜粋水準の項目は原典そのものではなく、逐語照合は未実施である。
+根拠は[[src_ChurchOfAllWorlds_公式Beltaine2025_convMD_2026-12-27|src_ChurchOfAllWorlds_公式Beltaine2025_保存ツール_2026-12-27]]（公式ページ、保存済み）と公式サイト検索抜粋による。取得日は2026-12-27である。検索抜粋水準の項目は原典そのものではなく、逐語照合は未実施である。
 
-根拠は[[src_ChurchOfAllWorlds_公式トップ_convMD_2026-12-27]]（公式トップ、convMD保存）と[[src_ChurchOfAllWorlds_公式会員制度_convMD_2026-12-27]]（公式会員ページ、convMD保存）による。取得日は2026-12-27である。
+根拠は[[src_ChurchOfAllWorlds_公式トップ_convMD_2026-12-27|src_ChurchOfAllWorlds_公式トップ_保存ツール_2026-12-27]]（公式トップ、保存済み）と[[src_ChurchOfAllWorlds_公式会員制度_convMD_2026-12-27|src_ChurchOfAllWorlds_公式会員制度_保存ツール_2026-12-27]]（公式会員ページ、保存済み）による。取得日は2026-12-27である。
 
 ## 6. 関連ノート
 

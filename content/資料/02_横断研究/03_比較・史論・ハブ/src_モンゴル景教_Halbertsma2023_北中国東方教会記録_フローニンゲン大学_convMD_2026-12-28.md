@@ -11,9 +11,9 @@ quality_score: 100
 > [!info] エビデンス情報
 > - 原典URL: https://pure.rug.nl/ws/portalfiles/portal/886193250/PRAOS-1_2-Halbertsma.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術論文PDF抽出（2023年）
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 ## University of Groningen
 

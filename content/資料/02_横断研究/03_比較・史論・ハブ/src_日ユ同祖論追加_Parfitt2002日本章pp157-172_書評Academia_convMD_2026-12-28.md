@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論追加調査（現代・海外受容）"
 原典URL: "https://www.academia.edu/97938368/The_Lost_Tribes_of_Israel_The_History_of_a_Myth"
 取得日: "2026-12-28"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "学術書評（Academia掲載。日本章の頁範囲確認）"
-注記: "convMD取得テキストであり原典そのものではない。"
+注記: "保存ツールで取得テキストであり原典そのものではない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://www.academia.edu/97938368/The_Lost_Tribes_of_Israel_The_History_of_a_Myth
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術書評（Academia掲載。日本章の頁範囲確認）
 
 ---
@@ -25,7 +25,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.academia.edu/97938368/The_Lost_Tribes_of_Israel_The_History_of_a_Myth
+> Web取得サービス経由（原典ではない）。原典URL: https://www.academia.edu/97938368/The_Lost_Tribes_of_Israel_The_History_of_a_Myth
 
 [Academia.edu Academia.edu](https://www.academia.edu/)
 

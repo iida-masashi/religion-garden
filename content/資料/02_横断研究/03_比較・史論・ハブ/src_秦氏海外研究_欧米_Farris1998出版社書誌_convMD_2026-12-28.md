@@ -1,11 +1,11 @@
-# src_秦氏海外研究_欧米_Farris1998出版社書誌_convMD_2026-12-28
+# src_秦氏海外研究_欧米_Farris1998出版社書誌_保存ツール_2026-12-28
 
 - 原典URL: https://uhpress.hawaii.edu/title/sacred-texts-and-buried-treasures-issues-in-the-historical-archaeology-of-ancient-japan/
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）で取得し本ファイル名で保存。画像ファイルは保存対象外として参照を置換した
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）で取得し本ファイル名で保存。画像ファイルは保存対象外として参照を置換した
 - エビデンス水準: 出版社書誌スタブ（著書本文ではない）
 - 書誌・備考: William Wayne Farris, Sacred Texts and Buried Treasures (Univ. of Hawai'i Press, 1998)
-- 注意: convMD変換テキストであり原典PDF/ページそのものではない。引用時は原典URLで照合すること
+- 注意: 変換テキストであり原典PDF/ページそのものではない。引用時は原典URLで照合すること
 
 ---
 

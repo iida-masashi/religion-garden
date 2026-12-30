@@ -9,7 +9,7 @@ tags:
 published_at: "2020-12-21"
 ---
 
-> エビデンス水準: convMD取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 convMD。原典URLはfrontmatterのsource欄。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/04_米国回復主義・ニューソート系/クリスタデルフィアン|クリスタデルフィアン]]
+> エビデンス水準: 保存ツールで取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 保存ツール。原典URLは冒頭記録の原典URL欄。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/04_米国回復主義・ニューソート系/クリスタデルフィアン|クリスタデルフィアン]]
 
 Japan is an archipelago of 6,852 islands. The four largest islands are Honshu, Hokkaido, Kyushu, and Shikoku, which together comprise about ninety-seven percent of Japan’s land area. Japan has the world’s tenth-largest population, with over 126 million people. Japanese society is linguistically and culturally homogeneous. Japan is culturally Buddhism or Shinto, but some 70–80% of the Japanese regularly tell pollsters they do not consider themselves believers in any religion.
 

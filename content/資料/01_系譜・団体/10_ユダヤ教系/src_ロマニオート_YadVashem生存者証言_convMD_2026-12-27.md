@@ -1,10 +1,10 @@
-# エビデンス: src_ロマニオート_YadVashem生存者証言_convMD_2026-12-27.md
+# エビデンス: src_ロマニオート_YadVashem生存者証言_保存ツール_2026-12-27.md
 
 - 原典URL: https://www.yadvashem.org/articles/interviews/batis.html
 - 取得日: 2026-12-27
-- 取得経路: convMD
+- 取得経路: 保存ツール
 - 水準: 公的・研究機関（Yad Vashem）証言・解説本文
-- 注意: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+- 注意: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 
@@ -19,7 +19,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.yadvashem.org/articles/interviews/batis.html
+> Web取得サービス経由（原典ではない）。原典URL: https://www.yadvashem.org/articles/interviews/batis.html
 
 [Homepage: Yad Vashem, World Holocaust Remembrance Center Homepage: Yad Vashem, World Holocaust Remembrance Center](https://www.yadvashem.org/)
 

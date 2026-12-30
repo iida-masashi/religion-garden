@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> 取得記録：原典URL https://en.wikipedia.org/wiki/Mountain_Jews／取得日 2026-12-27／取得経路 convMD（no_proxy指定）／水準 百科事典・補助のみ。十支族伝承は主張として分離。言語学的区別はBorjian書誌・Kopelman2020を優先。convMD取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
+> 取得記録：原典URL https://en.wikipedia.org/wiki/Mountain_Jews／取得日 2026-12-27／取得経路 保存ツール（no_proxy指定）／水準 百科事典・補助のみ。十支族伝承は主張として分離。言語学的区別はBorjian書誌・Kopelman2020を優先。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
 
 Jewish community of eastern and northern Caucasia
 

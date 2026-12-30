@@ -2,13 +2,13 @@
 title: "src_統一飲食追加_ウルグアイVictoriaPlaza_ChristianityToday1997"
 source: "https://www.christianitytoday.com/1997/11/venezuela-restricts-unification-church/"
 取得日: "2026-12-29"
-取得経路: "convMD（no_proxy指定、~/workspace/convMD）"
+取得経路: "保存ツール（no_proxy指定、~/workspace/保存ツール）"
 エビデンス水準: "報道（Christianity Today 1997）原文抽出"
-注記: "convMD抽出本文。画像ファイルは資料フォルダへ複写していない。検索抜粋ではなく保存本文の範囲で引用すること。"
+注記: "保存ツールで抽出本文。画像ファイルは資料フォルダへ複写していない。検索抜粋ではなく保存本文の範囲で引用すること。"
 ---
 
 > 原典URL: https://www.christianitytoday.com/1997/11/venezuela-restricts-unification-church/
-> 取得日: 2026-12-29 / 取得経路: convMD / エビデンス水準: 報道（Christianity Today 1997）原文抽出
+> 取得日: 2026-12-29 / 取得経路: 保存ツール / エビデンス水準: 報道（Christianity Today 1997）原文抽出
 
 ---
 title: "Venezuela Restricts Unification Church"

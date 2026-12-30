@@ -11,9 +11,9 @@ quality_score: 100
 > [!info] エビデンス情報
 > - 原典URL: http://www.billposer.org/Papers/iephm.pdf
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（PDF抽出）
+> - 取得経路: 保存ツール（PDF抽出）
 > - 水準: 学術論文PDF（著者サイト掲載版の抽出。掲載誌・刊年の書誌確認は未了）
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 ## Indo-European Practice and Historical Methodology
 

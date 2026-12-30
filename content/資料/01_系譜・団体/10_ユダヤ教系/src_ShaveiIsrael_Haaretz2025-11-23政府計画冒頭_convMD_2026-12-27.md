@@ -1,17 +1,17 @@
 ---
 原典URL: "https://www.haaretz.com/israel-news/2025-11-23/ty-article/.premium/cabinet-approves-plan-to-bring-remaining-members-of-lost-tribe-from-india-to-israel/0000019a-b1b2-d7d6-ab9f-fdfa4eda0000"
 取得日: "2026-12-27"
-取得経路: "convMD直接取得（有料記事のため冒頭断片のみ）"
+取得経路: "保存ツール直接取得（有料記事のため冒頭断片のみ）"
 水準: "報道冒頭断片。本文は未取得（有料壁）。Shavei Israel不関与の記述は検索抜粋水準にとどまる"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://www.haaretz.com/israel-news/2025-11-23/ty-article/.premium/cabinet-approves-plan-to-bring-remaining-members-of-lost-tribe-from-india-to-israel/0000019a-b1b2-d7d6-ab9f-fdfa4eda0000
 > - 取得日: 2026-12-27
-> - 取得経路: convMD直接取得（有料記事のため冒頭断片のみ）
+> - 取得経路: 保存ツール直接取得（有料記事のため冒頭断片のみ）
 > - 水準: 報道冒頭断片。本文は未取得（有料壁）。Shavei Israel不関与の記述は検索抜粋水準にとどまる
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Cabinet approves plan to bring remaining members of 'lost tribe' from India to Israel"

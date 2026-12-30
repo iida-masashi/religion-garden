@@ -6,7 +6,7 @@ tags:
   - "wikipedia"
   - "ja"
 ---
-> エビデンス記録: 原典URL https://ja.wikipedia.org/wiki/%E5%9D%82%E6%9C%AC%E5%9B%BD%E9%9A%9B%E5%A2%93%E5%9C%B0 ／ 取得日 2026-12-27 ／ 取得経路 convMD（抽出テキストであり原典そのものではない）／ 画像参照は除去した。
+> エビデンス記録: 原典URL https://ja.wikipedia.org/wiki/%E5%9D%82%E6%9C%AC%E5%9B%BD%E9%9A%9B%E5%A2%93%E5%9C%B0 ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（抽出テキストであり原典そのものではない）／ 画像参照は除去した。
 
 
 [](https://ja.wikipedia.org/wiki/ファイル:Aerial_photographs_of_Sakamoto_International_Cemetery_20100508.jpg)

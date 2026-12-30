@@ -11,9 +11,9 @@ published_at: "2024-11-01"
 > [!info] エビデンス情報
 > - 原典URL: http://indike.org/pramana/inf.la.medieval.travel.montecorvino~en-yule
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallel web_fetch経由の場合は本文frontmatterのextraction欄参照）
+> - 取得経路: 保存ツール（Web取得サービス経由の場合は本文冒頭記録のextraction欄参照）
 > - 水準: 一次書簡の英訳転載（Yule訳Cathay and the Way Thither vol.3）。King George記述の根拠
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 # Cathay and the Way Thither, vol. 3 (Letters of John of Monte Corvino)

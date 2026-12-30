@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準・取得記録: 取得日2026-12-28／取得経路convMD（Parallel経由のものはファイル内extraction表示参照、原典ではない）。Palmer, Honorton & Utts (1989) JASPR 83(1):31-49。Parallel経由（原典ではない）。取得範囲は書誌のみで要旨本文はCookie壁のため未取得。要旨内容は検索抜粋水準でのみ確認。原典URLはfrontmatter source参照。
+> エビデンス水準・取得記録: 取得日2026-12-28／取得経路保存ツール（Web取得サービス経由のものはファイル内extraction表示参照、原典ではない）。Palmer, Honorton & Utts (1989) JASPR 83(1):31-49。Web取得サービス経由（原典ではない）。取得範囲は書誌のみで要旨本文はCookie壁のため未取得。要旨内容は検索抜粋水準でのみ確認。原典URLは冒頭記録 source参照。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://psycnet.apa.org/record/1990-06407-001
+> Web取得サービス経由（原典ではない）。原典URL: https://psycnet.apa.org/record/1990-06407-001
 
 Skip to Main Content
 

@@ -7,16 +7,16 @@ tags:
   - "parallel"
 published_at: "2019-05-15"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > 原典URL: https://rirc.or.jp/20th/Rirc20th_overseas2_Inoue.pdf
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック経由。原典ではない）
-> エビデンス水準: 抄録／経由テキスト（国際宗教研究所20周年記念誌・国外編の一部。阿含宗言及箇所を含む）。convMD抽出テキストは原典そのものではない。画像は保存対象外。
+> 取得経路: 保存ツール（Web取得サービスフォールバック経由。原典ではない）
+> エビデンス水準: 抄録／経由テキスト（国際宗教研究所20周年記念誌・国外編の一部。阿含宗言及箇所を含む）。保存ツールで抽出テキストは原典そのものではない。画像は保存対象外。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://rirc.or.jp/20th/Rirc20th_overseas2_Inoue.pdf
+> Web取得サービス経由（原典ではない）。原典URL: https://rirc.or.jp/20th/Rirc20th_overseas2_Inoue.pdf
 
 （公財）国際宗教研究所 宗教情報リサーチセンター
 

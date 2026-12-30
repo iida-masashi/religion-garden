@@ -1,8 +1,8 @@
-# src_ユダヤ教の変遷_Rendsburg1995古代イスラエル宗教_convMD_2026-12-27
+# src_ユダヤ教の変遷_Rendsburg1995古代イスラエル宗教_保存ツール_2026-12-27
 
 - 原典URL: https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/archive/60_Essay_on_Israelite_Religion.pdf
 - 取得日: 2026-12-27
-- 取得経路: convMD直接取得（convMD取得テキストであり原典そのものではない）
+- 取得経路: 保存ツール直接取得（保存ツールで取得テキストであり原典そのものではない）
 - エビデンス水準: 学術論文（1995年、Rutgers大学公開PDF）本文
 
 ---

@@ -5,7 +5,7 @@ created_at: "2026-11-23T17:22:43Z"
 tags:
   - "web_clip"
   - "journal_article"
-note: "PDF を直接ダウンロードし convMD のローカルファイル変換で取得（URL経由の変換では PDF バイナリがそのまま出力されたため）"
+note: "PDF を直接ダウンロードし 保存ツール のローカルファイル変換で取得（URL経由の変換では PDF バイナリがそのまま出力されたため）"
 evidence_level: "Webクリップ（取得経路未記録。原典ではない）"
 ---
 

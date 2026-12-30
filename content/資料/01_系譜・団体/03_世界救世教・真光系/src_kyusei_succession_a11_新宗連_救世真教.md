@@ -1,7 +1,7 @@
 ---
 title: "新日本宗教団体連合会 加盟団体紹介：救世真教"
 source: "http://www.shinshuren.or.jp/orgdetail.php?id=6"
-取得方法: "convMD での取得は Shift_JIS の文字化けのため判読不能だったため、2026-11-24 にブラウザで直接表示したテキストを転記した"
+取得方法: "保存ツール での取得は Shift_JIS の文字化けのため判読不能だったため、2026-11-24 にブラウザで直接表示したテキストを転記した"
 取得日: "2026-11-24"
 tags:
   - "manual_transcription"

@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://www.britannica.com/topic/Eid-al-Adha
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（Parallel web_fetchフォールバック）
+> - 取得経路: 保存ツール（Web取得サービスフォールバック）
 > - エビデンス水準: 学術系事典（Britannica）記事全文
-> - 注意: convMD変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
+> - 注意: 変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
 
 ---
 title: "Eid al-Adha | Meaning, Observances, Hajj, & Traditions | Britannica"
@@ -17,7 +17,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/Eid-al-Adha
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/Eid-al-Adha
 
 [Eid al-Adha](https://www.britannica.com/topic/Eid-al-Adha)
 

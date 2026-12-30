@@ -1,18 +1,18 @@
 ---
-title: "src_日本心霊科学協会_公式協会について_convMD_2026-12-27"
+title: "src_日本心霊科学協会_公式協会について_保存ツール_2026-12-27"
 source: "https://www.shinrei.or.jp/about/"
 created_at: "2026-12-27"
 tags: [evidence]
-evidence_level: "協会公式サイト本文（主張者側一次発信）。目的・沿革の自己記述、主な活動の確認に限る。convMD取得テキストであり原典そのものではない"
+evidence_level: "協会公式サイト本文（主張者側一次発信）。目的・沿革の自己記述、主な活動の確認に限る。保存ツールで取得テキストであり原典そのものではない"
 ---
 
-# src_日本心霊科学協会_公式協会について_convMD_2026-12-27
+# src_日本心霊科学協会_公式協会について_保存ツール_2026-12-27
 
 - 原典URL: https://www.shinrei.or.jp/about/
 - 取得日: 2026-12-27
-- 取得経路: convMD（~/workspace/convMD、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli、--output-dir /tmp/groupC_conv 経由で本ファイルへ保存）
-- エビデンス水準: 協会公式サイト本文（主張者側一次発信）。目的・沿革の自己記述、主な活動の確認に限る。convMD取得テキストであり原典そのものではない。
-- 画像リンクはconvMD出力の相対パス（images/）のままで、本資料フォルダへ画像は保存していない。
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli、--output-dir /tmp/groupC_conv 経由で本ファイルへ保存）
+- エビデンス水準: 協会公式サイト本文（主張者側一次発信）。目的・沿革の自己記述、主な活動の確認に限る。保存ツールで取得テキストであり原典そのものではない。
+- 画像リンクは保存ツール出力の相対パス（images/）のままで、本資料フォルダへ画像は保存していない。
 
 日本心霊科学協会のシンボルマークは、協会の理念である「全き霊性の追求」と「心霊科学の普及」を象徴するものとしてデザインされています。
 

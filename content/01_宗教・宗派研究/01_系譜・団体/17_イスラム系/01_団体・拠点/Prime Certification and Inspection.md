@@ -19,8 +19,8 @@ PCICはPrime Certification And Inspection Company Ltdの略である。2020年10
 
 | 項目 | 内容 | 典拠 |
 |---|---|---|
-| 正式名称 | PRIME CERTIFICATION AND INSPECTION COMPANY LTD. JAPAN（EIAC認定証の表記） | [[src_イスラム次回_PCIC_EIAC認定証HBN-CB-055_2026-12-27]]（UAE公的機関認定証、Parallel経由テキスト） |
-| 日本法人 | Prime Certification and Inspection株式会社。法人番号9040001110158、本店は千葉県千葉市中央区松波2丁目6番2号CICCビル5階とgBizINFO検索結果が示す。保存したgBizINFO抽出は法人名見出しが欠落し、事業所表（被保険者数1人）のみ確認できるため、法人番号と本店は検索抜粋水準である | [[src_イスラム次回_PCIC_gBizINFO日本法人_2026-12-27]]（公的機関原文の部分抽出、convMD） |
+| 正式名称 | PRIME CERTIFICATION AND INSPECTION COMPANY LTD. JAPAN（EIAC認定証の表記） | [[src_イスラム次回_PCIC_EIAC認定証HBN-CB-055_2026-12-27]]（UAE公的機関認定証、Web取得サービス経由テキスト） |
+| 日本法人 | Prime Certification and Inspection株式会社。法人番号9040001110158、本店は千葉県千葉市中央区松波2丁目6番2号CICCビル5階とgBizINFO検索結果が示す。保存したgBizINFO抽出は法人名見出しが欠落し、事業所表（被保険者数1人）のみ確認できるため、法人番号と本店は検索抜粋水準である | [[src_イスラム次回_PCIC_gBizINFO日本法人_2026-12-27]]（公的機関原文の部分抽出、保存ツール） |
 | 所在地の一致 | EIAC認定証の住所（千葉市中央区松波2-6-2 CICCビル5F）と日本法人の本店所在地が一致する。同ビル5階には [[日本アジアハラール協会]] も所在するが、両者の組織関係は未確認であり、住所の一致から関係を推測しない | EIAC認定証、日本アジアハラール協会公式（検索抜粋） |
 | 混同注意 | フィリピンのPrime Certification and Inspection Asia Pacific Inc.は別法人であり、日本拠点の認定・実績と混ぜない | 検索結果の同定 |
 
@@ -42,8 +42,8 @@ PCICはPrime Certification And Inspection Company Ltdの略である。2020年10
 
 | 資料 | 区分 | 水準 | 保存先 |
 |---|---|---|---|
-| EIAC認定証HBN-CB-055 | 海外公的機関 | Parallel経由テキスト（原典そのものではない） | [[src_イスラム次回_PCIC_EIAC認定証HBN-CB-055_2026-12-27]] |
-| gBizINFO（法人番号9040001110158） | 公的機関 | 原文の部分抽出（convMD変換、見出し欠落） | [[src_イスラム次回_PCIC_gBizINFO日本法人_2026-12-27]] |
+| EIAC認定証HBN-CB-055 | 海外公的機関 | Web取得サービス経由テキスト（原典そのものではない） | [[src_イスラム次回_PCIC_EIAC認定証HBN-CB-055_2026-12-27]] |
+| gBizINFO（法人番号9040001110158） | 公的機関 | 原文の部分抽出（保存ツール変換、見出し欠落） | [[src_イスラム次回_PCIC_gBizINFO日本法人_2026-12-27]] |
 | 農水省ハラール認証団体調査（2020年10月時点） | 公的委託調査 | 原文（既存保存） | [[src_イスラム団体_農水省ハラール認証団体調査2021_2026-12-25]] |
 | 未取得記録 | 所在調査 | 取得失敗の記録 | [[src_イスラム次回_アッサラームJDC_EHCPCIC_未取得記録_2026-12-27]] |
 

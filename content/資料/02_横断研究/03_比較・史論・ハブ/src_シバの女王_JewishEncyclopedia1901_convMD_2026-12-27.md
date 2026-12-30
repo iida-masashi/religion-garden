@@ -1,11 +1,11 @@
 ---
 原典URL: https://www.studylight.org/encyclopedias/eng/tje/s/sheba-queen-of.html
 取得日: 2026-12-27
-取得経路: convMD
+取得経路: 保存ツール
 エビデンス水準: 二次資料（1901年事典）本文の転載
 ---
 
-> convMD取得テキストであり、原典そのものではない。
+> 保存ツールで取得テキストであり、原典そのものではない。
 
 ---
 title: "Sheba, Queen of - The 1901 Jewish Encyclopedia  - "
@@ -18,7 +18,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.studylight.org/encyclopedias/eng/tje/s/sheba-queen-of.html
+> Web取得サービス経由（原典ではない）。原典URL: https://www.studylight.org/encyclopedias/eng/tje/s/sheba-queen-of.html
 
 [StudyL ı ght](https://www.studylight.org/) .org Plug in, Turn on and Be En light ened!
 

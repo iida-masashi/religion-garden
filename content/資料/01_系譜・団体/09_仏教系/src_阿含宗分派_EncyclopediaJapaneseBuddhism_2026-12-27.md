@@ -12,9 +12,9 @@ evidence_level: "事典・二次資料（Encyclopedia.com掲載の事典項目�
 
 > 原典URL: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/japanese-buddhism-0
 > 取得日: 2026-12-27
-> 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）
+> 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）
 > エビデンス水準: 事典・二次資料（Encyclopedia.com掲載の事典項目。阿含宗の海外拠点と麻原・新実の初期訓練に言及）
-> 注意: convMD抽出テキストであり、原典そのものではない。
+> 注意: 保存ツールで抽出テキストであり、原典そのものではない。
 
 # Japanese Buddhism
 

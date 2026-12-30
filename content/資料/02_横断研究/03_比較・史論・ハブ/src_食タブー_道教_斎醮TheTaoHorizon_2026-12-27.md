@@ -2,8 +2,8 @@
 
 - 原典URL: https://thetaohorizon.com/en/wanxiang/blessings-rituals/meaning-taoist-fasts-offerings-liturgy
 - 取得日: 2026-12-27
-- 取得経路: convMD（no_proxy指定）による抽出。経由テキストは原典そのものではない。
-- エビデンス水準: 二次解説本文（convMD抽出）
+- 取得経路: 保存ツール（no_proxy指定）による抽出。経由テキストは原典そのものではない。
+- エビデンス水準: 二次解説本文（保存ツールで抽出）
 - 用途・留保: 斎の意味、全真派常時菜食・正一派朔望等菜食の記述。
 - 対象: 各教団の食の教義・タブー比較（インド系・東アジア系増補）
 

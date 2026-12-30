@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://en.wikipedia.org/wiki/Ten_Lost_Tribes
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）
+> - 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）
 > - 水準: 百科事典本文（二次資料）
-> - 注意: convMD抽出テキストは原典そのものではない。画像は保存対象外として除去した。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。画像は保存対象外として除去した。
 
 ---
 title: "Ten Lost Tribes"

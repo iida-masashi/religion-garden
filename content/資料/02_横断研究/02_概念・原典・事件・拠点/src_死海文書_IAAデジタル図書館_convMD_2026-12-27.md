@@ -1,11 +1,11 @@
 ---
 原典URL: https://iaa-dss.appspot.com/about-the-project/the-digital-library
 取得日: 2026-12-27
-取得経路: convMD
+取得経路: 保存ツール
 エビデンス水準: 公的機関（イスラエル考古学庁）公式解説本文
 ---
 
-> convMD取得テキストであり、原典そのものではない。
+> 保存ツールで取得テキストであり、原典そのものではない。
 
 ---
 ---

@@ -8,7 +8,7 @@ tags:
 published_at: "2000-01-01"
 ---
 
-> エビデンス水準: 公的博物館解説（Smithsonian National Museum of African American History and Culture系Searchable Museum。本文抽出）。原典URL: https://www.searchablemuseum.com/do-for-self-the-nation-of-islams-economic-program/。取得日: 2026-12-20。取得経路: convMD直接取得。経由テキストは原典そのものではない。
+> エビデンス水準: 公的博物館解説（Smithsonian National Museum of African American History and Culture系Searchable Museum。本文抽出）。原典URL: https://www.searchablemuseum.com/do-for-self-the-nation-of-islams-economic-program/。取得日: 2026-12-20。取得経路: 保存ツール直接取得。経由テキストは原典そのものではない。
 
 [Skip to Content](https://www.searchablemuseum.com/do-for-self-the-nation-of-islams-economic-program/#main)
 

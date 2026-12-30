@@ -9,7 +9,7 @@ author: "World Jewish Congress"
 published_at: "2026-01-01"
 ---
 
-> 取得記録：原典URL http://www.worldjewishcongress.org/en/about/communities/KG／取得日 2026-12-27／取得経路 convMD（no_proxy指定）／水準 宗教・共同体団体（WJC）補助。DellaPergola推計は2009年。convMD取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
+> 取得記録：原典URL http://www.worldjewishcongress.org/en/about/communities/KG／取得日 2026-12-27／取得経路 保存ツール（no_proxy指定）／水準 宗教・共同体団体（WJC）補助。DellaPergola推計は2009年。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
 
 The approximately 400 Jews of Kyrgyzstan are concentrated in Bishkek (Frunze), the capital. They constitute a relatively new community – nearly all of them have migrated to the country after the Russian Revolution or as evacuees or refugees from European Russia during World War II. The affiliate of the World Jewish Congress in Kyrgyzstan is the Jewish Community of Kyrgyzstan.
 

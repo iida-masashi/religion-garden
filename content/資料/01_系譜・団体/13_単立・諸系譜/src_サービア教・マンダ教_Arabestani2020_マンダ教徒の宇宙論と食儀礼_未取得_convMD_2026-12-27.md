@@ -11,9 +11,9 @@ published_at: "2026-12-26"
 > [!note] エビデンス記録
 > - 原典URL: https://journals.openedition.org/assr/pdf/50397
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 未取得（bot確認画面のみ。本文はCairn経由で別途保存）
-> - convMD取得テキストであり原典そのものではない。
+> - 保存ツールで取得テキストであり原典そのものではない。
 
 
 Loading...

@@ -2,10 +2,10 @@
 title: "src_Chabad House of Japan_現行確認_2026-12-29"
 source: "https://chabadjapan.org/about/"
 created_at: "2026-12-29"
-evidence_level: "公式ページ本文（convMD抽出）"
+evidence_level: "公式ページ本文（保存ツールで抽出）"
 ---
 
-> エビデンス水準: 公式ページ本文（convMD抽出）。原典URL: https://chabadjapan.org/about/。取得日: 2026-12-29。取得経路: convMD。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad House of Japan|Chabad House of Japan]]。
+> エビデンス水準: 公式ページ本文（保存ツールで抽出）。原典URL: https://chabadjapan.org/about/。取得日: 2026-12-29。取得経路: 保存ツール。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/10_ユダヤ教系/05_日本拠点・シナゴーグ/Chabad House of Japan|Chabad House of Japan]]。
 
 
 Chabad Tokyo Jewish community center of Tokyo Japan

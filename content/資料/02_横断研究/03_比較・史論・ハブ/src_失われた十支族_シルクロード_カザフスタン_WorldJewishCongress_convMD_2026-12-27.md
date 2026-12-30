@@ -9,7 +9,7 @@ author: "World Jewish Congress"
 published_at: "2025-03-27"
 ---
 
-> 取得記録：原典URL http://www.worldjewishcongress.org/en/about/communities/KZ／取得日 2026-12-27／取得経路 convMD（no_proxy指定）／水準 宗教・共同体団体（WJC）補助。DellaPergola推計は2009年。convMD取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
+> 取得記録：原典URL http://www.worldjewishcongress.org/en/about/communities/KZ／取得日 2026-12-27／取得経路 保存ツール（no_proxy指定）／水準 宗教・共同体団体（WJC）補助。DellaPergola推計は2009年。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
 
 Today, approximately 2,500 Jews live in Kazakhstan, who are mostly Russian-speaking and identify with Russian culture. Approximately 2,000 are Bukharian and Tat (Mountain Jews). Almaty is the main Jewish center in the country. The Kazakh Jewish community is stable and organized, spread out to places such as Karaganda, Chimket, Astana, Semiplatinsk, Kokchetav, Dzhamboul, Aktyubinsk, Petropavlovsk, and several smaller villages. More than 20 Jewish organizations, both secular and religious, currently work to improve Jewish religious and cultural life.
 

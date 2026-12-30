@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論追加調査（現代・海外受容）"
 原典URL: "https://www.toho.or.jp/wp-content/uploads/2025/07/86a813b17d2bdf3d52d59da9a0f721af.pdf"
 取得日: "2026-12-28"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "学術団体サイト掲載の書評（クラウタウ本の要約。池田栄・山本七平・手島郁郎の位置づけ）"
-注記: "convMD取得テキストであり原典そのものではない。"
+注記: "保存ツールで取得テキストであり原典そのものではない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://www.toho.or.jp/wp-content/uploads/2025/07/86a813b17d2bdf3d52d59da9a0f721af.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術団体サイト掲載の書評（クラウタウ本の要約。池田栄・山本七平・手島郁郎の位置づけ）
 
 ---
@@ -24,7 +24,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.toho.or.jp/wp-content/uploads/2025/07/86a813b17d2bdf3d52d59da9a0f721af.pdf
+> Web取得サービス経由（原典ではない）。原典URL: https://www.toho.or.jp/wp-content/uploads/2025/07/86a813b17d2bdf3d52d59da9a0f721af.pdf
 
 講評 オリオン・クラウタウ『隠された聖徳太子―近現代日本の偽史とオカルト文化』
 

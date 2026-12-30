@@ -2,16 +2,16 @@
 evidence_header: "失われた十支族・主張集団と思想系譜"
 原典URL: "http://www.timesofisrael.com/in-kenyas-highlands-a-jewish-community-struggles-for-recognition/"
 取得日: "2026-12-27"
-取得経路: "convMD（直接取得、失敗時はParallel web_fetchフォールバック）"
-水準: "報道記事（Parallel web_fetch経由のconvMD取得テキスト、原典ではない）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
+取得経路: "保存ツール（直接取得、失敗時はWeb取得サービスフォールバック）"
+水準: "報道記事（Web取得サービス経由の保存ツールで取得テキスト、原典ではない）"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: http://www.timesofisrael.com/in-kenyas-highlands-a-jewish-community-struggles-for-recognition/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - 水準: 報道記事（Parallel web_fetch経由のconvMD取得テキスト、原典ではない）
+> - 取得経路: 保存ツール
+> - 水準: 報道記事（Web取得サービス経由の保存ツールで取得テキスト、原典ではない）
 
 ---
 title: "In Kenya's highlands, a Jewish community struggles for recognition | The Times of Israel"
@@ -25,7 +25,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: http://www.timesofisrael.com/in-kenyas-highlands-a-jewish-community-struggles-for-recognition/
+> Web取得サービス経由（原典ではない）。原典URL: http://www.timesofisrael.com/in-kenyas-highlands-a-jewish-community-struggles-for-recognition/
 
 ×
 

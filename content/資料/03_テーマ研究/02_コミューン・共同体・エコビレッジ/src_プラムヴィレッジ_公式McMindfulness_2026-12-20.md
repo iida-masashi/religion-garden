@@ -8,7 +8,7 @@ tags:
 author: "Plum Village App Team"
 published_at: "2020-10-10"
 ---
-> エビデンス水準: 経由取得テキスト（convMD・原典ではない）。原典URL: https://plumvillage.app/what-is-mcmindfulness/ ／ 取得日: 2026-12-20 ／ 取得経路: convMD。経由テキストは原典そのものではない。画像は保存対象外として除去。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
+> エビデンス水準: 経由取得テキスト（保存ツール・原典ではない）。原典URL: https://plumvillage.app/what-is-mcmindfulness/ ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール。経由テキストは原典そのものではない。画像は保存対象外として除去。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
 
 
 *Based on an interview with [Brother Phap Dung](https://plumvillage.org/monastics/dharma-teachers/br-phap-dung/), a senior Plum Village Dharma teacher, we explore the question: “What is McMindfulness?*“

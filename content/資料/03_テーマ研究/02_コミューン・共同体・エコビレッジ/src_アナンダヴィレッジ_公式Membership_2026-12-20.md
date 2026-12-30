@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2010-09-07"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
-> エビデンス水準: 経由取得テキスト（Parallel web_fetch経由・原典ではない）。原典URL: https://anandavillage.org/home/becoming-a-member/ ／ 取得日: 2026-12-20 ／ 取得経路: convMD（Parallel web_fetchフォールバック）。経由テキストは原典そのものではない。画像は保存対象外として除去。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
+> エビデンス水準: 経由取得テキスト（Web取得サービス経由・原典ではない）。原典URL: https://anandavillage.org/home/becoming-a-member/ ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール（Web取得サービスフォールバック）。経由テキストは原典そのものではない。画像は保存対象外として除去。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://anandavillage.org/home/becoming-a-member/
+> Web取得サービス経由（原典ではない）。原典URL: https://anandavillage.org/home/becoming-a-member/
 
 [](https://anandavillage.org/) [Home](https://anandavillage.org/)
 

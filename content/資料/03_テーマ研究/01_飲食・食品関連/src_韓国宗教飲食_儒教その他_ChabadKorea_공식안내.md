@@ -2,8 +2,8 @@
 
 - 原典URL: https://chabadkorea.com/en/visitor-information/
 - 取得日: 2026-12-29
-- 取得経路: convMD（~/workspace/convMD、no_proxy指定、--output-dir経由で保存後に本ファイル名へ配置。画像リンクは未保存のため除去）
-- エビデンス水準: 団体公式サイト・原文抽出（convMD）
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy指定、--output-dir経由で保存後に本ファイル名へ配置。画像リンクは未保存のため除去）
+- エビデンス水準: 団体公式サイト・原文抽出（保存ツール）
 - 韓国語原文（要点）: Our Chabad House has an amazing restaurant. Open Sunday-Thursday till 9PM (Except Jewish Holidays). Delivery available in Seoul and nationwide.
 - 日本語訳（要点）: Chabad House内にレストラン、日曜-木曜21時まで（ユダヤ祝日除く）、ソウル・全国配送可と公式案内。
 

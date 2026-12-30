@@ -1,8 +1,8 @@
 > 原典URL: http://www.worldjewishcongress.org/en/about/communities/TH
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック経由を含む）
+> 取得経路: 保存ツール（Web取得サービスフォールバック経由を含む）
 > 水準: 団体公式ページ本文（WJC。約200人、DellaPergola 2015年200-400人）
-> 注: convMD取得テキストであり原典そのものではない。ローカル画像参照は除去した。
+> 注: 保存ツールで取得テキストであり原典そのものではない。ローカル画像参照は除去した。
 
 ---
 

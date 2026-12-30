@@ -8,7 +8,7 @@ tags:
 published_at: "2017-01-01"
 ---
 
-> 取得記録：原典URL https://www.jhse.org/pre-2015articles/the-jewish-presence-in-imperial-china／取得日 2026-12-27／取得経路 convMD（Parallelフォールバック経由のものはfrontmatterに明記）／水準 学術団体サイト掲載論文（Michael Loewe）のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://www.jhse.org/pre-2015articles/the-jewish-presence-in-imperial-china／取得日 2026-12-27／取得経路 保存ツール（Web取得サービスフォールバック経由のものは冒頭記録に明記）／水準 学術団体サイト掲載論文（Michael Loewe）の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 .png>)

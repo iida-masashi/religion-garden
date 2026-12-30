@@ -6,18 +6,18 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!info] エビデンス情報
 > 原典URL: https://biblejapan.work/wp-content/uploads/2015/01/f87d7a25bad702c5115c59021eb8c2c0.pdf
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック）
-> 水準: 主張側団体パンフレット（Parallel経由抽出・図版欠落）
-> 留保: Parallel経由テキストは原典そのものではない。 convMD取得テキストは原典そのものではない。主張側の解釈であり事実として扱わない。
+> 取得経路: 保存ツール（Web取得サービスフォールバック）
+> 水準: 主張側団体パンフレット（Web取得サービス経由抽出・図版欠落）
+> 留保: Parallel経由テキストは原典そのものではない。 保存ツールで取得テキストは原典そのものではない。主張側の解釈であり事実として扱わない。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://biblejapan.work/wp-content/uploads/2015/01/f87d7a25bad702c5115c59021eb8c2c0.pdf
+> Web取得サービス経由（原典ではない）。原典URL: https://biblejapan.work/wp-content/uploads/2015/01/f87d7a25bad702c5115c59021eb8c2c0.pdf
 
 _Mare Internum_
 

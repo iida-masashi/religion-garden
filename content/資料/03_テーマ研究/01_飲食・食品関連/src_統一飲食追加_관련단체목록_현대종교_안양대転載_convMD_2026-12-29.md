@@ -2,10 +2,10 @@
 evidence_header:
   原典URL: "https://www.anyang.ac.kr/christian/community/notice.do?articleNo=28663&mode=view&title=%EC%9D%B4%EB%8B%A8"
   取得日: "2026-12-29"
-  取得経路: "convMD（no_proxy指定、uv run python -m convmd.cli）"
+  取得経路: "保存ツール（no_proxy指定、uv run python -m convmd.cli）"
   エビデンス水準: "二次一覧抽出（批判側資料）"
   資料名: "現代宗教関連団体一覧（安養大学転載）"
-  注記: "convMD抽出テキストであり原典そのものではない。画像リンクは抽出先相対パスの場合がある"
+  注記: "保存ツールで抽出テキストであり原典そのものではない。画像リンクは抽出先相対パスの場合がある"
 ---
 
 ---

@@ -11,9 +11,9 @@ published_at: "2024-11-01"
 > [!info] エビデンス情報
 > - 原典URL: https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/htmlsheet/toshi01.html
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 自治体解説（京都市）
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 | ![](images/listn_b4b701bf.gif) 知る ![上へ](images/topn_b31dda90.gif) ![](images/listn_b4b701bf.gif) 歩く・見る ![上へ](images/topn_b31dda90.gif) (c) 2003-2008 京都市 | 
 

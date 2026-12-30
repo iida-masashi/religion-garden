@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得記録：原典URL https://www.tandfonline.com/doi/full/10.1080/00758914.2026.2663758／取得日 2026-12-27／取得経路 convMD（Parallel web_fetchフォールバック経由）／水準 査読付き学術論文原文（オープンアクセス）のParallel経由取得テキスト。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://www.tandfonline.com/doi/full/10.1080/00758914.2026.2663758／取得日 2026-12-27／取得経路 保存ツール（Web取得サービスフォールバック経由）／水準 査読付き学術論文原文（オープンアクセス）のWeb取得サービス経由取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.tandfonline.com/doi/full/10.1080/00758914.2026.2663758
+> Web取得サービス経由（原典ではない）。原典URL: https://www.tandfonline.com/doi/full/10.1080/00758914.2026.2663758
 
 [Advanced search](https://www.tandfonline.com/search/advanced)
 

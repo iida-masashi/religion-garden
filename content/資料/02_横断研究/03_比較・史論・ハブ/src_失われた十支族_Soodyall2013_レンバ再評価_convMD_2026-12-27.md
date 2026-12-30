@@ -9,7 +9,7 @@ author: "H Soodyall"
 published_at: "2013-12-01"
 ---
 
-> 取得記録：原典URL https://scielo.org.za/scielo.php?script=sci_arttext&pid=S0256-95742013001200044&lng=es&nrm=iso／取得日 2026-12-27／取得経路 convMD／水準 学術論文原文のconvMD取得テキスト。原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://scielo.org.za/scielo.php?script=sci_arttext&pid=S0256-95742013001200044&lng=es&nrm=iso／取得日 2026-12-27／取得経路 保存ツール／水準 学術論文原文の保存ツールで取得テキスト。原典そのものではない。画像参照は除去した。
 
 
 ## Servicios Personalizados

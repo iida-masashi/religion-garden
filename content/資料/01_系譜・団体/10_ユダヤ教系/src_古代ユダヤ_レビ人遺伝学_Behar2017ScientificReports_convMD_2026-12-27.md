@@ -1,8 +1,8 @@
 > 原典URL: https://www.nature.com/articles/s41598-017-14761-7
 > 取得日: 2026-12-27
-> 取得経路: convMD
-> 水準: 査読付き論文本文のconvMD取得テキスト
-> 注: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得経路: 保存ツール
+> 水準: 査読付き論文本文の保存ツールで取得テキスト
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "The genetic variation in the R1a clade among the Ashkenazi Levites’ Y chromosome | Scientific Reports"
@@ -16,7 +16,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.nature.com/articles/s41598-017-14761-7
+> Web取得サービス経由（原典ではない）。原典URL: https://www.nature.com/articles/s41598-017-14761-7
 
 Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
 the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in

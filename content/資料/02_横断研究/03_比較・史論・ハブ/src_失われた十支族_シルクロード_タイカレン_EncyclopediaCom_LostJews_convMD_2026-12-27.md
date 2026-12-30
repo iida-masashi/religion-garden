@@ -9,7 +9,7 @@ author: "Encyclopaedia Judaica"
 published_at: "2000-03-01"
 ---
 
-> 取得記録：原典URL https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/burma／取得日 2026-12-27／取得経路 convMD／水準 学術百科事典項目（Fischel/Parfitt）原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/burma／取得日 2026-12-27／取得経路 保存ツール／水準 学術百科事典項目（Fischel/Parfitt）原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 # Burma
 

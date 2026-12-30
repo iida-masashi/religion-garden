@@ -2,11 +2,11 @@
 evidence_for: ドルーズ派
 original_url: "https://www.pewresearch.org/religious-landscape-study/2016/03/08/muslim-and-christian-beliefs-and-practices/"
 retrieved: "2026-12-27"
-route: "convMD（直接抽出）"
-evidence_level: "調査機関公表報告章のconvMD抽出"
+route: "保存ツール（直接抽出）"
+evidence_level: "調査機関公表報告章の保存ツールで抽出"
 ---
 
-> エビデンス記録：原典URL https://www.pewresearch.org/religious-landscape-study/2016/03/08/muslim-and-christian-beliefs-and-practices/ ／ 取得日 2026-12-27 ／ 取得経路 convMD（直接抽出） ／ エビデンス水準：調査機関公表報告章のconvMD抽出。本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> エビデンス記録：原典URL https://www.pewresearch.org/religious-landscape-study/2016/03/08/muslim-and-christian-beliefs-and-practices/ ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（直接抽出） ／ エビデンス水準：調査機関公表報告章の保存ツールで抽出。本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "6\\. Muslim and Christian beliefs and practices"

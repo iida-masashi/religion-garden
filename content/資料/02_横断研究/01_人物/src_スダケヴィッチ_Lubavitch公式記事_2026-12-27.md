@@ -9,7 +9,7 @@ author: "Zalman Nelson"
 published_at: "2009-05-26"
 ---
 
-> エビデンス水準: 団体国際本部サイト記事（2009年）。原典URL: https://www.lubavitch.com/chabad-reaches-out-to-japans-jewish-inmates/。取得日: 2026-12-27。取得経路: convMD（convMD変換テキストであり原典そのものではない）。画像は保存対象外として除去した。 留保: 数値は記事時点の記述。
+> エビデンス水準: 団体国際本部サイト記事（2009年）。原典URL: https://www.lubavitch.com/chabad-reaches-out-to-japans-jewish-inmates/。取得日: 2026-12-27。取得経路: 保存ツール（変換テキストであり原典そのものではない）。画像は保存対象外として除去した。 留保: 数値は記事時点の記述。
 
 **(lubavitch.com)** It’s two days before Shavuot, and Rabbi **Mendy Sudakevich** has just returned from visiting several prisons in Tokyo. “I’ve got one more to go today.” he tells lubavitch.com in a phone interview. At 7:30 a.m. Wednesday morning, he needs to be at another prison, to advocate on behalf of a Jewish prisoner’s religious needs.
 

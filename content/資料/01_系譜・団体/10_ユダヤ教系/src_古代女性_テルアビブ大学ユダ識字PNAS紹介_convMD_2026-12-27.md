@@ -6,18 +6,18 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://english.tau.ac.il//node/1915
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 研究機関（大学）による査読論文紹介
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://english.tau.ac.il//node/1915
+> Web取得サービス経由（原典ではない）。原典URL: https://english.tau.ac.il//node/1915
 
 * Top menu
 * Main menu

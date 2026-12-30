@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD（Parallel web_fetchフォールバック経由テキスト、原典ではない）／エビデンス水準: 団体公式（自己説明）。反過激主義・慈善登録の主張／原典URLはfrontmatterのsource参照。
+> 取得日: 2026-12-27／取得経路: 保存ツール（Web取得サービスフォールバック経由テキスト、原典ではない）／エビデンス水準: 団体公式（自己説明）。反過激主義・慈善登録の主張／原典URLは冒頭記録の原典URL参照。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://minhaj.uk/about.html
+> Web取得サービス経由（原典ではない）。原典URL: https://minhaj.uk/about.html
 
 🚧
 

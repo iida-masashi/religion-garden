@@ -10,9 +10,9 @@ tags:
 > [!note] エビデンス情報
 > - 原典URL: https://en.wikipedia.org/wiki/The_Lord%27s_Release
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 二次資料（百科、解釈史）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 Obligation of releasing debts in Deuteronomy

@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論追加調査（現代・海外受容）"
 原典URL: "https://jewishvirtuallibrary.org/makuya"
 取得日: "2026-12-28"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "事典項目転載（Encyclopaedia Judaica 2007。会員数約5万は当時の表示で現行値ではない）"
-注記: "convMD取得テキストであり原典そのものではない。"
+注記: "保存ツールで取得テキストであり原典そのものではない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://jewishvirtuallibrary.org/makuya
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 事典項目転載（Encyclopaedia Judaica 2007。会員数約5万は当時の表示で現行値ではない）
 
 ---

@@ -131,8 +131,8 @@ TMは、インドの瞑想伝統を「科学」の言語で再包装して西洋
 
 | 資料 | 水準 | URL | 取得日 |
 | :--- | :--- | :--- | :--- |
-| [[src_超越瞑想_公式トップ_2026-12-27]] | 原文（convMD抽出） | https://maharishi.or.jp/ | 2026-12-27 |
-| [[src_超越瞑想_国税庁法人番号_2026-12-27]] | 原文（convMD抽出） | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7060005007441 | 2026-12-27 |
+| [[src_超越瞑想_公式トップ_2026-12-27]] | 原文（保存ツールで抽出） | https://maharishi.or.jp/ | 2026-12-27 |
+| [[src_超越瞑想_国税庁法人番号_2026-12-27]] | 原文（保存ツールで抽出） | https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=7060005007441 | 2026-12-27 |
 | [[src_超越瞑想_Wikipedia]] | 二次資料 | https://ja.wikipedia.org/wiki/超越瞑想 | 既保存 |
 
 旧公式ページ /tm/contact/ は2026-12-27に404で未取得。

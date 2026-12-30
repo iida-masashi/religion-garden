@@ -2,17 +2,17 @@
 evidence_header: "失われた十支族・アメリカ側調査"
 原典URL: "https://news.cornell.edu/stories/2020/10/book-examines-black-jewish-indigeneity-south-africa"
 取得日: "2026-12-27"
-取得経路: "convMD直接取得"
+取得経路: "保存ツール直接取得"
 水準: "研究機関（Cornell公式紹介。著書本文ではない）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://news.cornell.edu/stories/2020/10/book-examines-black-jewish-indigeneity-south-africa
 > - 取得日: 2026-12-27
-> - 取得経路: convMD直接取得
+> - 取得経路: 保存ツール直接取得
 > - 水準: 研究機関（Cornell公式紹介。著書本文ではない）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Book examines Black Jewish indigeneity in South Africa"

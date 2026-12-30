@@ -8,7 +8,7 @@ tags:
 published_at: "2021-04-27"
 ---
 
-> エビデンス水準: convMD取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 convMD。原典URLはfrontmatterのsource欄（ない場合は本文・ノート出典表参照）。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/11_フィリピン発系/MCGI日本|MCGI日本]]
+> エビデンス水準: 保存ツールで取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 保存ツール。原典URLは冒頭記録の原典URL欄（ない場合は本文・ノート出典表参照）。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/11_フィリピン発系/MCGI日本|MCGI日本]]
 
 The international religious organization that is the Members Church of God International (MCGI) started with just a small group of Filipino believers in Northern Philippines. It is more known locally as Ang Dating Daan (The Old Path).
 

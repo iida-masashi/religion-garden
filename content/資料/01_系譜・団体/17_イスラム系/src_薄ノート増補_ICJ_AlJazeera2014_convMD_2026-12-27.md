@@ -9,8 +9,8 @@ author: "Samee Siddiqui"
 published_at: "2014-11-03"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: 報道記事本文（2014年、二次資料）／原典URL: https://www.aljazeera.com/features/2014/11/3/japans-rich-muslim-past-and-present
-> convMD変換テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: 報道記事本文（2014年、二次資料）／原典URL: https://www.aljazeera.com/features/2014/11/3/japans-rich-muslim-past-and-present
+> 変換テキストであり原典そのものではない。画像参照行は除去済み。
 
 
 # Japan’s rich Muslim past and present

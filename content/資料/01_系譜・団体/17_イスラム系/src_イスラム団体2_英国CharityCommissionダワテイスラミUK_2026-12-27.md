@@ -8,7 +8,7 @@ tags:
 published_at: "2025-12-31"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD直接取得／エビデンス水準: 海外公的機関（英国Charity Commission登録情報、取得時点）／原典URLはfrontmatterのsource参照。
+> 取得日: 2026-12-27／取得経路: 保存ツール直接取得／エビデンス水準: 海外公的機関（英国Charity Commission登録情報、取得時点）／原典URLは冒頭記録の原典URL参照。
 
 # DAWAT-E-ISLAMI UK
 

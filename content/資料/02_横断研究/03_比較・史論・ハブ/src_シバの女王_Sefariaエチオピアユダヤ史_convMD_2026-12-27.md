@@ -1,11 +1,11 @@
 ---
 原典URL: https://www.sefaria.org/From_Sinai_to_Ethiopia%2C_Introduction%2C_A_Short_History_of_Ethiopian_Jewry
 取得日: 2026-12-27
-取得経路: convMD
+取得経路: 保存ツール
 エビデンス水準: 二次資料（書籍本文、取得分は一部）
 ---
 
-> convMD取得テキストであり、原典そのものではない。
+> 保存ツールで取得テキストであり、原典そのものではない。
 
 ---
 title: "From Sinai to Ethiopia, Introduction, A Short History of Ethiopian Jewry | Sefaria Library"
@@ -18,7 +18,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.sefaria.org/From_Sinai_to_Ethiopia%2C_Introduction%2C_A_Short_History_of_Ethiopian_Jewry
+> Web取得サービス経由（原典ではない）。原典URL: https://www.sefaria.org/From_Sinai_to_Ethiopia%2C_Introduction%2C_A_Short_History_of_Ethiopian_Jewry
 
 ×
 

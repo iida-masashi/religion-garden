@@ -11,8 +11,8 @@ published_at: "2023-03-24"
 
 > 原典URL: https://www.japantimes.co.jp/2023/03/24/special-supplements/fire-rites-festival-offers-spiritual-solace-inspiration/
 > 取得日: 2026-12-27
-> 取得経路: convMD
-> エビデンス水準: 報道（special supplement）本文の抽出。数値の定義・出典は記事内に明示なし。convMD抽出テキストは原典そのものではない。画像は保存対象外。
+> 取得経路: 保存ツール
+> エビデンス水準: 報道（special supplement）本文の抽出。数値の定義・出典は記事内に明示なし。保存ツールで抽出テキストは原典そのものではない。画像は保存対象外。
 
 
 The world has changed in countless ways over the past 50 years. The digital revolution, the collapse of the Soviet Union, the climate change crisis, the advent of artificial intelligence — these and many other game-changing developments have made the world of 2023 very different from that of the ’70s.

@@ -11,9 +11,9 @@ published_at: "2009-03-01"
 > [!info] エビデンス情報
 > - 原典URL: https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700008976
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallel web_fetch経由の場合は本文frontmatterのextraction欄参照）
+> - 取得経路: 保存ツール（Web取得サービス経由の場合は本文冒頭記録のextraction欄参照）
 > - 水準: 美術館目録レコード（Getty CONA）。Pelliot hébreu I、7-9世紀頃、18行断片
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 |    | 

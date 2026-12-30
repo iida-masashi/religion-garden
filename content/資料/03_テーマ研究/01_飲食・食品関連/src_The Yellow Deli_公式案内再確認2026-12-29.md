@@ -8,7 +8,7 @@ tags:
 published_at: "2025-04-01"
 ---
 
-> エビデンス水準: 公式サイト本文（convMD取得）。原典URL: https://www.yellowdeli.com/kyoto。取得日: 2026-12-29。取得経路: convMD。画像は保存対象外のため省略した箇所がある。
+> エビデンス水準: 公式サイト本文（保存ツールで取得）。原典URL: https://www.yellowdeli.com/kyoto。取得日: 2026-12-29。取得経路: 保存ツール。画像は保存対象外のため省略した箇所がある。
 
 （画像省略） 
 

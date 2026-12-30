@@ -9,7 +9,7 @@ author: "World Jewish Congress"
 published_at: "2022-01-28"
 ---
 
-> 取得記録：原典URL https://www.worldjewishcongress.org/en/about/communities/UZ／取得日 2026-12-27／取得経路 convMD（no_proxy指定）／水準 宗教・共同体団体（WJC）補助。2018年DellaPergola推計と無日付の現況値が同ページ内で食い違う点に注意。convMD取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
+> 取得記録：原典URL https://www.worldjewishcongress.org/en/about/communities/UZ／取得日 2026-12-27／取得経路 保存ツール（no_proxy指定）／水準 宗教・共同体団体（WJC）補助。2018年DellaPergola推計と無日付の現況値が同ページ内で食い違う点に注意。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
 
 There are two distinct Jewish communities in Uzbekistan: the more religious and traditional Bukharan Jewish community and the more progressive Ashkenazi community made up primarily of Jews of European origin. There were 94,900 Jews in Uzbekistan in 1989; less than 5,000 remained in 2007 (most of them in Tashkent). There are 12 synagogues in Uzbekistan. The World Jewish Congress affiliate is the Jewish Community of Uzbekistan.
 

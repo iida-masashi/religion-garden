@@ -9,7 +9,7 @@ author: "Mark R Cohen"
 published_at: "2005-07-01"
 ---
 
-> 取得記録：原典URL https://scholarworks.iu.edu/journals/index.php/tmr/article/view/15969／取得日 2026-12-28／取得経路 convMD／水準 The Medieval Review学術書評本文。Gil 1974論文原文ではないのconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://scholarworks.iu.edu/journals/index.php/tmr/article/view/15969／取得日 2026-12-28／取得経路 保存ツール／水準 The Medieval Review学術書評本文。Gil 1974論文原文ではないの保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 This book translates the first volume of Gil's second monumental contribution to Jewish history in the medieval Arab world, the four-volume *Be-malkhut yishmael bi-tequfat ha-ge'onim* ("In the Kingdom of Ishmael in the Geonic Period," 1997). Like the first opus, "Palestine during the First Muslim Period 634-1099" (also in Hebrew, 1983, with an English translation of the introductory volume, *A History of Palestine, 634-1099*, 1992), it is based on a corpus of hundreds of documents from the Cairo Geniza (846 in this case), as well as other Jewish, Islamic, and Christian sources. For most readers, the first volume of each of these works, the narrative history, is the most useful, so, as in the earlier publication, Gil had only had the first volume translated. Readers who know Arabic and/or Hebrew can resort to the original publication for the evidence, which is carefully cross-referenced in the copious notes by document number. The Judaeo-Arabic texts are translated into Hebrew in the original.
 

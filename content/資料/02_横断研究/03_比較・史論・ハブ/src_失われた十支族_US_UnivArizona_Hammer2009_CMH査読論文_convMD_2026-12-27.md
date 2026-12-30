@@ -2,17 +2,17 @@
 evidence_header: "失われた十支族・アメリカ側調査"
 原典URL: "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC2771134/"
 取得日: "2026-12-27"
-取得経路: "convMD直接取得"
+取得経路: "保存ツール直接取得"
 水準: "査読付き論文原文（PMC公開版、Human Genetics 2009）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://pmc.ncbi.nlm.nih.gov:443/articles/PMC2771134/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD直接取得
+> - 取得経路: 保存ツール直接取得
 > - 水準: 査読付き論文原文（PMC公開版、Human Genetics 2009）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Extended Y chromosome haplotypes resolve multiple and unique lineages of the Jewish priesthood"

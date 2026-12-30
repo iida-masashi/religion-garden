@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://oracc.museum.upenn.edu/saao/aebp/essentials/countries/israel／取得日 2026-12-27／取得経路 convMD／水準：Oracc公式学術解説（Assyrian Empire Builders、UCL/Oracc）本文。Parallelフォールバック経由（frontmatter明記）。Halahhu＝中央アッシリア、メディアの町々＝Parsua・Harhar・Kišessimの3属州、即時移住ならParsuaのみ（他2属州は前716年設置）という条件付き同定。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://oracc.museum.upenn.edu/saao/aebp/essentials/countries/israel／取得日 2026-12-27／取得経路 保存ツール／水準：Oracc公式学術解説（Assyrian Empire Builders、UCL/Oracc）本文。Web取得サービスフォールバック経由（冒頭記録明記）。Halahhu＝中央アッシリア、メディアの町々＝Parsua・Harhar・Kišessimの3属州、即時移住ならParsuaのみ（他2属州は前716年設置）という条件付き同定。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Assyrian Empire Builders\n\t- Israel, the 'House of Omri'"
@@ -11,7 +11,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://oracc.museum.upenn.edu/saao/aebp/essentials/countries/israel
+> Web取得サービス経由（原典ではない）。原典URL: https://oracc.museum.upenn.edu/saao/aebp/essentials/countries/israel
 
 [Assyrian Empire Builders](https://oracc.museum.upenn.edu/saao/index.html "Governors, diplomats and soldiers in the service of Sargon II, king of Assyria")
 

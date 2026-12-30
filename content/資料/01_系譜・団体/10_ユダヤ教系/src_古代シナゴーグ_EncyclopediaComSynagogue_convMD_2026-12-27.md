@@ -11,9 +11,9 @@ published_at: "2026-12-25"
 > [!note] エビデンス情報
 > - 原典URL: https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/synagogue
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 二次資料（Encyclopedia of Religion系項目の転載）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # Synagogue

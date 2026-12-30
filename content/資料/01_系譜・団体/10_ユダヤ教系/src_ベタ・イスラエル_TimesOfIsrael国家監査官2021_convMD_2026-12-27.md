@@ -1,8 +1,8 @@
 > 原典URL: https://www.timesofisrael.com/comptroller-finds-state-failing-on-bedouin-and-israelis-of-ethiopian-origin/
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック経由）
+> 取得経路: 保存ツール（Web取得サービスフォールバック経由）
 > 水準: 報道記事本文（2021-08-04、国家監査官報告の報道）
-> 注: convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 ---
 
@@ -18,7 +18,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.timesofisrael.com/comptroller-finds-state-failing-on-bedouin-and-israelis-of-ethiopian-origin/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.timesofisrael.com/comptroller-finds-state-failing-on-bedouin-and-israelis-of-ethiopian-origin/
 
 ×
 

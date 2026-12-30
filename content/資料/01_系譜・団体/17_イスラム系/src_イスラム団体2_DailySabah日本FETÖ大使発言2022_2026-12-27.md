@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2022-07-18"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD（Parallel web_fetchフォールバック経由テキスト、原典ではない）／エビデンス水準: トルコ紙（Daily Sabah、政府寄り）。駐日大使の日本での活動主張であり裏付けではない／原典URLはfrontmatterのsource参照。
+> 取得日: 2026-12-27／取得経路: 保存ツール（Web取得サービスフォールバック経由テキスト、原典ではない）／エビデンス水準: トルコ紙（Daily Sabah、政府寄り）。駐日大使の日本での活動主張であり裏付けではない／原典URLは冒頭記録の原典URL参照。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.dailysabah.com/politics/diplomacy/turkey-draws-attention-of-japan-to-illegal-activities-of-feto
+> Web取得サービス経由（原典ではない）。原典URL: https://www.dailysabah.com/politics/diplomacy/turkey-draws-attention-of-japan-to-illegal-activities-of-feto
 
 # 'Turkey draws attention of Japan to illegal activities of FETÖ'
 

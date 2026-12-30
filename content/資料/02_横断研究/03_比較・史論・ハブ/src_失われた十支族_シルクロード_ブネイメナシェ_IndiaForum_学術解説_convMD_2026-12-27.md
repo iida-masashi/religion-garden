@@ -9,7 +9,7 @@ author: "Sanjib Baruah"
 published_at: "2026-07-16"
 ---
 
-> 取得記録：原典URL https://www.theindiaforum.in/politics/who-are-bnei-menashe-manipur-mizoram-and-israel／取得日 2026-12-27／取得経路 convMD／水準 学術解説記事原文のconvMD取得テキスト（補助）。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.theindiaforum.in/politics/who-are-bnei-menashe-manipur-mizoram-and-israel／取得日 2026-12-27／取得経路 保存ツール／水準 学術解説記事原文の保存ツールで取得テキスト（補助）。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 “I had completely lost interest in politics. The MNF motto had been ‘For God and Country.’ Now there was only God” (Rey interview 2022: 84). This is how Vankhuma (b. 1940, or Vanlalkhuma, according to some sources), a former cadre of the Mizo National Front (MNF), describes how life changed for him in 1970. He gave up fighting in the Mizo insurgency (1966–1986) and turned all his attention to matters of faith and worship. Known as Gideon Rey, he is now a distinguished senior figure within the Bnei Menashe (Children of Menashe) community in Israel.

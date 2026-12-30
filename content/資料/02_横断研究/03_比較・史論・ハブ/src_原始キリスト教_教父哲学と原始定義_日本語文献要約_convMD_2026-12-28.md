@@ -6,18 +6,18 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!info] エビデンス情報
 > - 原典URL: http://tanemura.la.coocan.jp/re3_index/2K/ki_patristic_philosophy.html
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 日本語文献の引用要約ページ（荒井・宮本・有賀等の抜粋。原書未取得）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: http://tanemura.la.coocan.jp/re3_index/2K/ki_patristic_philosophy.html
+> Web取得サービス経由（原典ではない）。原典URL: http://tanemura.la.coocan.jp/re3_index/2K/ki_patristic_philosophy.html
 
 ≫ [HOME](http://tanemura.la.coocan.jp/index.html) ≫ [事項リスト](http://tanemura.la.coocan.jp/review3.html)
 

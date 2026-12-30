@@ -7,7 +7,7 @@ tags:
   - "ja"
 ---
 
-> 取得日: 2026-12-25／取得経路: convMD直接取得／エビデンス水準: 二次資料（Wikipedia、convMD変換テキスト。原典ではない）／原典URLはfrontmatterのsource参照。
+> 取得日: 2026-12-25／取得経路: 保存ツール直接取得／エビデンス水準: 二次資料（Wikipedia、変換テキスト。原典ではない）／原典URLは冒頭記録の原典URL参照。
 
 
 **日本のイスラム教霊園**（にほんのイスラムきょうれいえん）とは、[日本](https://ja.wikipedia.org/wiki/日本 "日本")にある[イスラム教](https://ja.wikipedia.org/wiki/イスラム教 "イスラム教")の[墓地](https://ja.wikipedia.org/wiki/墓地 "墓地")のことである。

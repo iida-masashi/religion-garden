@@ -12,9 +12,9 @@ published_at: "1999-02-22"
 > [!info] エビデンス情報
 > - 原典URL: https://gedsh.bethmardutho.org/Sogdian.html
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術事典二次資料。キリスト教ソグド語の大半はBulayiq、9-10世紀、シリア語からの翻訳
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 The Sogdian language belongs to the Eastern subgroup of the Iranian
                         languages. Its core area was Central Asia, in the region surrounding

@@ -1,17 +1,17 @@
 ---
-title: "src_日本心霊科学協会_NDL典拠_convMD_2026-12-28"
+title: "src_日本心霊科学協会_NDL典拠_保存ツール_2026-12-28"
 source: "https://id.ndl.go.jp/auth/ndlna/00705425"
 created_at: "2026-12-28"
 tags: [evidence]
-evidence_level: "公的資料（国立国会図書館典拠データ）。設立年1946・1949年財団法人化・2012年公益財団法人化・典拠IDの確認に限る。最終更新2016年で現況確認には使えない。convMD取得テキストであり原典そのものではない"
+evidence_level: "公的資料（国立国会図書館典拠データ）。設立年1946・1949年財団法人化・2012年公益財団法人化・典拠IDの確認に限る。最終更新2016年で現況確認には使えない。保存ツールで取得テキストであり原典そのものではない"
 ---
 
-# src_日本心霊科学協会_NDL典拠_convMD_2026-12-28
+# src_日本心霊科学協会_NDL典拠_保存ツール_2026-12-28
 
 - 原典URL: https://id.ndl.go.jp/auth/ndlna/00705425
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli --input-file /tmp/shinrei_urls.txt --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存）
-- エビデンス水準: 公的資料（国立国会図書館典拠データ）。設立年1946・1949年財団法人化・2012年公益財団法人化・典拠IDの確認に限る。最終更新2016年で現況確認には使えない。convMD取得テキストであり原典そのものではない。
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli --input-file /tmp/shinrei_urls.txt --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存）
+- エビデンス水準: 公的資料（国立国会図書館典拠データ）。設立年1946・1949年財団法人化・2012年公益財団法人化・典拠IDの確認に限る。最終更新2016年で現況確認には使えない。保存ツールで取得テキストであり原典そのものではない。
 - 画像リンクは保存対象外として除去した。
 
 ## 詳細情報

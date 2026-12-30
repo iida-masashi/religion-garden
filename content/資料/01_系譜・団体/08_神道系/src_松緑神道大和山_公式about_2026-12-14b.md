@@ -11,7 +11,7 @@ evidence_flags: "原典URL未記録（未確認）；「公式」はファイル
 
 - 原典URL: https://www.yamatoyama.jp/about
 - 取得日: 2026-12-14
-- 取得方法: Parallel MCP web_search／web_fetch（Parallel経由テキストは原典ではない。原典URLで再確認すること）
+- 取得方法: Web取得サービス web_search／web_fetch（Web取得サービス経由テキストは原典ではない。原典URLで再確認すること）
 - 反映先: [[01_宗教・宗派研究/01_系譜・団体/08_神道系/04_天啓・神懸り独立系/松緑神道大和山|松緑神道大和山]]
 
 ## 確認内容

@@ -11,9 +11,9 @@ published_at: "2000-01-01"
 > [!info] エビデンス情報
 > - 原典URL: https://www.ako-hyg.ed.jp/bunkazai/column/sakoshirekishi.html
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 市教育委員会文化財解説
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 ## 坂越の歴史
 

@@ -7,17 +7,17 @@ tags:
   - "parallel"
 published_at: "1998-07-20"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 > [!info] エビデンス情報
 > - 原典URL: https://www.britannica.com/biography/Nestorius
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallelフォールバック使用分はfrontmatter extraction参照）
-> - 水準: 百科事典項目（Parallel経由抽出。Britannica本文、AI要約部分を含む可能性に注意）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。画像埋め込みは省略した。
+> - 取得経路: 保存ツール（Web取得サービスフォールバック使用分は冒頭記録 extraction参照）
+> - 水準: 百科事典項目（Web取得サービス経由抽出。Britannica本文、AI要約部分を含む可能性に注意）
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。画像埋め込みは省略した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/biography/Nestorius
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/biography/Nestorius
 
 [Nestorius](https://www.britannica.com/biography/Nestorius)
 

@@ -9,8 +9,8 @@ author: "About the Author"
 published_at: "2026-01-01"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: 大学研究誌記事本文（学術普及水準）／原典URL: https://byustudies.byu.edu/article/revolutionaries-in-the-first-century
-> convMD変換テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: 大学研究誌記事本文（学術普及水準）／原典URL: https://byustudies.byu.edu/article/revolutionaries-in-the-first-century
+> 変換テキストであり原典そのものではない。画像参照行は除去済み。
 
 
 Zealots, terrorists, freedom-fighters, bandits, revolutionaries—who were those people whose zeal for religion, for power, or for freedom motivated them to take on the Roman Empire, the greatest force in the ancient world, and believe that they could win? Because the books of Flavius Josephus are the only source for most of our understanding of the participants in the First Jewish Revolt, we are necessarily dependent on Josephus for the answers to this question. His writings will be our guide as we examine the groups and individuals involved in the Jewish rebellion.

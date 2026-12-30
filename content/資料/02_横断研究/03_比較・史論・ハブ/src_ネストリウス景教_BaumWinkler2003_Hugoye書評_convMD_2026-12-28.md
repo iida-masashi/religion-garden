@@ -11,9 +11,9 @@ published_at: "1999-02-22"
 > [!info] エビデンス情報
 > - 原典URL: https://hugoye.bethmardutho.org/article/hv7n2prcoakley.html
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallelフォールバック使用分はfrontmatter extraction参照）
+> - 取得経路: 保存ツール（Web取得サービスフォールバック使用分は冒頭記録 extraction参照）
 > - 水準: 学術誌書評原文（Hugoye、Coakley。研究史・呼称使用の評価）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。画像埋め込みは省略した。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。画像埋め込みは省略した。
 
 
 # Wilhelm Baum and Dietmar W. Winkler, The Church of the East: A Concise History (London/New York: Routledge Curzon 2003). Pp. xii + 204. ISBN 0 415 29770 2. $90.

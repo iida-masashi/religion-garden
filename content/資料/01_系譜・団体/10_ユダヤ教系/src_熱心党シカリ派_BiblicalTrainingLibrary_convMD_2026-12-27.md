@@ -1,10 +1,10 @@
-# エビデンス: src_熱心党シカリ派_BiblicalTrainingLibrary_convMD_2026-12-27.md
+# エビデンス: src_熱心党シカリ派_BiblicalTrainingLibrary_保存ツール_2026-12-27.md
 
 - 原典URL: https://www.biblicaltraining.org/library/sicarii
 - 取得日: 2026-12-27
-- 取得経路: convMD
+- 取得経路: 保存ツール
 - 水準: 学術普及事典本文（補助）
-- 注意: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+- 注意: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 
@@ -19,7 +19,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.biblicaltraining.org/library/sicarii
+> Web取得サービス経由（原典ではない）。原典URL: https://www.biblicaltraining.org/library/sicarii
 
 # Sicarii
 

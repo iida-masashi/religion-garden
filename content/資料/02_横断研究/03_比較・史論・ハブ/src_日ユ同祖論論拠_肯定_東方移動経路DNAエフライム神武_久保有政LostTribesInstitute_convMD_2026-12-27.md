@@ -12,9 +12,9 @@ published_at: "2026-10-14"
 > [!info] エビデンス情報
 > 原典URL: https://losttribesinstitute.com/essays/2026-10-14-podcast-with-japanese-researcher-arimasa-kubo
 > 取得日: 2026-12-27
-> 取得経路: convMD
+> 取得経路: 保存ツール
 > 水準: 主張側インタビュー要約（Lost Tribes Institute、公開日表示2026-10-14）
-> 留保: 久保本人の著作原文ではなく要約。数値は要約中の表示。 convMD取得テキストは原典そのものではない。主張側の解釈であり事実として扱わない。
+> 留保: 久保本人の著作原文ではなく要約。数値は要約中の表示。 保存ツールで取得テキストは原典そのものではない。主張側の解釈であり事実として扱わない。
 
 
 # Podcast with Japanese Researcher Arimasa Kubo

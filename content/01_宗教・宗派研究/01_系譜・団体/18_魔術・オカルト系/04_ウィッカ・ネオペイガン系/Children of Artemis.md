@@ -37,8 +37,8 @@ Witchfest International 2025（2025年11月22日、Kempton Park）と2026年の�
 
 | 項目 | 内容 | 水準 |
 |---|---|---|
-| 性格の公式定義 | 公式Aboutは、Children of ArtemisとWitchfestを英国の非営利組織とし、全員ボランティア運営と明記する。年2回のデジタル誌『Witchcraft & Wicca』を発行し、Artemis GatheringとWitchfest Internationalを主催する | 公式本文（convMD保存） |
-| VIP会員 | Witchfest VIPは支援会員制で、年2回のデジタル誌、早期チケット案内、行事・ワークショップの割引、月1回までのメール案内が特典とされる。VIPページは「30年以上ペイガンコミュニティに奉仕してきた」と記すが、会費額は公式ページに明記がなく未確認である | 公式本文（convMD保存、Parallel経由分は原典そのものではない） |
+| 性格の公式定義 | 公式Aboutは、Children of ArtemisとWitchfestを英国の非営利組織とし、全員ボランティア運営と明記する。年2回のデジタル誌『Witchcraft & Wicca』を発行し、Artemis GatheringとWitchfest Internationalを主催する | 公式本文（保存済み） |
+| VIP会員 | Witchfest VIPは支援会員制で、年2回のデジタル誌、早期チケット案内、行事・ワークショップの割引、月1回までのメール案内が特典とされる。VIPページは「30年以上ペイガンコミュニティに奉仕してきた」と記すが、会費額は公式ページに明記がなく未確認である | 公式本文（保存済み、Web取得サービス経由分は原典そのものではない） |
 | 活動 | 行事一覧にはWitchfest Markets（Lewes 2026、Frome 2027等）とWild Witchcraft Conference 2027が並ぶ。Witchfestは公式トップで「24年、2002〜2026年」の歴史書を掲げる | 公式本文（同上） |
 | 日本接点 | 公式ページに日本の支部・窓口の記載なし。未確認 | 未確認 |
 
@@ -51,7 +51,7 @@ Witchfest International 2025（2025年11月22日、Kempton Park）と2026年の�
 
 根拠とエビデンス水準（公式本文／公式検索抜粋／二次資料）は[[資料/01_系譜・団体/18_魔術・オカルト系/src_海外魔術団体B_ウィッカ・ネオペイガン_2026-12-26|src_海外魔術団体B_ウィッカ・ネオペイガン_2026-12-26]]に記録した。取得日は2026-12-26、取得経路はbrowser.searchおよびbrowser.openで、検索抜粋は原典そのものではない。逐語照合は未実施である。
 
-根拠は[[src_ChildrenOfArtemis_公式About_convMD_2026-12-27]]（公式About、convMD保存）、[[src_ChildrenOfArtemis_公式Witchfestトップ_convMD_2026-12-27]]・[[src_ChildrenOfArtemis_公式行事一覧_convMD_2026-12-27]]・[[src_ChildrenOfArtemis_公式VIP会員_convMD_2026-12-27]]（いずれもconvMD保存、Parallel経由分は原典そのものではない）による。取得日は2026-12-27である。
+根拠は[[src_ChildrenOfArtemis_公式About_convMD_2026-12-27|src_ChildrenOfArtemis_公式About_保存ツール_2026-12-27]]（公式About、保存済み）、[[src_ChildrenOfArtemis_公式Witchfestトップ_convMD_2026-12-27|src_ChildrenOfArtemis_公式Witchfestトップ_保存ツール_2026-12-27]]・[[src_ChildrenOfArtemis_公式行事一覧_convMD_2026-12-27|src_ChildrenOfArtemis_公式行事一覧_保存ツール_2026-12-27]]・[[src_ChildrenOfArtemis_公式VIP会員_convMD_2026-12-27|src_ChildrenOfArtemis_公式VIP会員_保存ツール_2026-12-27]]（いずれも保存済み、Web取得サービス経由分は原典そのものではない）による。取得日は2026-12-27である。
 
 ## 6. 関連ノート
 

@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://jewishvirtuallibrary.org/ten-lost-tribes／取得日 2026-12-28／取得経路 convMD／水準 Jewish Virtual Library（Encyclopaedia Judaica由来とされる）項目本文のconvMD取得テキスト。二次解説。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://jewishvirtuallibrary.org/ten-lost-tribes／取得日 2026-12-28／取得経路 保存ツール／水準 Jewish Virtual Library（Encyclopaedia Judaica由来とされる）項目本文の保存ツールで取得テキスト。二次解説。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Ten Lost Tribes"

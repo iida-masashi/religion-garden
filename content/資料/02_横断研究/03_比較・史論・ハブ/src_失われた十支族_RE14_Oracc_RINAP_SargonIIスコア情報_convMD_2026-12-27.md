@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://oracc.museum.upenn.edu/rinap/scores/SargonIIScores/index.html／取得日 2026-12-27／取得経路 convMD／水準：Oracc公式（RINAP）スコア（異本対照）情報ページ。74番ニムルド・プリズムの出土・Gadd D/E等の書誌情報。Parallelフォールバック経由（frontmatter明記）。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://oracc.museum.upenn.edu/rinap/scores/SargonIIScores/index.html／取得日 2026-12-27／取得経路 保存ツール／水準：Oracc公式（RINAP）スコア（異本対照）情報ページ。74番ニムルド・プリズムの出土・Gadd D/E等の書誌情報。Web取得サービスフォールバック経由（冒頭記録明記）。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "RINAP Scores\n\t- Information on Sargon II Scores"
@@ -11,7 +11,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://oracc.museum.upenn.edu/rinap/scores/SargonIIScores/index.html
+> Web取得サービス経由（原典ではない）。原典URL: https://oracc.museum.upenn.edu/rinap/scores/SargonIIScores/index.html
 
 [RINAP Scores](https://oracc.museum.upenn.edu/rinap/scores/index.html "RINAP Scores")
 

@@ -1,15 +1,15 @@
 ---
-title: "src_ワールドメイト_公式自称神道系宗教法人_convMD_2026-12-27"
+title: "src_ワールドメイト_公式自称神道系宗教法人_保存ツール_2026-12-27"
 source: "https://www.worldmate.or.jp/about/index3.html"
 created_at: "2026-12-27"
 tags: [evidence, convMD]
-evidence_level: "公式サイト原文のconvMD変換テキスト。「神道系宗教法人」自称と祭神（御親元素大御神・菊理姫大神・天照皇大御神）の確認用"
+evidence_level: "公式サイト原文の変換テキスト。「神道系宗教法人」自称と祭神（御親元素大御神・菊理姫大神・天照皇大御神）の確認用"
 ---
 
 - 原典URL: https://www.worldmate.or.jp/about/index3.html
 - 取得日: 2026-12-27（JST）
-- 取得経路: convMD（~/workspace/convMD）
-- エビデンス水準: 公式サイト原文のconvMD変換テキスト。「神道系宗教法人」自称と祭神（御親元素大御神・菊理姫大神・天照皇大御神）の確認用
+- 取得経路: 保存ツール（~/workspace/保存ツール）
+- エビデンス水準: 公式サイト原文の変換テキスト。「神道系宗教法人」自称と祭神（御親元素大御神・菊理姫大神・天照皇大御神）の確認用
 
 ---
 title: "ワールドメイトとは"

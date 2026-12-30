@@ -10,9 +10,9 @@ published_at: "2026-06-17"
 > [!info] エビデンス情報
 > - 原典URL: https://silkroad-museum.jp/en/exhibitions-events/2/
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 美術館講演案内（二次案内、発掘報告書そのものではない）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 In connection with the currently ongoing exhibition “Textiles and Culture of Central Asia,” the museum will hold a lecture introducing ancient cities of Central Asia and the lives of the people who lived there.

@@ -6,13 +6,13 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD（直接取得失敗のためParallel web_fetchフォールバック経由テキスト、原典ではない）／原典URL: https://www.minhaj.org/english/Country/MQI/Japan/
-> convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール（直接取得失敗のためWeb取得サービスフォールバック経由テキスト、原典ではない）／原典URL: https://www.minhaj.org/english/Country/MQI/Japan/
+> 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.minhaj.org/english/Country/MQI/Japan/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.minhaj.org/english/Country/MQI/Japan/
 
 # Minhaj-ul-Quran International, Japan
 

@@ -7,7 +7,7 @@ tags:
   - "general"
 ---
 
-> 取得記録：原典URL https://www.rmmj.org.il/issues/online-issue/articles-online/4949／取得日 2026-12-27／取得経路 convMD（ジャーナル公式ページ直接取得）／水準 査読付き学術論文の公式ページ抄録のconvMD取得テキスト。本文全文は未取得。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://www.rmmj.org.il/issues/online-issue/articles-online/4949／取得日 2026-12-27／取得経路 保存ツール（ジャーナル公式ページ直接取得）／水準 査読付き学術論文の公式ページ抄録の保存ツールで取得テキスト。本文全文は未取得。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 Online First
 

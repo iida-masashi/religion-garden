@@ -11,9 +11,9 @@ published_at: "2025-03-21"
 > [!note] エビデンス情報
 > - 原典URL: https://www.bibleodyssey.org/articles/what-is-an-apocalypse/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 二次資料（SBL Bible Odyssey学術概説）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 In contemporary popular culture, we often use the term “apocalypse” to describe the end of the world. Yet, our word “apocalypse” comes from an ancient Greek word meaning “revelation” or “unveiling” and carries a slightly different nuance. For scholars, “apocalypse” refers to a genre of literature about supernatural revelation within ancient Mediterranean, East African, and West Asian worlds.

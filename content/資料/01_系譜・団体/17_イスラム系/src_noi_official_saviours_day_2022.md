@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2022-01-06"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 公式資料（NOI公式サイト本文。Parallel web_fetch経由、原典ではない）。原典URL: https://noi.org/sd2022/。取得日: 2026-12-20。取得経路: convMD（直接取得403のためParallel web_fetchフォールバック）。経由テキストは原典そのものではない。
+> エビデンス水準: 公式資料（NOI公式サイト本文。Web取得サービス経由、原典ではない）。原典URL: https://noi.org/sd2022/。取得日: 2026-12-20。取得経路: 保存ツール（直接取得403のためWeb取得サービスフォールバック）。経由テキストは原典そのものではない。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://noi.org/sd2022/
+> Web取得サービス経由（原典ではない）。原典URL: https://noi.org/sd2022/
 
 As Salaam Alaikum (Peace be upon you) | 90+ years of service and counting
 

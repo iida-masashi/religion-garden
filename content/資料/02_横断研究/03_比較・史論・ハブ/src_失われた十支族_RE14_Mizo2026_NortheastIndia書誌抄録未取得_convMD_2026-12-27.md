@@ -1,6 +1,6 @@
 # Northeast india: genetic inconsistency across ethnicity and geography.
 
-> 取得記録：原典URL https://pubmed.ncbi.nlm.nih.gov/41619049/ （DOI 10.1007/s00438-026-02358-7）／取得日 2026-12-27／取得経路 PubMed E-utilities（efetch）による書誌・抄録取得。convMDによるPubMedページ取得はCookie必須表示のため失敗した／水準 査読付き学術論文の書誌・抄録水準。本文は未取得。有料誌（Springer）のため本文未取得。convMDでDOI経由取得を試みたがMarkdown生成に至らず（2026-12-27）。購入していない。対象はミゾ人110人・7氏族であり、ブネイ・メナシェを名乗る集団の標本ではない。ブネイ・メナシェ起源の直接検証には使えない。
+> 取得記録：原典URL https://pubmed.ncbi.nlm.nih.gov/41619049/ （DOI 10.1007/s00438-026-02358-7）／取得日 2026-12-27／取得経路 PubMed E-utilities（efetch）による書誌・抄録取得。保存ツールによるPubMedページ取得はCookie必須表示のため失敗した／水準 査読付き学術論文の書誌・抄録水準。本文は未取得。有料誌（Springer）のため本文未取得。保存ツールでDOI経由取得を試みたがMarkdown生成に至らず（2026-12-27）。購入していない。対象はミゾ人110人・7氏族であり、ブネイ・メナシェを名乗る集団の標本ではない。ブネイ・メナシェ起源の直接検証には使えない。
 
 | 項目 | 内容 |
 |---|---|

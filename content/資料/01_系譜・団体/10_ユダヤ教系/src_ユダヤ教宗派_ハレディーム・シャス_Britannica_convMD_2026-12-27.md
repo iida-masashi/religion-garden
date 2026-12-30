@@ -1,10 +1,10 @@
-# エビデンス: src_ユダヤ教宗派_ハレディーム・シャス_Britannica_convMD_2026-12-27.md
+# エビデンス: src_ユダヤ教宗派_ハレディーム・シャス_Britannica_保存ツール_2026-12-27.md
 
 - 原典URL: https://www.britannica.com/topic/ultra-Orthodox-Judaism
 - 取得日: 2026-12-27
-- 取得経路: convMD（Parallel web_fetchフォールバック経由）
+- 取得経路: 保存ツール（Web取得サービスフォールバック経由）
 - 水準: 二次資料（Encyclopaedia Britannica項目）
-- 注記: convMD取得テキストであり原典そのものではない。Parallel経由テキストは原典そのものではない。画像参照行は除去した。
+- 注記: 保存ツールで取得テキストであり原典そのものではない。Parallel経由テキストは原典そのものではない。画像参照行は除去した。
 
 ---
 
@@ -20,7 +20,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/ultra-Orthodox-Judaism
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/ultra-Orthodox-Judaism
 
 [ultra-Orthodox Judaism](https://www.britannica.com/topic/ultra-Orthodox-Judaism)
 

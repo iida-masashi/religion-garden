@@ -8,7 +8,7 @@ tags:
 published_at: "2015-07-01"
 ---
 
-> 一次資料（convMD保存）。原典URLはfrontmatterのsource、取得日2026-12-27、取得経路convMD。画像参照は保存対象外のため除去した。
+> 一次資料（保存済み）。原典URLは冒頭記録の原典URL、取得日2026-12-27、取得経路保存ツール。画像参照は保存対象外のため除去した。
 
 The Covenant of the Goddess, founded in 1975, is an advocacy organization that seeks to foster cooperation amongst Wiccans and Witches; to secure legal protection; to provide education through outreach and to nurture its members through dialog and community. The Covenant publishes a newsletter; issues ministerial credentials; sponsors a national festival; stands as a resource for information on Witchcraft and Wicca; engages in interfaith work, and local community outreach through its Local Councils.
 

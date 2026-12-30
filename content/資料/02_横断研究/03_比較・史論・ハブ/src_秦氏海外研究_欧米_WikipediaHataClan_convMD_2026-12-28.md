@@ -1,11 +1,11 @@
-# src_秦氏海外研究_欧米_WikipediaHataClan_convMD_2026-12-28
+# src_秦氏海外研究_欧米_WikipediaHataClan_保存ツール_2026-12-28
 
 - 原典URL: https://en.wikipedia.org/wiki/Hata_clan
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）で取得し本ファイル名で保存。画像ファイルは保存対象外として参照を置換した
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）で取得し本ファイル名で保存。画像ファイルは保存対象外として参照を置換した
 - エビデンス水準: 百科事典二次資料（学術研究そのものではない、論点整理用）
 - 書誌・備考: 英語版Wikipedia Hata clan、2026-12-28取得時点
-- 注意: convMD変換テキストであり原典PDF/ページそのものではない。引用時は原典URLで照合すること
+- 注意: 変換テキストであり原典PDF/ページそのものではない。引用時は原典URLで照合すること
 
 ---
 

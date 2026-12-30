@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
-> 取得記録：原典URL https://oracc.museum.upenn.edu/rinap/Q006555/html／取得日 2026-12-27／取得経路 convMD／Oracc RINAP 2公式テキスト（Sargon II 074、Q006555、ニムルド・プリズム）のconvMD取得テキスト。水準：公式校訂テキスト（翻字・英訳・注）。iv 31行の人数は破損し[20?]+27,280と校訂され英訳は47,280人、戦車200両（iv 33行）。注23に47,280読みの提案経緯。画像参照行は除去した。
+> 取得記録：原典URL https://oracc.museum.upenn.edu/rinap/Q006555/html／取得日 2026-12-27／取得経路 保存ツール／Oracc RINAP 2公式テキスト（Sargon II 074、Q006555、ニムルド・プリズム）の保存ツールで取得テキスト。水準：公式校訂テキスト（翻字・英訳・注）。iv 31行の人数は破損し[20?]+27,280と校訂され英訳は47,280人、戦車200両（iv 33行）。注23に47,280読みの提案経緯。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://oracc.museum.upenn.edu/rinap/Q006555/html
+> Web取得サービス経由（原典ではない）。原典URL: https://oracc.museum.upenn.edu/rinap/Q006555/html
 
 [Oracc:](https://oracc.museum.upenn.edu/) [RINAP — Royal Inscriptions of the Neo-Assyrian Period](https://oracc.museum.upenn.edu/rinap)
 

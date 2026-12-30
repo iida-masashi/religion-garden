@@ -1,7 +1,7 @@
 > 原典URL: https://www.cdamm.org/articles/heavens-gate
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallelフォールバック）
-> エビデンス水準: 学術事典項目（Critical Dictionary of Apocalyptic and Millenarian Movements, Harvey 2025）の本文。convMD直接取得失敗のためParallel web_fetch経由（原典ではない）
+> 取得経路: 保存ツール（Web取得サービスフォールバック）
+> エビデンス水準: 学術事典項目（Critical Dictionary of Apocalyptic and Millenarian Movements, Harvey 2025）の本文。保存ツール直接取得失敗のためWeb取得サービス経由（原典ではない）
 
 ---
 title: "Heaven’s Gate - CDAMM"
@@ -14,7 +14,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.cdamm.org/articles/heavens-gate
+> Web取得サービス経由（原典ではない）。原典URL: https://www.cdamm.org/articles/heavens-gate
 
 [](https://www.cdamm.org/)
 

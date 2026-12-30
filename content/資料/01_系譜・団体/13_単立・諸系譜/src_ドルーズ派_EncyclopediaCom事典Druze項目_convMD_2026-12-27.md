@@ -2,11 +2,11 @@
 evidence_for: ドルーズ派
 original_url: "https://www.encyclopedia.com/philosophy-and-religion/islam/islam/druze"
 retrieved: "2026-12-27"
-route: "convMD（直接抽出）"
-evidence_level: "二次資料（複数事典項目の連結ページ）のconvMD抽出。項目ごとに記述が異なるため合成引用しない"
+route: "保存ツール（直接抽出）"
+evidence_level: "二次資料（複数事典項目の連結ページ）の保存ツールで抽出。項目ごとに記述が異なるため合成引用しない"
 ---
 
-> エビデンス記録：原典URL https://www.encyclopedia.com/philosophy-and-religion/islam/islam/druze ／ 取得日 2026-12-27 ／ 取得経路 convMD（直接抽出） ／ エビデンス水準：二次資料（複数事典項目の連結ページ）のconvMD抽出。項目ごとに記述が異なるため合成引用しない。本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> エビデンス記録：原典URL https://www.encyclopedia.com/philosophy-and-religion/islam/islam/druze ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（直接抽出） ／ エビデンス水準：二次資料（複数事典項目の連結ページ）の保存ツールで抽出。項目ごとに記述が異なるため合成引用しない。本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Druze"

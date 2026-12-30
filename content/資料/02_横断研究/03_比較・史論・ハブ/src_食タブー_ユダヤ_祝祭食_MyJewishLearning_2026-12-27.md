@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://www.myjewishlearning.com/article/holiday-foods/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（一般抽出）
+> - 取得経路: 保存ツール（一般抽出）
 > - エビデンス水準: 二次解説（My Jewish Learning。CCAR刊行物からの転載と明記）
-> - 注意: convMD変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
+> - 注意: 変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
 
 ---
 title: "Holiday Foods"

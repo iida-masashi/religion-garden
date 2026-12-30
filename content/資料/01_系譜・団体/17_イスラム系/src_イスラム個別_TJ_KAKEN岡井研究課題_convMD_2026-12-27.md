@@ -8,8 +8,8 @@ tags:
 published_at: "2018-04-01"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／原典URL: https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-18K00085/
-> convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール／原典URL: https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-18K00085/
+> 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 # The Settlement of Transnational Islamic Movements and Multiculturalization of Local Communities in Japan
 

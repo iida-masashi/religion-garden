@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> エビデンス記録：原典URL https://en.wikipedia.org/wiki/Rastafari ／取得日 2026-12-27 ／取得経路 convMD（--evidence-theme指定） ／エビデンス水準 二次資料（事典項目、版未記録） ／convMD取得テキストであり原典そのものではない。
+> エビデンス記録：原典URL https://en.wikipedia.org/wiki/Rastafari ／取得日 2026-12-27 ／取得経路 保存ツール（--evidence-theme指定） ／エビデンス水準 二次資料（事典項目、版未記録） ／保存ツールで取得テキストであり原典そのものではない。
 
 
 Abrahamic new religious movement originating in 1930s Jamaica

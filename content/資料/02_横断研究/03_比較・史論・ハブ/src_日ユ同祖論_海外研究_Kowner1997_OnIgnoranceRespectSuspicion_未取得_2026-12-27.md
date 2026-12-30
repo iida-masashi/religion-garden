@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論・海外研究"
 原典URL: "https://sicsa.huji.ac.il/publications/acta-no-11"
 取得日: "2026-12-27"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "所在調査・検索抜粋（本文未取得）"
-注記: "convMD取得はエラー頁（Something went wrong）のため本文未取得。Open Library頁も人間確認頁となり取得できなかった。以下は検索抜粋で確認できた書誌のみであり、原典そのものではない。"
+注記: "保存ツールで取得はエラー頁（Something went wrong）のため本文未取得。Open Library頁も人間確認頁となり取得できなかった。以下は検索抜粋で確認できた書誌のみであり、原典そのものではない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://sicsa.huji.ac.il/publications/acta-no-11
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 所在調査・検索抜粋（本文未取得）
 
 # Kowner 1997 書誌スタブ（未取得）

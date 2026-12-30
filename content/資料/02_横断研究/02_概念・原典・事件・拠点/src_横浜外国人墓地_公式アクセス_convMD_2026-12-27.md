@@ -9,7 +9,7 @@ author: "Web Team"
 published_at: "2010-01-01"
 ---
 
-> エビデンス水準: 公式案内本文（convMD抽出）。原典URL: http://www.yfgc-japan.com/map.html ／ 取得日: 2026-12-27 ／ 取得経路: convMD（~/workspace/convMD、no_proxy設定）でMD化。convMD抽出テキストは原典そのものではない。画像ファイルは保持していない（本文中の画像参照は未解決）。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
+> エビデンス水準: 公式案内本文（保存ツールで抽出）。原典URL: http://www.yfgc-japan.com/map.html ／ 取得日: 2026-12-27 ／ 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定）でMD化。保存ツールで抽出テキストは原典そのものではない。画像ファイルは保持していない（本文中の画像参照は未解決）。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
 
 
 ![MAP ACCESS](images/t_map_c9fa6dfb.gif)

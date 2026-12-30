@@ -19,8 +19,8 @@ paid_service_used: false
 ---
 
 > [!note] エビデンス来歴（2026-12-29調査）
-> - 取得日: 2026-12-29（convMD frontmatterのcreated_atはUTC表示）
-> - 取得経路: convMD（uv run python -m convmd.cli、direct抽出）。原典URLはfrontmatter `source` を参照。画像は保存対象外のため画像リンクを除去した。
+> - 取得日: 2026-12-29（保存ツール 冒頭記録のcreated_atはUTC表示）
+> - 取得経路: 保存ツール（uv run python -m convmd.cli、direct抽出）。原典URLは冒頭記録 `source` を参照。画像は保存対象外のため画像リンクを除去した。
 > - エビデンス水準: 報道（仏教新聞2017-09-25）
 > - 要訳（該当箇所のみ、韓国語原文は本文保持）: 「사단법인 ‘홍승스님 사찰음식연구회’와 주식회사 도반F&B는…‘홍승스님의 사찰음식 연구소’를 개소」＝社団法人洪承僧寺院料理研究会と株式会社道伴F&Bが研究所を開所。都市락開発・配達・ケータリング計画を記載。
 

@@ -2,8 +2,8 @@
 
 - 原典URL: https://food.unt.edu/documents/J.pdf
 - 取得日: 2026-12-27
-- 取得経路: convMD（no_proxy指定）による抽出。経由テキストは原典そのものではない。
-- エビデンス水準: 学術事典章PDFのconvMD抽出（Encyclopedia of Food and Agricultural Ethics, Springer 2014、Colleen Taylor Sen章。PDFには他項目も含まれるためジャイナ章pp.1298-1302相当のみを根拠とする）
+- 取得経路: 保存ツール（no_proxy指定）による抽出。経由テキストは原典そのものではない。
+- エビデンス水準: 学術事典章PDFの保存ツールで抽出（Encyclopedia of Food and Agricultural Ethics, Springer 2014、Colleen Taylor Sen章。PDFには他項目も含まれるためジャイナ章pp.1298-1302相当のみを根拠とする）
 - 用途・留保: 絶対禁止5品目・根菜等の追加制限・断食・パリユーシャンを記述。実践の個人差・宗派差の留保を含む。
 - 対象: 各教団の食の教義・タブー比較（インド系・東アジア系増補）
 

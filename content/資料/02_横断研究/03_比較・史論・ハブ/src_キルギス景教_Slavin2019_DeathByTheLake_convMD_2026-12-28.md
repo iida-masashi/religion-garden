@@ -12,9 +12,9 @@ quality_flags:
 > [!info] エビデンス情報
 > - 原典URL: https://dspace.stir.ac.uk/bitstream/1893/29711/2/Death%20by%20the%20Lake_%202019.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術誌論文PDF抽出（Journal of Interdisciplinary History 50:1）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 Journal of Interdisciplinary History, L:1 (Summer, 2019), 59–90.

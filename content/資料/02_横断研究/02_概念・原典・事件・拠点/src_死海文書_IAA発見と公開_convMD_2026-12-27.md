@@ -1,11 +1,11 @@
 ---
 原典URL: https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication
 取得日: 2026-12-27
-取得経路: convMD
+取得経路: 保存ツール
 エビデンス水準: 公的機関（イスラエル考古学庁）公式解説本文
 ---
 
-> convMD取得テキストであり、原典そのものではない。
+> 保存ツールで取得テキストであり、原典そのものではない。
 
 ---
 ---

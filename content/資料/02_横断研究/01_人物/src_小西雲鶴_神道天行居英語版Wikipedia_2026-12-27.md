@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> エビデンス水準: 二次資料（Wikipedia英語版）。原典URL: https://en.wikipedia.org/wiki/Shint%C5%8D_Tenk%C5%8Dkyo。取得日: 2026-12-27。取得経路: convMD（convMD変換テキストであり原典そのものではない）。画像は保存対象外として除去した。 留保: 合冊2024年表記の所在確認用。
+> エビデンス水準: 二次資料（Wikipedia英語版）。原典URL: https://en.wikipedia.org/wiki/Shint%C5%8D_Tenk%C5%8Dkyo。取得日: 2026-12-27。取得経路: 保存ツール（変換テキストであり原典そのものではない）。画像は保存対象外として除去した。 留保: 合冊2024年表記の所在確認用。
 
 Japanese new religion
 

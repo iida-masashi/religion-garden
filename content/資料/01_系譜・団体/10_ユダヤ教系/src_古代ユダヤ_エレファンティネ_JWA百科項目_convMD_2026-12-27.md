@@ -9,9 +9,9 @@ tags:
 > [!note] エビデンス情報
 > - 原典URL: https://jwa.org/encyclopedia/article/elephantine
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: 事典項目（Jewish Women's Archive）のconvMD取得テキスト。TAD校訂版・所蔵・449年の根拠
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール
+> - エビデンス水準: 事典項目（Jewish Women's Archive）の保存ツールで取得テキスト。TAD校訂版・所蔵・449年の根拠
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # Elephantine

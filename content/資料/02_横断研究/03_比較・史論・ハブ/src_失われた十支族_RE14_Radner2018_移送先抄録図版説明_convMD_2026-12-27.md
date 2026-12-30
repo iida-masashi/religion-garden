@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://www.academia.edu/37712389/2018_The_Lost_Tribes_of_Israel_in_the_Context_of_the_Resettlement_Programme_of_the_Assyrian_Empire_In_S_Hasegawa_C_Levin_and_K_Radner_ed_The_Last_Days_of_the_Kingdom_of_Israel_Berlin_2018_101_123／取得日 2026-12-27／取得経路 convMD／水準：著者公開ページ（Academia.edu、Parallelフォールバック経由）の抄録・図版説明（Fig.2-3）水準。本文全文は未取得（第二校正稿である旨の注記あり）。ハラフ＝Halahhu地域（ドゥル・シャルキン）、メディアの町々＝属州中心Kišessim・Harharという同定枠組み。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://www.academia.edu/37712389/2018_The_Lost_Tribes_of_Israel_in_the_Context_of_the_Resettlement_Programme_of_the_Assyrian_Empire_In_S_Hasegawa_C_Levin_and_K_Radner_ed_The_Last_Days_of_the_Kingdom_of_Israel_Berlin_2018_101_123／取得日 2026-12-27／取得経路 保存ツール／水準：著者公開ページ（Academia.edu、Web取得サービスフォールバック経由）の抄録・図版説明（Fig.2-3）水準。本文全文は未取得（第二校正稿である旨の注記あり）。ハラフ＝Halahhu地域（ドゥル・シャルキン）、メディアの町々＝属州中心Kišessim・Harharという同定枠組み。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "(PDF) 2018 The “Lost Tribes of Israel” in the Context of the Resettlement Programme of the Assyrian Empire. In S. Hasegawa, C. Levin & K. Radner (ed.), The Last Days of the Kingdom of Israel (Berlin 2018) 101-123. | Academia"
@@ -11,7 +11,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.academia.edu/37712389/2018_The_Lost_Tribes_of_Israel_in_the_Context_of_the_Resettlement_Programme_of_the_Assyrian_Empire_In_S_Hasegawa_C_Levin_and_K_Radner_ed_The_Last_Days_of_the_Kingdom_of_Israel_Berlin_2018_101_123
+> Web取得サービス経由（原典ではない）。原典URL: https://www.academia.edu/37712389/2018_The_Lost_Tribes_of_Israel_in_the_Context_of_the_Resettlement_Programme_of_the_Assyrian_Empire_In_S_Hasegawa_C_Levin_and_K_Radner_ed_The_Last_Days_of_the_Kingdom_of_Israel_Berlin_2018_101_123
 
 First page of “2018 The “Lost Tribes of Israel” in the Context of the Resettlement Programme of the Assyrian Empire. In S. Hasegawa, C. Levin & K. Radner (ed.), The Last Days of the Kingdom of Israel (Berlin 2018) 101-123.” PDF Icon
 

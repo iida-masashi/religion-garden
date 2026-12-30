@@ -6,13 +6,13 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
-evidence_level: "一次資料（会社公式サイト）。convMD直接取得失敗のためParallel MCP web_fetch経由テキストであり原典ではない。原典URL・取得日はfrontmatter参照"
+evidence_note: "Web取得サービス経由（原典ではない）"
+evidence_level: "一次資料（会社公式サイト）。保存ツール直接取得失敗のためWeb取得サービス経由テキストであり原典ではない。原典URL・取得日は冒頭記録参照"
 ---
 
-> エビデンス水準: 一次資料（会社公式サイト）。convMD直接取得失敗のためParallel MCP web_fetch経由テキストであり原典ではない。原典URL・取得日はfrontmatter参照。取得日2026-12-20。
+> エビデンス水準: 一次資料（会社公式サイト）。保存ツール直接取得失敗のためWeb取得サービス経由テキストであり原典ではない。原典URL・取得日は冒頭記録参照。取得日2026-12-20。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://kowafoods.co.jp/
+> Web取得サービス経由（原典ではない）。原典URL: https://kowafoods.co.jp/
 
 * [](https://kowafoods.co.jp/page/mikkyoushoku)
 * [](https://kowafoods.co.jp/page/golddaypack)

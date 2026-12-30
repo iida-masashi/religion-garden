@@ -11,9 +11,9 @@ published_at: "2026-01-16"
 > [!info] エビデンス情報
 > - 原典URL: https://www.bibleodyssey.org/articles/dura-europos/
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術機関解説原文HTML（Bible Odyssey）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 Archaeological investigations at Dura-Europos, Syria, have yielded remarkable evidence of Jewish, Christian, and polytheistic communities since its unearthing in 1920.

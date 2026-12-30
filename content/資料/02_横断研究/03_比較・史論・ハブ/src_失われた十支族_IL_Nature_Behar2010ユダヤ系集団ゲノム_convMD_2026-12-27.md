@@ -2,14 +2,14 @@
 evidence_for: 失われた十支族（イスラエル側の調査・制度）
 original_url: "https://www.nature.com/articles/nature09103"
 retrieved: "2026-12-27"
-route: "convMD（直接取得503のためParallel web_fetchフォールバック）"
-level: "出版社ページのParallel経由テキスト。有料論文の抄録・プレビュー水準で全文ではない"
+route: "保存ツール（直接取得503のためWeb取得サービスフォールバック）"
+level: "出版社ページのWeb取得サービス経由テキスト。有料論文の抄録・プレビュー水準で全文ではない"
 ---
 
 > [!note] エビデンス水準
 > 原典URL: https://www.nature.com/articles/nature09103
-> 取得日: 2026-12-27／取得経路: convMD（直接取得503のためParallel web_fetchフォールバック）／水準: 出版社ページのParallel経由テキスト。有料論文の抄録・プレビュー水準で全文ではない。
-> 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール（直接取得503のためWeb取得サービスフォールバック）／水準: 出版社ページのWeb取得サービス経由テキスト。有料論文の抄録・プレビュー水準で全文ではない。
+> 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "The genome-wide structure of the Jewish people | Nature"
@@ -23,7 +23,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.nature.com/articles/nature09103
+> Web取得サービス経由（原典ではない）。原典URL: https://www.nature.com/articles/nature09103
 
 Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
 the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in

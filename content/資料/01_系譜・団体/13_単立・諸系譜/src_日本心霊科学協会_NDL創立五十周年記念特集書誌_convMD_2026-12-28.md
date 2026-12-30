@@ -1,17 +1,17 @@
 ---
-title: "src_日本心霊科学協会_NDL創立五十周年記念特集書誌_convMD_2026-12-28"
+title: "src_日本心霊科学協会_NDL創立五十周年記念特集書誌_保存ツール_2026-12-28"
 source: "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000008349811"
 created_at: "2026-12-28"
 tags: [evidence]
-evidence_level: "書誌スタブ（公的資料・NDLサーチ英語版書誌レコード）。『創立五十周年記念特集』2000.12・430p・22cm・年表あり・NDL所蔵SB8-H4・書誌ID000008349811・全国書誌番号21140800の確認に限る。本文未取得のため歴代役員一覧等の内容は確認できない。convMD取得テキストであり原典そのものではない"
+evidence_level: "書誌スタブ（公的資料・NDLサーチ英語版書誌レコード）。『創立五十周年記念特集』2000.12・430p・22cm・年表あり・NDL所蔵SB8-H4・書誌ID000008349811・全国書誌番号21140800の確認に限る。本文未取得のため歴代役員一覧等の内容は確認できない。保存ツールで取得テキストであり原典そのものではない"
 ---
 
-# src_日本心霊科学協会_NDL創立五十周年記念特集書誌_convMD_2026-12-28
+# src_日本心霊科学協会_NDL創立五十周年記念特集書誌_保存ツール_2026-12-28
 
 - 原典URL: https://ndlsearch.ndl.go.jp/en/books/R100000002-I000008349811
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli "<URL>" --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存。CiNii分はconvMD内Parallel web_fetchフォールバック）
-- エビデンス水準: 書誌スタブ（公的資料・NDLサーチ英語版書誌レコード）。『創立五十周年記念特集』2000.12・430p・22cm・年表あり・NDL所蔵SB8-H4・書誌ID000008349811・全国書誌番号21140800の確認に限る。本文未取得のため歴代役員一覧等の内容は確認できない。convMD取得テキストであり原典そのものではない。
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli "<URL>" --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存。CiNii分は保存ツール内Web取得サービスフォールバック）
+- エビデンス水準: 書誌スタブ（公的資料・NDLサーチ英語版書誌レコード）。『創立五十周年記念特集』2000.12・430p・22cm・年表あり・NDL所蔵SB8-H4・書誌ID000008349811・全国書誌番号21140800の確認に限る。本文未取得のため歴代役員一覧等の内容は確認できない。保存ツールで取得テキストであり原典そのものではない。
 - 画像リンクは保存対象外として除去した。
 
 ## Search by Bookstore

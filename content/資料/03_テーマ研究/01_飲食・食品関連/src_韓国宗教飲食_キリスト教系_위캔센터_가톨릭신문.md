@@ -16,7 +16,7 @@ ocr_engine: null
 external_service: null
 paid_service_used: false
 ---
-> エビデンス来歴: 原典URL http://www.catholictimes.org/192608 ／ 取得日 2026-12-29 ／ 取得経路 convMD（direct extraction）／ 水準 報道（教団系媒体）。以下はconvMD抽出本文で、原典そのものではない。
+> エビデンス来歴: 原典URL http://www.catholictimes.org/192608 ／ 取得日 2026-12-29 ／ 取得経路 保存ツール（direct extraction）／ 水準 報道（教団系媒体）。以下は保存ツールで抽出本文で、原典そのものではない。
 
 
 입력일 2010-08-25 09:42:00 수정일 2010-08-25 09:42:00 발행일 2010-08-29 제 2711호 9면

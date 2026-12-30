@@ -10,7 +10,7 @@ quality_flags:
   - "表の崩れの疑い（1 箇所）"
 ---
 
-> 取得記録：原典URL https://rcastoragev2.blob.core.windows.net/6ce58cc2cb3871f714174800c4619da5/PMC5020127.pdf／取得日 2026-12-27／取得経路 convMD／水準 査読付き学術論文（Hum Genet 135:1127-1143, DOI 10.1007/s00439-016-1698-y、PMC5020127）PDFのconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://rcastoragev2.blob.core.windows.net/6ce58cc2cb3871f714174800c4619da5/PMC5020127.pdf／取得日 2026-12-27／取得経路 保存ツール／水準 査読付き学術論文（Hum Genet 135:1127-1143, DOI 10.1007/s00439-016-1698-y、PMC5020127）PDFの保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 Hum Genet (2016) 135:1127–1143 DOI 10.1007/s00439-016-1698-y

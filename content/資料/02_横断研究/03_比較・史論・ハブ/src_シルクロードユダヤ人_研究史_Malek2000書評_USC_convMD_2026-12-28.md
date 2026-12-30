@@ -8,7 +8,7 @@ tags:
 published_at: "2000-01-01"
 ---
 
-> 取得記録：原典URL https://china.usc.edu/node/21607／取得日 2026-12-28／取得経路 convMD／水準 USC掲載の学術書評本文（H-Asia 2001）のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://china.usc.edu/node/21607／取得日 2026-12-28／取得経路 保存ツール／水準 USC掲載の学術書評本文（H-Asia 2001）の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 Roman Malik, ed. *From Kaifeng ... to Shanghai: Jews in China*. Monumenta Serica Monograph Series, 46. Nettetal, Germany: Steyler Verlag, 2000.
 

@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "1998-01-01"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 学術レビュー本文のParallel web_fetch経由テキスト（原典そのものではない。403のため代替取得）。原典URL: https://www.researchgate.net/publication/287632206_Effective_microorganisms_and_their_influence_on_vegetable_production_-_A_review。取得日: 2026-12-27。取得経路: convMD。convMD変換テキストは原典そのものではない。取得テキスト後半には無関係な論文の引用箇所が混入しているため、冒頭のレビュー要旨・本文部分のみを根拠とする。
+> エビデンス水準: 学術レビュー本文のWeb取得サービス経由テキスト（原典そのものではない。403のため代替取得）。原典URL: https://www.researchgate.net/publication/287632206_Effective_microorganisms_and_their_influence_on_vegetable_production_-_A_review。取得日: 2026-12-27。取得経路: 保存ツール。変換テキストは原典そのものではない。取得テキスト後半には無関係な論文の引用箇所が混入しているため、冒頭のレビュー要旨・本文部分のみを根拠とする。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.researchgate.net/publication/287632206_Effective_microorganisms_and_their_influence_on_vegetable_production_-_A_review
+> Web取得サービス経由（原典ではない）。原典URL: https://www.researchgate.net/publication/287632206_Effective_microorganisms_and_their_influence_on_vegetable_production_-_A_review
 
 Article PDF Available
 

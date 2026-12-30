@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論・海外研究"
 原典URL: "https://searchworks.stanford.edu/view/5053215"
 取得日: "2026-12-27"
-取得経路: "convMD（Parallel web_fetchフォールバック、原典ではない）"
+取得経路: "保存ツール（Web取得サービスフォールバック、原典ではない）"
 水準: "大学図書館書誌スタブ（本文未取得）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。著作権のある本文の全文転載はしていない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://searchworks.stanford.edu/view/5053215
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（Parallel web_fetchフォールバック、原典ではない）
+> - 取得経路: 保存ツール（Web取得サービスフォールバック、原典ではない）
 > - 水準: 大学図書館書誌スタブ（本文未取得）
 
 ---
@@ -24,7 +24,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://searchworks.stanford.edu/view/5053215
+> Web取得サービス経由（原典ではない）。原典URL: https://searchworks.stanford.edu/view/5053215
 
 Skip to main content Skip to search
 

@@ -2,7 +2,7 @@
 title: "ホスティア販売（お告げの聖母 大分トラピスト修道院 公式サイト）"
 source: "https://www.mmjp.or.jp/trappist/image06/index.html"
 created_at: "2026-11-26"
-note: "convMD変換ではShift_JISの文字化けが発生したため、公式ページのHTMLをデコードして本文を転記した。"
+note: "保存ツール変換ではShift_JISの文字化けが発生したため、公式ページのHTMLをデコードして本文を転記した。"
 evidence_level: "Web取得テキスト（水準・取得経路未記録。原典ではない）"
 ---
 

@@ -7,13 +7,13 @@ tags:
   - "parallel"
 published_at: "2005-01-01"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得記録：原典URL https://www.researchgate.net/publication/228593989_Tracking_the_genetic_imprints_of_lost_Jewish_tribes_among_the_gene_pool_of_Kuki-Chin-Mizo_population_of_India／取得日 2026-12-27／取得経路 convMD／水準 非査読投稿（Genome Biology 2004, 6:P1、誌面にNOT PEER-REVIEWED明記）のResearchGate経由convMD取得テキスト（Parallel fallback含む）。査読付き論文ではない。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.researchgate.net/publication/228593989_Tracking_the_genetic_imprints_of_lost_Jewish_tribes_among_the_gene_pool_of_Kuki-Chin-Mizo_population_of_India／取得日 2026-12-27／取得経路 保存ツール／水準 非査読投稿（Genome Biology 2004, 6:P1、誌面にNOT PEER-REVIEWED明記）のResearchGate経由保存ツールで取得テキスト（Web取得サービス fallback含む）。査読付き論文ではない。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.researchgate.net/publication/228593989_Tracking_the_genetic_imprints_of_lost_Jewish_tribes_among_the_gene_pool_of_Kuki-Chin-Mizo_population_of_India
+> Web取得サービス経由（原典ではない）。原典URL: https://www.researchgate.net/publication/228593989_Tracking_the_genetic_imprints_of_lost_Jewish_tribes_among_the_gene_pool_of_Kuki-Chin-Mizo_population_of_India
 
 * Home
 * General Biochemistry

@@ -7,13 +7,13 @@ tags:
   - "parallel"
 published_at: "1998-07-20"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得記録：原典URL https://www.britannica.com/topic/Pashto-language／取得日 2026-12-27／取得経路 convMD（Parallelフォールバック経由のものはfrontmatterに明記）／水準 百科事典項目本文のconvMD取得テキスト（Parallel経由）。言語系統の補助。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://www.britannica.com/topic/Pashto-language／取得日 2026-12-27／取得経路 保存ツール（Web取得サービスフォールバック経由のものは冒頭記録に明記）／水準 百科事典項目本文の保存ツールで取得テキスト（Web取得サービス経由）。言語系統の補助。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/topic/Pashto-language
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/Pashto-language
 
 [Pashto language](https://www.britannica.com/topic/Pashto-language)
 

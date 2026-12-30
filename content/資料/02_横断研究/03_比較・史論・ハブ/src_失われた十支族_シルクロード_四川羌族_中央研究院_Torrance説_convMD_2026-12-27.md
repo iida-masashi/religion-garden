@@ -7,7 +7,7 @@ tags:
   - "general"
 ---
 
-> 取得記録：原典URL http://ethno.ihp.sinica.edu.tw/en/southwest/main_QI-04.html／取得日 2026-12-27／取得経路 convMD／水準 研究機関（中央研究院民族學研究所）解説原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL http://ethno.ihp.sinica.edu.tw/en/southwest/main_QI-04.html／取得日 2026-12-27／取得経路 保存ツール／水準 研究機関（中央研究院民族學研究所）解説原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 |  | 
 |  | 

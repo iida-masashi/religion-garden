@@ -1,9 +1,9 @@
 > エビデンス情報
 > - 原典URL: https://archive.org/stream/japaneseart00artgoog/japaneseart00artgoog_djvu.txt
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（Internet Archive全文テキスト）
+> - 取得経路: 保存ツール（Internet Archive全文テキスト）
 > - 水準: 原文（1898年刊書誌のOCRテキスト。該当は書目28-31番）
-> - convMD取得テキストは原典そのものではない。
+> - 保存ツールで取得テキストは原典そのものではない。
 
 ---
 

@@ -10,9 +10,9 @@ quality_score: 100
 > [!note] エビデンス情報
 > - 原典URL: https://cdr.creighton.edu/server/api/core/bitstreams/5deb0e46-b17e-4687-9719-80b1a4d0f9e0/content
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: 大学紀要（Journal of Religion & Society 3, 2001）論文のconvMD取得テキスト。従来年代説擁護側
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール
+> - エビデンス水準: 大学紀要（Journal of Religion & Society 3, 2001）論文の保存ツールで取得テキスト。従来年代説擁護側
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # Journal of Religion & Society Volume 3 (2001)

@@ -1,9 +1,9 @@
 > エビデンス情報
 > - 原典URL: https://www.kirishin.com/book/68331/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（Parallel経由の可能性あり、原典ではない）
+> - 取得経路: 保存ツール（Web取得サービス経由の可能性あり、原典ではない）
 > - 水準: 要約（学術書の書評）
-> - convMD取得テキストは原典そのものではない。
+> - 保存ツールで取得テキストは原典そのものではない。
 
 ---
 
@@ -19,7 +19,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.kirishin.com/book/68331/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.kirishin.com/book/68331/
 
 # [Kirishin](https://www.kirishin.com/)
 

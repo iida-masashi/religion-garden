@@ -11,9 +11,9 @@ published_at: "2020-01-01"
 > [!info] エビデンス情報
 > - 原典URL: https://plato.stanford.edu/archIves/win2022/entries/trinity/trinity-history.html
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 学術百科事典項目（Stanford Encyclopedia of Philosophy Winter 2022補遺）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 #### Supplement to [Trinity](https://plato.stanford.edu/archIves/win2022/entries/trinity/index.html)

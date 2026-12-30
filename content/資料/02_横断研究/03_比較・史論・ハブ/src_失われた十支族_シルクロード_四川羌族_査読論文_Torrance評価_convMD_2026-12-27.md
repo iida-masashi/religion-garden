@@ -9,7 +9,7 @@ author: "Caroline G Seed; Daniel Lioy; Rikus Fick"
 published_at: "2026-01-01"
 ---
 
-> 取得記録：原典URL https://scielo.org.za/scielo.php?script=sci_arttext&pid=S2305-08532016000100044&lng=es&nrm=iso／取得日 2026-12-27／取得経路 convMD／水準 査読付き学術論文原文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://scielo.org.za/scielo.php?script=sci_arttext&pid=S2305-08532016000100044&lng=es&nrm=iso／取得日 2026-12-27／取得経路 保存ツール／水準 査読付き学術論文原文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 ## Servicios Personalizados
 

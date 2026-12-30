@@ -12,9 +12,9 @@ published_at: "2017-02-18"
 > [!info] エビデンス情報
 > - 原典URL: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Prester_John
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 1911年版ブリタニカ項目の翻刻（Wikisource）。古い学説水準として使う
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 # 1911 Encyclopædia Britannica/Prester John
 

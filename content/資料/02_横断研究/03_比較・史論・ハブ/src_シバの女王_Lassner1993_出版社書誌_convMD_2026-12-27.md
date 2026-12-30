@@ -1,11 +1,11 @@
 ---
 原典URL: https://www.verdiedition.com/ucp/books/book/chicago/D/bo3634130.html
 取得日: 2026-12-27
-取得経路: convMD
+取得経路: 保存ツール
 エビデンス水準: 学術書の出版社書誌・目次（本文未取得）
 ---
 
-> convMD取得テキストであり、原典そのものではない。
+> 保存ツールで取得テキストであり、原典そのものではない。
 
 ---
 title: "Demonizing the Queen of Sheba"

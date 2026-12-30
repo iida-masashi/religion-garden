@@ -19,8 +19,8 @@ paid_service_used: false
 ---
 
 > [!note] エビデンス来歴（2026-12-29調査）
-> - 取得日: 2026-12-29（convMD frontmatterのcreated_atはUTC表示）
-> - 取得経路: convMD（uv run python -m convmd.cli、direct抽出）。原典URLはfrontmatter `source` を参照。画像は保存対象外のため画像リンクを除去した。
+> - 取得日: 2026-12-29（保存ツール 冒頭記録のcreated_atはUTC表示）
+> - 取得経路: 保存ツール（uv run python -m convmd.cli、direct抽出）。原典URLは冒頭記録 `source` を参照。画像は保存対象外のため画像リンクを除去した。
 > - エビデンス水準: 報道（月刊ガーデニング2025年7月号）
 > - 要訳（該当箇所のみ、韓国語原文は本文保持）: 「경내에 마련된 마야사 직영 카페」＝境内に設けられた摩耶寺直営カフェ。
 

@@ -11,9 +11,9 @@ published_at: "1997-02-01"
 > [!info] エビデンス情報
 > 原典URL: https://inri.client.jp/hexagon/floorA3F_hb/a3fhb010.html
 > 取得日: 2026-12-27
-> 取得経路: convMD
+> 取得経路: 保存ツール
 > 水準: 主張側リスト系ウェブサイト（日ユ同祖論者の共通点列挙と自称）
-> 留保: 個別主張の出典提示なし。所在確認用。 convMD取得テキストは原典そのものではない。主張側の解釈であり事実として扱わない。
+> 留保: 個別主張の出典提示なし。所在確認用。 保存ツールで取得テキストは原典そのものではない。主張側の解釈であり事実として扱わない。
 
 
 | ![home](images/mini_hexagon_top2_h35_1ab23ef2.gif) | [ヘブライの館２](http://inri.client.jp/hexagon/index2.html)｜[総合案内所](http://inri.client.jp/hexagon/floorA0F/_floorA0F.html)｜[休憩室](http://inri.client.jp/hexagon/floorTOP/_floorTOP.html) | ![Amazon.co.jpの売れ筋ランキング](images/banner_amazon_ranking_top2_3cf6e205.gif) | 

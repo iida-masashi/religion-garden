@@ -51,8 +51,8 @@ Chidester『Authentic Fakes』（2005年）は「最初の仮想宗教」、Cusa
 
 | 出典 | 水準 |
 |---|---|
-| [[src_Discordian_英語版Wikipedia_convMD_2026-12-27]] | 二次資料（convMD保存） |
-| [[src_Discordian_日本ディスコーディアン協会公式_convMD_2026-12-27]] | 団体公式本文（convMD保存）。主張として分離 |
+| [[src_Discordian_英語版Wikipedia_convMD_2026-12-27|src_Discordian_英語版Wikipedia_保存ツール_2026-12-27]] | 二次資料（保存済み） |
+| [[src_Discordian_日本ディスコーディアン協会公式_convMD_2026-12-27|src_Discordian_日本ディスコーディアン協会公式_保存ツール_2026-12-27]] | 団体公式本文（保存済み）。主張として分離 |
 
 ## 7. 未確認事項
 

@@ -9,7 +9,7 @@ author: "Mohamed A Almarri; Marc Haber; Reem A Lootah; Pille Hallast; Saeed Al T
 published_at: "2021-09-02"
 ---
 
-> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC8445022/／取得日 2026-12-27／取得経路 convMD（Parallelフォールバック経由のものはfrontmatterに明記）／水準 査読付き論文原文（Cell 2021、PMC公開版）のconvMD取得テキスト。中東8集団137ゲノム。十支族同定研究ではない。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC8445022/／取得日 2026-12-27／取得経路 保存ツール（Web取得サービスフォールバック経由のものは冒頭記録に明記）／水準 査読付き論文原文（Cell 2021、PMC公開版）の保存ツールで取得テキスト。中東8集団137ゲノム。十支族同定研究ではない。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 ## Summary

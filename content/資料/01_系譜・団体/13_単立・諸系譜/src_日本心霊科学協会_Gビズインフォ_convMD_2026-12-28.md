@@ -1,17 +1,17 @@
 ---
-title: "src_日本心霊科学協会_Gビズインフォ_convMD_2026-12-28"
+title: "src_日本心霊科学協会_Gビズインフォ_保存ツール_2026-12-28"
 source: "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6011105005398"
 created_at: "2026-12-28"
 tags: [evidence]
-evidence_level: "公的資料（経済産業省gBizINFO、政府保有法人情報の二次利用提供）。事業所所在地・被保険者数4人・法人番号公表サイト由来データ取得日2025年12月5日の確認に限る。財務・決算情報は空欄。convMD取得テキストであり原典そのものではない"
+evidence_level: "公的資料（経済産業省gBizINFO、政府保有法人情報の二次利用提供）。事業所所在地・被保険者数4人・法人番号公表サイト由来データ取得日2025年12月5日の確認に限る。財務・決算情報は空欄。保存ツールで取得テキストであり原典そのものではない"
 ---
 
-# src_日本心霊科学協会_Gビズインフォ_convMD_2026-12-28
+# src_日本心霊科学協会_Gビズインフォ_保存ツール_2026-12-28
 
 - 原典URL: https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6011105005398
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli --input-file /tmp/shinrei_urls.txt --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存）
-- エビデンス水準: 公的資料（経済産業省gBizINFO、政府保有法人情報の二次利用提供）。事業所所在地・被保険者数4人・法人番号公表サイト由来データ取得日2025年12月5日の確認に限る。財務・決算情報は空欄。convMD取得テキストであり原典そのものではない。
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy='localhost,127.0.0.1' NO_PROXY='localhost,127.0.0.1'、uv run python -m convmd.cli --input-file /tmp/shinrei_urls.txt --output-dir /tmp/shinrei_conv 経由で本ファイルへ保存）
+- エビデンス水準: 公的資料（経済産業省gBizINFO、政府保有法人情報の二次利用提供）。事業所所在地・被保険者数4人・法人番号公表サイト由来データ取得日2025年12月5日の確認に限る。財務・決算情報は空欄。保存ツールで取得テキストであり原典そのものではない。
 - 画像リンクは保存対象外として除去した。
 
 経済産業省が提供する gBizINFO(Gビズインフォ) は、政府保有の法人情報を法人番号に紐づけてデータ整理を行い、２次利用可能なオープンデータとして情報提供するサイトです。

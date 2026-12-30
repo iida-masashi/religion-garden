@@ -9,7 +9,7 @@ author: "H R"
 published_at: "2024-11-01"
 ---
 
-> 取得記録：原典URL https://www.jewishencyclopedia.com/articles/14094-subbotniki／取得日 2026-12-28／取得経路 convMD／水準 1901-1906年刊Jewish Encyclopedia項目のウェブ転載。時代の判断を含む。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.jewishencyclopedia.com/articles/14094-subbotniki／取得日 2026-12-28／取得経路 保存ツール／水準 1901-1906年刊Jewish Encyclopedia項目のウェブ転載。時代の判断を含む。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 ## Table of Contents

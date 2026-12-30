@@ -1,5 +1,5 @@
 ---
-evidence_level: "経由取得テキスト（convMD取得・原典ではない）"
+evidence_level: "経由取得テキスト（保存ツールで取得・原典ではない）"
 evidence_flags: "原典URL・取得日・取得経路は本文冒頭注記参照。画像は保存対象外として除去"
 title: "Faithful stewardship nurtures sustainable haven in Hokkaido"
 source: "https://www.mennonitemission.net/news/faithful-stewardship-nurtures-sustainable-haven-in-hokkaido/"
@@ -10,7 +10,7 @@ tags:
 published_at: "2025-05-14"
 ---
 
-> エビデンス水準: 経由取得テキスト（convMD取得・原典ではない）。原典URL: https://www.mennonitemission.net/news/faithful-stewardship-nurtures-sustainable-haven-in-hokkaido/ ／ 取得日: 2026-12-20 ／ 取得経路: convMD（直接取得）。経由テキストは原典そのものではない。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
+> エビデンス水準: 経由取得テキスト（保存ツールで取得・原典ではない）。原典URL: https://www.mennonitemission.net/news/faithful-stewardship-nurtures-sustainable-haven-in-hokkaido/ ／ 取得日: 2026-12-20 ／ 取得経路: 保存ツール（直接取得）。経由テキストは原典そのものではない。読み方は [[00_資料の読み方_エビデンス水準]] 参照。
 [Akiko Aratani and Raymond Epp](https://www.mennonitemission.net/workers/akiko-aratani-and-raymond-epp/), Mennonite Mission Network associates in Japan, since 2007, have lived their faith through sustainable practices in faith and farming.
 
 It’s lambing season at [Menno Village](https://www.mennonitemission.net/partners/menno-village/), a farm in Hokkaido, Japan. The flock of sheep, which will soon swell to 100 head, has been rebuilding soil fertility in the degraded and compacted rice fields through an adaptive grazing system.

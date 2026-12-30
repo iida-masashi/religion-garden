@@ -2,17 +2,17 @@
 evidence_header: "失われた十支族・アメリカ側調査"
 原典URL: "https://hms.harvard.edu/news/ancient-dna-provides-new-insights-ashkenazi-jewish-history"
 取得日: "2026-12-27"
-取得経路: "convMD（403のためParallel web_fetchフォールバック）"
+取得経路: "保存ツール（403のためWeb取得サービスフォールバック）"
 水準: "研究機関（Harvard Medical School公式紹介。原論文Cell 2022の紹介であり論文原文ではない）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://hms.harvard.edu/news/ancient-dna-provides-new-insights-ashkenazi-jewish-history
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（403のためParallel web_fetchフォールバック）
+> - 取得経路: 保存ツール（403のためWeb取得サービスフォールバック）
 > - 水準: 研究機関（Harvard Medical School公式紹介。原論文Cell 2022の紹介であり論文原文ではない）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Ancient DNA Provides New Insights into Ashkenazi Jewish History | Harvard Medical School"
@@ -26,7 +26,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://hms.harvard.edu/news/ancient-dna-provides-new-insights-ashkenazi-jewish-history
+> Web取得サービス経由（原典ではない）。原典URL: https://hms.harvard.edu/news/ancient-dna-provides-new-insights-ashkenazi-jewish-history
 
 Menu
 

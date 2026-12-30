@@ -1,8 +1,8 @@
 > 原典URL: https://www.ebsco.com/research-starters/history/jews-return-babylonian-captivity/
 > 取得日: 2026-12-27
-> 取得経路: convMD
-> 水準: 研究入門記事本文のconvMD取得テキスト
-> 注: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得経路: 保存ツール
+> 水準: 研究入門記事本文の保存ツールで取得テキスト
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Jews Return from the Babylonian Captivity"

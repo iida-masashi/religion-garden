@@ -7,7 +7,7 @@ tags:
   - "blog"
 ---
 
-> エビデンス水準: 当事者・批判側の論考本文（判決文原文は未取得）。原典URL: https://samakita.hatenablog.com/entry/2023/10/01/134409。取得日: 2026-12-27。取得経路: convMD。convMD変換テキストは原典そのものではない。
+> エビデンス水準: 当事者・批判側の論考本文（判決文原文は未取得）。原典URL: https://samakita.hatenablog.com/entry/2023/10/01/134409。取得日: 2026-12-27。取得経路: 保存ツール。変換テキストは原典そのものではない。
 
 [2023-10-01](https://samakita.hatenablog.com/archive/2023/10/01)
 

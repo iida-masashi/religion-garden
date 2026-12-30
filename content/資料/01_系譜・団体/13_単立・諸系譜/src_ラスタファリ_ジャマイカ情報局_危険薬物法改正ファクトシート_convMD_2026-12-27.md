@@ -8,7 +8,7 @@ tags:
 published_at: "2017-07-06"
 ---
 
-> エビデンス記録：原典URL https://jis.gov.jm/features/dangerous-drugs-act-facts/ ／取得日 2026-12-27 ／取得経路 convMD（--evidence-theme指定） ／エビデンス水準 公的資料（ジャマイカ政府情報局JISの解説ページ） ／convMD取得テキストであり原典そのものではない。
+> エビデンス記録：原典URL https://jis.gov.jm/features/dangerous-drugs-act-facts/ ／取得日 2026-12-27 ／取得経路 保存ツール（--evidence-theme指定） ／エビデンス水準 公的資料（ジャマイカ政府情報局JISの解説ページ） ／保存ツールで取得テキストであり原典そのものではない。
 
 
 # Dangerous Drugs Act Facts

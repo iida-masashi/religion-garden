@@ -1,4 +1,4 @@
-> 取得記録：原典URL https://lab.tianmu.org/beta/celtic/welsh-and-manx/early-welsh-texts/the-letter-of-prester-john-robert-williams/／取得日 2026-12-28／取得経路 convMD／水準 Robert Williams 1892年英訳（ウェールズ語版経由）のconvMD取得テキスト。12世紀偽書簡の翻訳であり、ラテン語原典そのものではない。convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得記録：原典URL https://lab.tianmu.org/beta/celtic/welsh-and-manx/early-welsh-texts/the-letter-of-prester-john-robert-williams/／取得日 2026-12-28／取得経路 保存ツール／水準 Robert Williams 1892年英訳（ウェールズ語版経由）の保存ツールで取得テキスト。12世紀偽書簡の翻訳であり、ラテン語原典そのものではない。保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "The Letter of Prester John"

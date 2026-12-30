@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> 取得記録：原典URL https://en.wikipedia.org/wiki/Israelite_Indian_Myth／取得日 2026-12-28／取得経路 convMD／水準 二次資料（Wikipedia英語版）。ベーリング海峡経由説（Garcia・メナシェ）の概観。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://en.wikipedia.org/wiki/Israelite_Indian_Myth／取得日 2026-12-28／取得経路 保存ツール／水準 二次資料（Wikipedia英語版）。ベーリング海峡経由説（Garcia・メナシェ）の概観。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 Theory that Native Americans are one of the lost tribes of Israel

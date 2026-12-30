@@ -7,13 +7,13 @@ tags:
   - "parallel"
 published_at: "2023-10-16"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得記録：原典URL https://minorityrights.org/communities/jews/／取得日 2026-12-27／取得経路 convMD／水準 研究・人権機関（Minority Rights Group）解説原文のconvMD取得テキスト（補助）。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://minorityrights.org/communities/jews/／取得日 2026-12-27／取得経路 保存ツール／水準 研究・人権機関（Minority Rights Group）解説原文の保存ツールで取得テキスト（補助）。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://minorityrights.org/communities/jews/
+> Web取得サービス経由（原典ではない）。原典URL: https://minorityrights.org/communities/jews/
 
 Decline cookies Allow cookies
 

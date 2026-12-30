@@ -1,11 +1,11 @@
 ---
 原典URL: https://whc.Unesco.org/en/decisions/8049
 取得日: 2026-12-27
-取得経路: convMD
+取得経路: 保存ツール
 エビデンス水準: 公的機関（UNESCO）公式決定文
 ---
 
-> convMD取得テキストであり、原典そのものではない。
+> 保存ツールで取得テキストであり、原典そのものではない。
 
 ---
 title: "UNESCO World Heritage Centre - Decision - 18 EXT.COM 5.3 "
@@ -18,7 +18,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://whc.Unesco.org/en/decisions/8049
+> Web取得サービス経由（原典ではない）。原典URL: https://whc.Unesco.org/en/decisions/8049
 
 [World Heritage Convention](https://whc.unesco.org/en/) [Resolutions / Decisions](https://whc.unesco.org/en/decisions/) [18 EXT.COM 5.3](https://whc.unesco.org/en/decisions/8049)
 

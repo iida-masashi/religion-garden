@@ -6,16 +6,16 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > 原典URL: https://www.bloomsbury.com/uk/dynamism-and-the-ageing-of-a-japanese-new-religion-9781350086517/
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック経由。原典ではない）
-> エビデンス水準: 書誌スタブ／出版社紹介文の抄録。本文（OA）そのものではない。convMD抽出テキストは原典そのものではない。画像は保存対象外。
+> 取得経路: 保存ツール（Web取得サービスフォールバック経由。原典ではない）
+> エビデンス水準: 書誌スタブ／出版社紹介文の抄録。本文（OA）そのものではない。保存ツールで抽出テキストは原典そのものではない。画像は保存対象外。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.bloomsbury.com/uk/dynamism-and-the-ageing-of-a-japanese-new-religion-9781350086517/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.bloomsbury.com/uk/dynamism-and-the-ageing-of-a-japanese-new-religion-9781350086517/
 
 [](https://www.bloomsbury.com/uk/)
 

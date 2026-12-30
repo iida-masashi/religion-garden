@@ -1,8 +1,8 @@
 > 原典URL: https://segulamag.com/en/pure-life-ancient-ritual-baths/
 > 取得日: 2026-12-27
-> 取得経路: convMD
-> 水準: 歴史雑誌記事本文のconvMD取得テキスト
-> 注: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得経路: 保存ツール
+> 水準: 歴史雑誌記事本文の保存ツールで取得テキスト
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Pure Life - Ancient Ritual Baths"

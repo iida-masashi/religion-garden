@@ -2,10 +2,10 @@
 evidence_header:
   原典URL: "https://hjcbt.org/additionalFacilities/departmentStore?lang=en"
   取得日: "2026-12-29"
-  取得経路: "convMD（no_proxy指定、uv run python -m convmd.cli）"
+  取得経路: "保存ツール（no_proxy指定、uv run python -m convmd.cli）"
   エビデンス水準: "公式案内抽出（英語版）"
   資料名: "HJ天宙天宝修練院公式（英語版、부흥백화점・효정부흥키즈카페）"
-  注記: "convMD抽出テキストであり原典そのものではない。画像リンクは抽出先相対パスの場合がある"
+  注記: "保存ツールで抽出テキストであり原典そのものではない。画像リンクは抽出先相対パスの場合がある"
 ---
 
 ---

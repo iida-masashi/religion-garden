@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2021-11-18"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準: 当事者団体資料（Innocence Project発表。Parallel web_fetch経由、原典ではない）。原典URL: https://innocenceproject.org/news/historic-exonerations-muhammad-aziz-khalil-islam-1965-assassination-of-malcolm-x/。取得日: 2026-12-20。取得経路: convMD（直接取得403のためParallel web_fetchフォールバック）。経由テキストは原典そのものではない。
+> エビデンス水準: 当事者団体資料（Innocence Project発表。Web取得サービス経由、原典ではない）。原典URL: https://innocenceproject.org/news/historic-exonerations-muhammad-aziz-khalil-islam-1965-assassination-of-malcolm-x/。取得日: 2026-12-20。取得経路: 保存ツール（直接取得403のためWeb取得サービスフォールバック）。経由テキストは原典そのものではない。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://innocenceproject.org/news/historic-exonerations-muhammad-aziz-khalil-islam-1965-assassination-of-malcolm-x/
+> Web取得サービス経由（原典ではない）。原典URL: https://innocenceproject.org/news/historic-exonerations-muhammad-aziz-khalil-islam-1965-assassination-of-malcolm-x/
 
 * [News](https://innocenceproject.org/news/)
 

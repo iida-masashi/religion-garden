@@ -7,17 +7,17 @@ tags:
   - "parallel"
 published_at: "2016-08-08"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 > [!info] エビデンス情報
 > - 原典URL: https://www.iranicaonline.org/articles/christianity-iii/?generate_pdf=1
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 百科事典項目（Nicholas Sims-Williams、1991年初出・2016年更新表示）
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.iranicaonline.org/articles/christianity-iii/?generate_pdf=1
+> Web取得サービス経由（原典ではない）。原典URL: https://www.iranicaonline.org/articles/christianity-iii/?generate_pdf=1
 
 Vol. V, Fasc. 5, pp. 530-534
 

@@ -12,9 +12,9 @@ published_at: "2024-01-01"
 > [!note] エビデンス情報
 > - 原典URL: https://www.jewishbible.org/articles/daughters-of-zelophehad/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 学術誌記事本文
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 [← Back to Vol. 52:1 contents](https://www.jewishbible.org/issues/52-1)

@@ -1,11 +1,11 @@
 ---
 原典URL: https://mdpi-res.com/d_attachment/religions/religions-12-00795/article_deploy/religions-12-00795.pdf?version=1632407366
 取得日: 2026-12-27
-取得経路: convMD
+取得経路: 保存ツール
 エビデンス水準: 査読付き学術論文原文（Religions 2021, 12, 795、Brandeis大学）
 ---
 
-> convMD取得テキストであり、原典そのものではない。
+> 保存ツールで取得テキストであり、原典そのものではない。
 
 ---
 title: "religions-12-00795.pdf"

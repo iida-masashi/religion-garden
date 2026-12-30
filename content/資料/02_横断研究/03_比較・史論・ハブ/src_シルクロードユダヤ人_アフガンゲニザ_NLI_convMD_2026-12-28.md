@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2021-03-14"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得記録：原典URL https://www.nli.org.il/en/discover/judaism/jewish-people-treasures/afghan-genizah／取得日 2026-12-28／取得経路 convMD／水準 イスラエル国立図書館公式解説。convMDのParallel web_fetch経由テキストで原典そのものではないのconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.nli.org.il/en/discover/judaism/jewish-people-treasures/afghan-genizah／取得日 2026-12-28／取得経路 保存ツール／水準 イスラエル国立図書館公式解説。保存ツールのWeb取得サービス経由テキストで原典そのものではないの保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.nli.org.il/en/discover/judaism/jewish-people-treasures/afghan-genizah
+> Web取得サービス経由（原典ではない）。原典URL: https://www.nli.org.il/en/discover/judaism/jewish-people-treasures/afghan-genizah
 
 1. [Home](https://www.nli.org.il/en "Home")
 2. [Discover](https://www.nli.org.il/en/discover "Discover")

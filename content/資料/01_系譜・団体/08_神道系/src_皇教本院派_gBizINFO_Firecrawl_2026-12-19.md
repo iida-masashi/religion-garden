@@ -1,9 +1,9 @@
 ---
-title: "gBizINFO（Firecrawl取得）"
+title: "gBizINFO（Web取得サービス取得）"
 source_url: "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=7320005000584"
-retrieved_via: "Firecrawl scrape (api.firecrawl.dev/v2/scrape)"
+retrieved_via: "Web取得サービス scrape (api.firecrawl.dev/v2/scrape)"
 retrieved_at: "2026-12-19"
-note: "Firecrawl経由のテキストは原典ではない。原典URLは source_url を参照。"
+note: "Web取得サービス経由のテキストは原典ではない。原典URLは source_url を参照。"
 firecrawl_http_status: 200
 page_status_code: 200
 credits_used: 1
@@ -17,7 +17,7 @@ evidence_flags: "同一source URLの重複2件（近似重複として保持。�
 # gBizINFO
 
 - 原典URL: https://info.gbiz.go.jp/hojin/ichiran?hojinBango=7320005000584
-- 取得経路: Firecrawl経由（2026-12-19）
+- 取得経路: Web取得サービス経由（2026-12-19）
 - 従来の失敗内容: JS描画で個別法人本文なし
 
 ---

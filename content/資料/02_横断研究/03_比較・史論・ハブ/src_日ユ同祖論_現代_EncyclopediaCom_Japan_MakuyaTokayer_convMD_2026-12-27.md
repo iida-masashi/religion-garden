@@ -12,9 +12,9 @@ published_at: "2026-12-27"
 > [!info] エビデンス情報
 > 原典URL: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/japan
 > 取得日: 2026-12-27
-> 取得経路: convMD
+> 取得経路: 保存ツール
 > 水準: 百科事典項目（Encyclopaedia Judaica系の転載表示を含む二次資料）
-> 留保: 幕屋・トケイヤー記述の所在確認用。数値・評価は原典未照合。convMD取得テキストは原典そのものではない。
+> 留保: 幕屋・トケイヤー記述の所在確認用。数値・評価は原典未照合。保存ツールで取得テキストは原典そのものではない。
 
 # Japan
 

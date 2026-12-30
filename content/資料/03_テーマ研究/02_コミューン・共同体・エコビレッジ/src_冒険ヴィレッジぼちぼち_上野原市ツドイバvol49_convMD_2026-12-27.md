@@ -8,7 +8,7 @@ tags:
 author: "上野原市役所"
 published_at: "2026-07-29"
 ---
-> エビデンス記録: 原典URL https://www.city.uenohara.yamanashi.jp/site/manabiba/1024982.html ／ 取得日 2026-12-27 ／ 取得経路 convMD（抽出テキストであり原典そのものではない）／ 画像参照は除去した。
+> エビデンス記録: 原典URL https://www.city.uenohara.yamanashi.jp/site/manabiba/1024982.html ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（抽出テキストであり原典そのものではない）／ 画像参照は除去した。
 
 
  

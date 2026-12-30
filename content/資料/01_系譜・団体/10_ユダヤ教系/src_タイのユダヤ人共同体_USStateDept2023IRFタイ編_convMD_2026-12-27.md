@@ -1,8 +1,8 @@
 > 原典URL: https://www.state.gov/reports/2023-report-on-international-religious-freedom/thailand
 > 取得日: 2026-12-27
-> 取得経路: convMD（Parallel web_fetchフォールバック経由を含む）
+> 取得経路: 保存ツール（Web取得サービスフォールバック経由を含む）
 > 水準: 公的資料本文（米国務省2023年国際宗教自由報告タイ編。ユダヤ人口の数値記載なし、他宗教の一つとして言及）
-> 注: convMD取得テキストであり原典そのものではない。ローカル画像参照は除去した。
+> 注: 保存ツールで取得テキストであり原典そのものではない。ローカル画像参照は除去した。
 
 ---
 
@@ -17,7 +17,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.state.gov/reports/2023-report-on-international-religious-freedom/thailand
+> Web取得サービス経由（原典ではない）。原典URL: https://www.state.gov/reports/2023-report-on-international-religious-freedom/thailand
 
 * Menu
 * [State Department Home State Department Home State Department Home](https://www.state.gov/)

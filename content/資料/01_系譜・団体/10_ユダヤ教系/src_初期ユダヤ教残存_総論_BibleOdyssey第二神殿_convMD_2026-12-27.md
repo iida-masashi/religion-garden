@@ -2,9 +2,9 @@
 
 - 原典URL: https://www.bibleodyssey.org/articles/the-second-temple/
 - 取得日: 2026-12-27
-- 取得経路: convMD（no_proxy指定、uv経由）
-- 水準: 研究機関（Society of Biblical Literature）解説記事全文（convMD取得）
-- 注意: 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。引用時は原典URLで照合すること。
+- 取得経路: 保存ツール（no_proxy指定、uv経由）
+- 水準: 研究機関（Society of Biblical Literature）解説記事全文（保存ツールで取得）
+- 注意: 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。引用時は原典URLで照合すること。
 
 ---
 

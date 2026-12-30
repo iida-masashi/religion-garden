@@ -1,11 +1,11 @@
-# src_中国徐福研究_人民日報2001_西帰浦徐福曾経之地_Parallel経由_convMD_2026-12-28
+# src_中国徐福研究_人民日報2001_西帰浦徐福曾経之地_Parallel経由_保存ツール_2026-12-28
 
 - 原典URL: https://cn.govopendata.com/renminribao/2001/11/16/11/
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）で取得し本ファイル名で保存。画像ファイルは保存対象外として参照を置換した
-- エビデンス水準: 報道転載（convMDのParallel web_fetchフォールバック経由。原典ではない）
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）で取得し本ファイル名で保存。画像ファイルは保存対象外として参照を置換した
+- エビデンス水準: 報道転載（保存ツールのWeb取得サービスフォールバック経由。原典ではない）
 - 書誌・備考: 『人民日報』2001-11-16第11版「西帰浦，徐福曾経之地」の転載ページ。済州・正房瀑布「徐福過之」伝承、西帰浦市と龍口市の交流、日本の上陸地伝承50余処という記述を含む
-- 注意: convMD変換テキストであり原典そのものではない。引用時は原典URLで照合すること
+- 注意: 変換テキストであり原典そのものではない。引用時は原典URLで照合すること
 
 ---
 
@@ -21,7 +21,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://cn.govopendata.com/renminribao/2001/11/16/11/
+> Web取得サービス経由（原典ではない）。原典URL: https://cn.govopendata.com/renminribao/2001/11/16/11/
 
 跳转到主要内容
 

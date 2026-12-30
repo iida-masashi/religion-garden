@@ -9,7 +9,7 @@ author: "Mark G Thomas; Tudor Parfitt; Deborah A Weiss; Karl Skorecki; James F W
 published_at: "2000-02-11"
 ---
 
-> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC1288118/／取得日 2026-12-27／取得経路 convMD／水準 学術論文原文（PMC公開版）のconvMD取得テキスト。原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://pmc.ncbi.nlm.nih.gov/articles/PMC1288118/／取得日 2026-12-27／取得経路 保存ツール／水準 学術論文原文（PMC公開版）の保存ツールで取得テキスト。原典そのものではない。画像参照は除去した。
 
 
 ## Summary

@@ -2,17 +2,17 @@
 evidence_header: "失われた十支族・アメリカ側調査"
 原典URL: "https://www.churchofjesuschrist.org/study/ensign/2015/02/patriarchal-blessings-inspired-guidance-for-your-life?lang=eng"
 取得日: "2026-12-27"
-取得経路: "convMD直接取得"
+取得経路: "保存ツール直接取得"
 水準: "宗教団体公式誌（主張）"
-注記: "convMD取得テキストであり原典そのものではない。画像参照行は除去済み。"
+注記: "保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://www.churchofjesuschrist.org/study/ensign/2015/02/patriarchal-blessings-inspired-guidance-for-your-life?lang=eng
 > - 取得日: 2026-12-27
-> - 取得経路: convMD直接取得
+> - 取得経路: 保存ツール直接取得
 > - 水準: 宗教団体公式誌（主張）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "Patriarchal Blessings: Inspired Guidance for Your Life"

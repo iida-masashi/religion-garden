@@ -1,9 +1,9 @@
 ---
 title: "src_甘露台深掘り_甘露台浅野博英語版Wikipedia三法天神_2026-12-27"
-evidence_level: "convMD抽出テキスト（原典そのものではない）"
+evidence_level: "保存ツールで抽出テキスト（原典そのものではない）"
 ---
 
-> エビデンス水準: 二次資料（英語版Wikipedia、井上1996・大島2001引用文含む）convMD抽出。原本未照合。主祭神三法天神、布教しない小規模組織、現代表井沢文明（2023年時点）。原典URL: https://en.wikipedia.org/wiki/Kanrodai_(Japanese_new_religion) ／ 取得日: 2026-12-27 ／ 取得経路: convMD（no_proxy指定、画像は未保存）
+> エビデンス水準: 二次資料（英語版Wikipedia、井上1996・大島2001引用文含む）保存ツールで抽出。原本未照合。主祭神三法天神、布教しない小規模組織、現代表井沢文明（2023年時点）。原典URL: https://en.wikipedia.org/wiki/Kanrodai_(Japanese_new_religion) ／ 取得日: 2026-12-27 ／ 取得経路: 保存ツール（no_proxy指定、画像は未保存）
 
 ---
 title: "Kanrodai (Japanese new religion)"

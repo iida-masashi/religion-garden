@@ -8,7 +8,7 @@ tags:
 author: "José Rizal"
 published_at: "2026-11-15"
 ---
-> エビデンス記録: 原典URL https://americanfreemasons.org/famous-freemasons/jose-rizal/ ／ 取得日 2026-12-27 ／ 取得経路 convMD（抽出テキストであり原典そのものではない）／ 画像参照は除去した。
+> エビデンス記録: 原典URL https://americanfreemasons.org/famous-freemasons/jose-rizal/ ／ 取得日 2026-12-27 ／ 取得経路 保存ツール（抽出テキストであり原典そのものではない）／ 画像参照は除去した。
 
 
 Writer, physician and national hero of the Philippines · 1861 to 1896

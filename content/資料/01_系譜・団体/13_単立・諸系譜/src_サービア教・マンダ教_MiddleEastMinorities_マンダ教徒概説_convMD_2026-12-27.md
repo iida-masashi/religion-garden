@@ -12,9 +12,9 @@ published_at: "2026-07-19"
 > [!note] エビデンス記録
 > - 原典URL: https://middleeastminorities.org/communities/mandaean
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: 二次概説ページのconvMD抽出テキスト（原典そのものではない。Häberl査読表示あり）
-> - convMD取得テキストであり原典そのものではない。
+> - 取得経路: 保存ツール
+> - エビデンス水準: 二次概説ページの保存ツールで抽出テキスト（原典そのものではない。Häberl査読表示あり）
+> - 保存ツールで取得テキストであり原典そのものではない。
 
 
 Legend & origins

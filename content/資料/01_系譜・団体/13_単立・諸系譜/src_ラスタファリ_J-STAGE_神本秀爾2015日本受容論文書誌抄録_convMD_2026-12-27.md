@@ -7,13 +7,13 @@ tags:
   - "parallel"
 published_at: "2015-06-13"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス記録：原典URL https://www.jstage.jst.go.jp/article/religionandsociety/21/0/21_33/_article/-char/ja/ ／取得日 2026-12-27 ／取得経路 convMD（--evidence-theme指定） ／エビデンス水準 学術論文の書誌・抄録ページ（本文PDF全文ではない）。接続切断のためParallel web_fetch経由テキスト ／convMD取得テキストであり原典そのものではない。
+> エビデンス記録：原典URL https://www.jstage.jst.go.jp/article/religionandsociety/21/0/21_33/_article/-char/ja/ ／取得日 2026-12-27 ／取得経路 保存ツール（--evidence-theme指定） ／エビデンス水準 学術論文の書誌・抄録ページ（本文PDF全文ではない）。接続切断のためWeb取得サービス経由テキスト ／保存ツールで取得テキストであり原典そのものではない。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.jstage.jst.go.jp/article/religionandsociety/21/0/21_33/_article/-char/ja/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.jstage.jst.go.jp/article/religionandsociety/21/0/21_33/_article/-char/ja/
 
 宗教と社会
 

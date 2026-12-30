@@ -10,9 +10,9 @@ published_at: "2024-11-01"
 > [!note] エビデンス情報
 > - 原典URL: https://www.livius.org/articles/concept/diaspora
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 二次資料（Livius歴史概説）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # Diaspora

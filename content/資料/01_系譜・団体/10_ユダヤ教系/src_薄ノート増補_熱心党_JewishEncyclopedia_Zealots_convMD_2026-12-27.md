@@ -9,8 +9,8 @@ author: "Kaufmann Kohler"
 published_at: "2024-11-01"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: 事典本文（1901-1906年刊の旧水準）／原典URL: https://www.jewishencyclopedia.com/articles/15185-zealots.html
-> convMD変換テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: 事典本文（1901-1906年刊の旧水準）／原典URL: https://www.jewishencyclopedia.com/articles/15185-zealots.html
+> 変換テキストであり原典そのものではない。画像参照行は除去済み。
 
 
 Zealous defenders of the Law and of the national life of the Jewish people; name of a party opposing with relentless rigor any attempt to bring Judea under the dominion of idolatrous Rome, and especially of the aggressive and fanatical war party from the time of Herod until the fall of Jerusalem and Masada. The members of this party bore also the name Sicarii, from their custom of going about with daggers ("sicæ") hidden beneath their cloaks, with which they would stab any one found committing a sacrilegious act or anything provoking anti-Jewish feeling.

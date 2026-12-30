@@ -9,7 +9,7 @@ author: "The Sino-Judaic Institute"
 published_at: "2012-01-01"
 ---
 
-> 取得記録：原典URL https://sinojudaic.org/kaifeng-history-part-2-1／取得日 2026-12-28／取得経路 convMD／水準 Sino-Judaic Institute掲載の開封史解説本文のconvMD取得テキスト。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://sinojudaic.org/kaifeng-history-part-2-1／取得日 2026-12-28／取得経路 保存ツール／水準 Sino-Judaic Institute掲載の開封史解説本文の保存ツールで取得テキスト。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 To this day, several hundred residents of Kaifeng regard themselves as *bona fide* members of the House of Israel. They hold firm to this belief despite the facts that their features are indistinguishable from those of their neighbors (just like other Jews around the world), that they have had no rabbi for the better part of two centuries, no synagogue or other communal organization for several generations, and that they remember next to nothing of the faith and traditions of their ancestors. Quite surprisingly, the street on which only a few of them now live bears a sign that was erected somewhat little more than a hundred years ago and whose Chinese characters read "The Lane of the Sect that Teaches the Scriptures."   More recent signs have been posted as well, testifying to the survival of this ancient but isolated Jewish community.
 

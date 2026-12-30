@@ -9,7 +9,7 @@ author: "Halal Gourmet Japan Team"
 published_at: "2026-11-16"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: 民間DB原文（convMD変換テキスト、画像は未保存のため参照除去）／原典URLはfrontmatterのsource参照。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: 民間DB原文（変換テキスト、画像は未保存のため参照除去）／原典URLは冒頭記録の原典URL参照。
 
 
 神奈川県で Halal Gourmet Japan に掲載しているモスクは6か所、礼拝スペースは5か所です（2026年11月時点）。

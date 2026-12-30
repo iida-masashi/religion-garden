@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> エビデンス水準・取得記録: 取得日2026-12-28／取得経路convMD（Parallel経由のものはファイル内extraction表示参照、原典ではない）。Cardeña (2018) American Psychologist 73(5):663-677。Parallel経由テキスト（原典ではない）。要旨水準。psi肯定側レビュー。一般論であり協会固有の評価ではない。原典URLはfrontmatter source参照。
+> エビデンス水準・取得記録: 取得日2026-12-28／取得経路保存ツール（Web取得サービス経由のものはファイル内extraction表示参照、原典ではない）。Cardeña (2018) American Psychologist 73(5):663-677。Web取得サービス経由テキスト（原典ではない）。要旨水準。psi肯定側レビュー。一般論であり協会固有の評価ではない。原典URLは冒頭記録 source参照。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.ovid.com/journals/ampsy/fulltext/10.1037/amp0000236~the-experimental-evidence-for-parapsychological-phenomena-a
+> Web取得サービス経由（原典ではない）。原典URL: https://www.ovid.com/journals/ampsy/fulltext/10.1037/amp0000236~the-experimental-evidence-for-parapsychological-phenomena-a
 
 Button group.
 

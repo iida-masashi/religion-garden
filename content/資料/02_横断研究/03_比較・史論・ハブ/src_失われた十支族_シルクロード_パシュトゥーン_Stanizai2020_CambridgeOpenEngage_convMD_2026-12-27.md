@@ -8,7 +8,7 @@ tags:
 quality_score: 100
 ---
 
-> 取得記録：原典URL https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/5f7f53929aea2200186f7d9f/original/are-pashtuns-the-lost-tribe-of-israel.pdf／取得日 2026-12-27／取得経路 convMD（no_proxy指定）／水準 研究者著・Cambridge Open Engageワーキングペーパー。明記: Content not peer-reviewed by Cambridge University Press（未査読）。結論は学術評価の一つとして扱い、査読済みとは書かない。convMD取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
+> 取得記録：原典URL https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/5f7f53929aea2200186f7d9f/original/are-pashtuns-the-lost-tribe-of-israel.pdf／取得日 2026-12-27／取得経路 保存ツール（no_proxy指定）／水準 研究者著・Cambridge Open Engageワーキングペーパー。明記: Content not peer-reviewed by Cambridge University Press（未査読）。結論は学術評価の一つとして扱い、査読済みとは書かない。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。主張・事実・学術評価は分けて扱い、民間・宗教団体・報道・百科事典は補助とする（本人指示2026-12-27：学術論文・研究機関・公的機関を優先）。
 
 # Are Pashtuns the Lost Tribe of Israel?
 

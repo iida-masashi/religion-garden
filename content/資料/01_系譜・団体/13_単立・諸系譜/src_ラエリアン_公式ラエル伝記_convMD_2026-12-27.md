@@ -1,7 +1,7 @@
 > 原典URL: https://www.rael.org/rael/
 > 取得日: 2026-12-27
-> 取得経路: convMD（直接取得403のためParallel web_fetchフォールバック）
-> エビデンス水準: 主張者側公式原文のParallel経由テキスト。原典そのものではない。自己提示の確認に使う。
+> 取得経路: 保存ツール（直接取得403のためWeb取得サービスフォールバック）
+> エビデンス水準: 主張者側公式原文のWeb取得サービス経由テキスト。原典そのものではない。自己提示の確認に使う。
 
 ---
 title: "The Last Prophet, Rael"
@@ -15,7 +15,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.rael.org/rael/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.rael.org/rael/
 
 ### **Maitreya Rael** is the **last messenger** sent by our extraterrestrial creators, the **Elohim,** and was asked to make **their final message to humanity** known to everyone.
 

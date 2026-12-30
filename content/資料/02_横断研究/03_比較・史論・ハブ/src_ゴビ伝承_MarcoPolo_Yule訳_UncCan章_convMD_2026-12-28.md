@@ -11,9 +11,9 @@ published_at: "2026-12-01"
 > [!info] エビデンス情報
 > - 原典URL: https://novel.plus/book/the-travels-of-marco-polo-volume-1/chapter-65/
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（Parallel web_fetch経由の場合は本文frontmatterのextraction欄参照）
+> - 取得経路: 保存ツール（Web取得サービス経由の場合は本文冒頭記録のextraction欄参照）
 > - 水準: 一次旅行記の英訳転載（Yule/Cordier訳、転載サイト経由）。原典照合は刊本で行うこと
-> - 注意: convMD抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキスト／経由テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 
 OF THE CITY OF CARACORON.

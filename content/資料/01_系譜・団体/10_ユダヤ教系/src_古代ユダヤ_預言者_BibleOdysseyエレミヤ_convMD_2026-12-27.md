@@ -11,9 +11,9 @@ published_at: "2025-08-15"
 > [!note] エビデンス情報
 > - 原典URL: https://www.bibleodyssey.org/articles/Jeremiah/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: SBL Bible Odyssey学術概説のconvMD取得テキスト
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール
+> - エビデンス水準: SBL Bible Odyssey学術概説の保存ツールで取得テキスト
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 Jeremiah, called as a prophet by Israel’s god Yahweh, was something of a visionary in Judah. In the ancient Near East, an important prophetic function was assisting kings with divine guidance for military conquest. Some previous Israelite prophets had fulfilled such a role. Yet, in the face of impending exile and following Yahweh’s command, Jeremiah refused that role. Instead, he charted a new course for the people of Judah that persisted through exile, something no other ancient Near Eastern religion accomplished. Jeremiah foretold military defeat resulting in the destruction of the temple (Jer 7, Jer 26) and exile. Following this would come a new reality, a new covenant (Jer 31:31-40)—one without the ark of the covenant (Jer 3:16)—and uncertainty regarding the throne of David (Jer 36:30). These prophecies angered some other prophets and priests and led to conflict (Jer 26-28).

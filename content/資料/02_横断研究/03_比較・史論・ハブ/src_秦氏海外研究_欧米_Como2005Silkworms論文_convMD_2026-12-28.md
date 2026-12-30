@@ -1,11 +1,11 @@
-# src_秦氏海外研究_欧米_Como2005Silkworms論文_convMD_2026-12-28
+# src_秦氏海外研究_欧米_Como2005Silkworms論文_保存ツール_2026-12-28
 
 - 原典URL: https://asianethnology.scholasticahq.com/article/149407-silkworms-and-consorts-in-nara-japan/attachment/313318.pdf
 - 取得日: 2026-12-28
-- 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）で取得し本ファイル名で保存。画像ファイルは保存対象外として参照を置換した
-- エビデンス水準: 学術論文原文PDFのconvMD変換
+- 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）で取得し本ファイル名で保存。画像ファイルは保存対象外として参照を置換した
+- エビデンス水準: 学術論文原文PDFの保存ツール変換
 - 書誌・備考: Michael Como, Silkworms and Consorts in Nara Japan, Asian Folklore Studies 64 (2005) pp.111-131。所属表示Columbia University
-- 注意: convMD変換テキストであり原典PDF/ページそのものではない。引用時は原典URLで照合すること
+- 注意: 変換テキストであり原典PDF/ページそのものではない。引用時は原典URLで照合すること
 
 ---
 

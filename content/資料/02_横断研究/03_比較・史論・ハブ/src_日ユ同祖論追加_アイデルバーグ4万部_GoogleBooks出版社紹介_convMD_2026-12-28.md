@@ -2,15 +2,15 @@
 evidence_header: "日ユ同祖論追加調査（現代・海外受容）"
 原典URL: "https://books.google.com.ag/books?id=ootkwAEACAAJ&hl=de&lr=&source=gbs_book_other_versions_r&cad=3"
 取得日: "2026-12-28"
-取得経路: "convMD"
+取得経路: "保存ツール"
 水準: "出版社紹介・書誌スタブ（4万部超は出版社表示、主張側出版物）"
-注記: "convMD取得テキストであり原典そのものではない。"
+注記: "保存ツールで取得テキストであり原典そのものではない。"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://books.google.com.ag/books?id=ootkwAEACAAJ&hl=de&lr=&source=gbs_book_other_versions_r&cad=3
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 出版社紹介・書誌スタブ（4万部超は出版社表示、主張側出版物）
 
 ---

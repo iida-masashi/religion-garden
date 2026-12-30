@@ -10,9 +10,9 @@ published_at: "2015-12-30"
 > [!note] エビデンス情報
 > - 原典URL: https://www.csmc.uni-hamburg.de/publications/mesopotamia/2015-12-30.html
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 二次資料（大学研究機関概説）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 [CSMC**CSMC**Centre for the Study of Manuscript Cultures](https://www.csmc.uni-hamburg.de/)

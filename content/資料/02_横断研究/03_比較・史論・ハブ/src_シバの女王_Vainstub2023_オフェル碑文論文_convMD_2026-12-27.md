@@ -1,11 +1,11 @@
 ---
 原典URL: https://jjar.huji.ac.il/sites/default/files/jjar/files/jjar4_art-02_vainstub_2023-03-25_01_compressed.pdf
 取得日: 2026-12-27
-取得経路: convMD
-エビデンス水準: "学術論文原文（Jerusalem Journal of Archaeology 4: 42-68、ヘブライ大学）。Parallelフォールバック経由"
+取得経路: 保存ツール
+エビデンス水準: "学術論文原文（Jerusalem Journal of Archaeology 4: 42-68、ヘブライ大学）。Web取得サービスフォールバック経由"
 ---
 
-> convMD取得テキストであり、原典そのものではない。
+> 保存ツールで取得テキストであり、原典そのものではない。
 
 ---
 title: "Incense from Sheba for the Jerusalem Temple"
@@ -19,7 +19,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://jjar.huji.ac.il/sites/default/files/jjar/files/jjar4_art-02_vainstub_2023-03-25_01_compressed.pdf
+> Web取得サービス経由（原典ではない）。原典URL: https://jjar.huji.ac.il/sites/default/files/jjar/files/jjar4_art-02_vainstub_2023-03-25_01_compressed.pdf
 
 _42_
 

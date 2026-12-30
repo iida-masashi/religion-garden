@@ -1,9 +1,9 @@
 ---
 title: "NDLサーチ書名検索（山名大教会史ほか教典類）"
 source_url: "https://ndlsearch.ndl.go.jp/api/opensearch"
-retrieved_via: "Firecrawl scrape/search (api.firecrawl.dev/v2)"
+retrieved_via: "Web取得サービス scrape/search (api.firecrawl.dev/v2)"
 retrieved_at: "2026-12-19"
-note: "Firecrawl経由のテキストは原典ではない。原典URLは source_url を参照。"
+note: "Web取得サービス経由のテキストは原典ではない。原典URLは source_url を参照。"
 evidence_level: "経由取得テキスト（原典ではない。取得経路はretrieved_via参照）"
 ---
 
@@ -13,7 +13,7 @@ evidence_level: "経由取得テキスト（原典ではない。取得経路は
 # NDLサーチ書名検索（山名大教会史ほか教典類）
 
 - 原典URL: https://ndlsearch.ndl.go.jp/api/opensearch
-- 取得経路: Firecrawl経由（2026-12-19）
+- 取得経路: Web取得サービス経由（2026-12-19）
 - Firecrawl経由のテキストは原典ではない。原典は上記URLで確認すること。
 
 ---

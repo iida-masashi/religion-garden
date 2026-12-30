@@ -1,8 +1,8 @@
 > 原典URL: https://www.jpost.com/diaspora/turkish-jewrys-secret-medieval-messianics-survive-456030
 > 取得日: 2026-12-27
-> 取得経路: convMD
-> 水準: 報道本文（convMD取得）
-> 注: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得経路: 保存ツール
+> 水準: 報道本文（保存ツールで取得）
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Turkish Jewry’s secret medieval messianics survive"

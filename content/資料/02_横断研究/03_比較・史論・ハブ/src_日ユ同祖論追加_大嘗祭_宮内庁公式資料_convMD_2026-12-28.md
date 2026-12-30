@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://www.kunaicho.go.jp/kunaicho/shiryo/tairei/pdf/shiryo011002-7.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD（~/workspace/convMD、no_proxy設定あり）
+> - 取得経路: 保存ツール（~/workspace/保存ツール、no_proxy設定あり）
 > - 水準: 機関公式資料（宮内庁、令和元年10月2日）本文抽出
-> - 注意: convMD抽出テキストは原典そのものではない。画像は保存対象外として除去した。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。画像は保存対象外として除去した。
 
 ---
 title: "shiryo011002-7.pdf"

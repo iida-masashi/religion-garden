@@ -1,7 +1,7 @@
 > 原典URL: https://www.Encyclopedia.Com/science/encyclopedias-almanacs-transcripts-and-maps/eckankar
 > 取得日: 2026-12-27
-> 取得経路: convMD（直接取得）
-> エビデンス水準: 学術・事典二次資料（Encyclopedia.com収録事典項目）のconvMD抽出本文。原典ページそのものではない
+> 取得経路: 保存ツール（直接取得）
+> エビデンス水準: 学術・事典二次資料（Encyclopedia.com収録事典項目）の保存ツールで抽出本文。原典ページそのものではない
 
 ---
 title: "Eckankar"

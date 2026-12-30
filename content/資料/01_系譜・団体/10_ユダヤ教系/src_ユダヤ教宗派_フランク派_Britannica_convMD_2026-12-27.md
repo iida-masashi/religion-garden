@@ -1,8 +1,8 @@
 > 原典URL: https://www.britannica.com/biography/Jacob-Frank
 > 取得日: 2026-12-27
-> 取得経路: convMD
-> 水準: 事典本文（convMD内Parallelフォールバック取得）
-> 注: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得経路: 保存ツール
+> 水準: 事典本文（保存ツール内Web取得サービスフォールバック取得）
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Jacob Frank | Messianic Movement, Sabbateanism & Kabbalah | Britannica"
@@ -16,7 +16,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.britannica.com/biography/Jacob-Frank
+> Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/biography/Jacob-Frank
 
 [Jacob Frank](https://www.britannica.com/biography/Jacob-Frank)
 

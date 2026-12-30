@@ -7,7 +7,7 @@ tags:
   - "ja"
 ---
 
-> エビデンス水準: 二次資料（Wikipedia日本語版）。原典URL: https://ja.wikipedia.org/wiki/イエスの方舟事件。取得日: 2026-12-27。取得経路: convMD（convMD変換テキストであり原典そのものではない）。画像は保存対象外として除去した。
+> エビデンス水準: 二次資料（Wikipedia日本語版）。原典URL: https://ja.wikipedia.org/wiki/イエスの方舟事件。取得日: 2026-12-27。取得経路: 保存ツール（変換テキストであり原典そのものではない）。画像は保存対象外として除去した。
 
 **イエスの方舟事件**（イエスのはこぶねじけん）とは、日本で[1979年](https://ja.wikipedia.org/wiki/1979年 "1979年") - [1980年](https://ja.wikipedia.org/wiki/1980年 "1980年")に発生した信仰集団「[イエスの方舟](#イエスの方舟)」が[マスコミ](https://ja.wikipedia.org/wiki/マスメディア "マスメディア")によって[バッシング](https://ja.wikipedia.org/wiki/報道被害 "報道被害")された事件である。
 

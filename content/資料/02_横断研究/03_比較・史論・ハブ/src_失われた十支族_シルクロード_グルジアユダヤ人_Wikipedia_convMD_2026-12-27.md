@@ -7,7 +7,7 @@ tags:
   - "en"
 ---
 
-> 取得記録：原典URL https://en.wikipedia.org/wiki/Georgian_Jews／取得日 2026-12-27／取得経路 convMD（no_proxy指定）／水準 百科事典・補助のみ。人口表の定義・出典は項目ごとに異なるため合算しない。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://en.wikipedia.org/wiki/Georgian_Jews／取得日 2026-12-27／取得経路 保存ツール（no_proxy指定）／水準 百科事典・補助のみ。人口表の定義・出典は項目ごとに異なるため合算しない。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 Jewish ethnic group
 

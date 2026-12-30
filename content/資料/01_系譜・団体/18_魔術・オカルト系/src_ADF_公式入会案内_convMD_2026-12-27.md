@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 一次資料（convMD保存）。原典URLはfrontmatterのsource、取得日2026-12-27、取得経路convMD（Parallel web_fetch経由分は原典そのものではない）。画像参照は保存対象外のため除去した。
+> 一次資料（保存済み）。原典URLは冒頭記録の原典URL、取得日2026-12-27、取得経路保存ツール（Web取得サービス経由分は原典そのものではない）。画像参照は保存対象外のため除去した。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.adf.org/join/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.adf.org/join/
 
 ## Become a Member
 

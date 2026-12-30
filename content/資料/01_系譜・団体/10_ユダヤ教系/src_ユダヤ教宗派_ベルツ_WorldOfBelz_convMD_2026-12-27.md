@@ -1,10 +1,10 @@
-# エビデンス: src_ユダヤ教宗派_ベルツ_WorldOfBelz_convMD_2026-12-27.md
+# エビデンス: src_ユダヤ教宗派_ベルツ_WorldOfBelz_保存ツール_2026-12-27.md
 
 - 原典URL: https://worldofbelz.org/history/the-belz-empire/
 - 取得日: 2026-12-27
-- 取得経路: convMD
+- 取得経路: 保存ツール
 - 水準: 主張者側資料（World of Belz、ベルツ再建史）
-- 注記: convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+- 注記: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 

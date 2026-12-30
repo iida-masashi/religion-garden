@@ -8,7 +8,7 @@ tags:
 published_at: "2021-02-01"
 ---
 
-> エビデンス水準：民間DB掲載原文（convMD変換テキスト、抽出範囲限定）。Ahlul Bait (A.S) Islamic Foundationを東京のシーア派センターとし日本橋小伝馬町9-12等を載せる。現行活動・更新日は確認できない。取得日：2026-12-27。取得経路：convMD（原典URLはfrontmatterのsource欄）。画像埋め込み行は保存対象外として除去した。
+> エビデンス水準：民間DB掲載原文（変換テキスト、抽出範囲限定）。Ahlul Bait (A.S) Islamic Foundationを東京のシーア派センターとし日本橋小伝馬町9-12等を載せる。現行活動・更新日は確認できない。取得日：2026-12-27。取得経路：保存ツール（原典URLは冒頭記録の原典URL欄）。画像埋め込み行は保存対象外として除去した。
 
 View all results
 No results

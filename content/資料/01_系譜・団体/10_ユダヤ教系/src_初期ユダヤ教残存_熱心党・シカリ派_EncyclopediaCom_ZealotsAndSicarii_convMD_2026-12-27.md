@@ -1,15 +1,15 @@
 ---
-title: "src_初期ユダヤ教残存_熱心党・シカリ派_EncyclopediaCom_ZealotsAndSicarii_convMD_2026-12-27"
+title: "src_初期ユダヤ教残存_熱心党・シカリ派_EncyclopediaCom_ZealotsAndSicarii_保存ツール_2026-12-27"
 source_url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zealots-and-sicarii"
 取得日: "2026-12-27"
-取得経路: "convMD直接取得"
+取得経路: "保存ツール直接取得"
 水準: "事典本文（Encyclopaedia Judaica系項目の転載水準）"
 ---
 
 > [!note] エビデンス記録
 > 原典URL: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zealots-and-sicarii
-> 取得日: 2026-12-27／取得経路: convMD直接取得／水準: 事典本文（Encyclopaedia Judaica系項目の転載水準）
-> convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール直接取得／水準: 事典本文（Encyclopaedia Judaica系項目の転載水準）
+> 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Zealots and Sicarii"

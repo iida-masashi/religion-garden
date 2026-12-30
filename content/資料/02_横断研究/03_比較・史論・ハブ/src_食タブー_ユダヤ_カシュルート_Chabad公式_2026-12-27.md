@@ -1,9 +1,9 @@
 > [!info] エビデンス情報
 > - 原典URL: https://www.chabad.org/library/article_cdo/aid/113425/jewish/What-Is-Kosher.htm
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（Parallel web_fetchフォールバック）
+> - 取得経路: 保存ツール（Web取得サービスフォールバック）
 > - エビデンス水準: 教団系公式（Chabad-Lubavitch）解説ページ全文。正統派の立場
-> - 注意: convMD変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
+> - 注意: 変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
 
 ---
 title: "\nWhat Is Kosher? - Chabad.org\n"
@@ -17,7 +17,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.chabad.org/library/article_cdo/aid/113425/jewish/What-Is-Kosher.htm
+> Web取得サービス経由（原典ではない）。原典URL: https://www.chabad.org/library/article_cdo/aid/113425/jewish/What-Is-Kosher.htm
 
 [](https://www.chabad.org/)
 

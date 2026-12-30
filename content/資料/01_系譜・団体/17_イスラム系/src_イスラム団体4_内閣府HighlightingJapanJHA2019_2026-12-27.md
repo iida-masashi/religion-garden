@@ -6,12 +6,12 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
-> 取得日: 2026-12-27／取得経路: convMD（Parallelフォールバック）／エビデンス水準: 原文全文（convMD経由Parallelフォールバック変換のため原典そのものではない、内閣府公式誌）／原典URLはfrontmatterのsource参照。画像は削除済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール（Web取得サービスフォールバック）／エビデンス水準: 原文全文（保存ツール経由Web取得サービスフォールバック変換のため原典そのものではない、内閣府公式誌）／原典URLは冒頭記録の原典URL参照。画像は削除済み。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201906/201906_04_jp.html
+> Web取得サービス経由（原典ではない）。原典URL: https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201906/201906_04_jp.html
 
 [Public Relations Office, Government of Japan](https://www.gov-online.go.jp/eng/index.html)
 

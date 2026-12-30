@@ -11,9 +11,9 @@ published_at: "2026-05-18"
 > [!note] エビデンス情報
 > - 原典URL: https://publications.iaa.org.il/ha-esi/vol138/iss1/3/
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: 公的機関（Israel Antiquities Authority）発掘報告のconvMD取得テキスト。神殿の丘南西隅隣接区の2019–2023年発掘が対象で、神殿本体の発掘ではない
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール
+> - エビデンス水準: 公的機関（Israel Antiquities Authority）発掘報告の保存ツールで取得テキスト。神殿の丘南西隅隣接区の2019–2023年発掘が対象で、神殿本体の発掘ではない
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # Jerusalem, the Old City, the Archaeological Park (A-9477)

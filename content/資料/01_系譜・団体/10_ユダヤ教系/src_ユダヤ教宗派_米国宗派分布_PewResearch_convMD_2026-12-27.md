@@ -1,10 +1,10 @@
-# エビデンス: src_ユダヤ教宗派_米国宗派分布_PewResearch_convMD_2026-12-27.md
+# エビデンス: src_ユダヤ教宗派_米国宗派分布_PewResearch_保存ツール_2026-12-27.md
 
 - 原典URL: https://www.pewresearch.org/short-reads/2021/05/11/10-key-findings-about-jewish-americans/
 - 取得日: 2026-12-27
-- 取得経路: convMD
+- 取得経路: 保存ツール
 - 水準: 調査報告（Pew Research Center、Jewish Americans in 2020 の要約記事）
-- 注記: convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+- 注記: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 

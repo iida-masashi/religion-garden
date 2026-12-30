@@ -6,18 +6,18 @@ tags:
   - "web_clip"
   - "parallel"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > [!note] エビデンス情報
 > - 原典URL: https://sacred-texts.com/book/the-book-of-enoch/chapter-i
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - エビデンス水準: 一次資料の公開英訳（Charles 1917、1章のみ）
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://sacred-texts.com/book/the-book-of-enoch/chapter-i
+> Web取得サービス経由（原典ではない）。原典URL: https://sacred-texts.com/book/the-book-of-enoch/chapter-i
 
 [View Chapter I in the archive on archive.sacred-texts.com](https://archive.sacred-texts.com/bib/boe/boe004.htm) Hide
 

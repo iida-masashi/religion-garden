@@ -138,7 +138,7 @@ AERAの2023年3月26日記事は現地取材で「このハンバーガーショ
 | 施設・店舗 | 所在地 | 関連の水準 | 根拠と留保 |
 |---|---|---|---|
 | モナ龍平（旧龍平リゾート）内のザ・シャレー、ザ・キャッスルシャレー、モナベーカリー | 江原道平昌郡 | 関連企業運営施設内。個別店舗の運営法人は未確認 | 2025年12月のスポーツソウル報道がリニューアルを伝える。モナ龍平の最大株主は世界平和統一家庭連合維持財団35.99％（KRX開示・報道） |
-| モナ龍平内のその他飲食店（モナ韓食イヤギ、No Brand Burger、기소야 패밀리、하코야、론푸드차이나、BUBO BUBO、삼부자1983等） | モナ龍平内各所 | 入居テナントの可能性が高く、運営主体未確認 | 公式飲食一覧の検索・閲覧確認のみで、convMD保存は未取得（検索抜粋水準）。龍平リゾート内のHeaven G Burgerは公式一覧で確認できず、未確認のまま置く |
+| モナ龍平内のその他飲食店（モナ韓食イヤギ、No Brand Burger、기소야 패밀리、하코야、론푸드차이나、BUBO BUBO、삼부자1983等） | モナ龍平内各所 | 入居テナントの可能性が高く、運営主体未確認 | 公式飲食一覧の検索・閲覧確認のみで、保存済みは未取得（検索抜粋水準）。龍平リゾート内のHeaven G Burgerは公式一覧で確認できず、未確認のまま置く |
 | 麗水ディオーシャンホテル「マグノリア」レストラン | 全羅南道麗水市小湖洞、ディオーシャンホテル1階 | 関連企業運営施設内 | ビズ韓国は「통일그룹 HJ디오션리조트」と表記し麗水でディオーシャンリゾートを運営と報じる。直営か委託かは未確認。公式原文は未取得 |
 | 麗水アクアガーデン内ガーデンカフェ（計画） | 麗水市 | 計画段階 | 2024年6月に麗水市がHJディオーシャンリゾート・アクアガーデンと投資協約を発表した。開業確認は未了 |
 | パインリッジリゾートのクラブハウス大食堂、アイリスBBQ、スタートハウス | 江原道高城郡 | 関連企業運営施設内 | 公式FAQの検索抜粋のみで原文未取得。龍仁ヤンジのパインリゾート（無林系）とは別施設であり混同しない |
@@ -193,50 +193,50 @@ AERAの2023年3月26日記事は現地取材で「このハンバーガーショ
 | アゼリア孝情レストラン、孝情食堂・親和館食堂 | 2018〜2019年の案内に登場する。孝情ヨン等への改称・移転・閉店の可能性を含め現況未確認。一般開放の有無も未確認 |
 | HJマグノリア国際病院内カフェ「휴브라운」 | 商圏情報集約サイトのみ。公式確認と運営主体は未了 |
 | 釜山エルボン・ザ・ステイ内のハンプトンコーヒー海雲台店 | 建物は鮮苑建設ブランドだが、現在の所有・運営と教団関連性は未確認。入居テナントとして扱う |
-| convMD取得失敗 | モナ龍平公式飲食一覧、パインリッジ公式FAQ、鮮文大学公式ニュース、孝情伝統農園公式（404）、清心修練院提案書PDF等。これらに基づく主張は検索抜粋水準として扱う |
+| 保存ツールで取得失敗 | モナ龍平公式飲食一覧、パインリッジ公式FAQ、鮮文大学公式ニュース、孝情伝統農園公式（404）、清心修練院提案書PDF等。これらに基づく主張は検索抜粋水準として扱う |
 
 
 ## 8. 出典
 
 | 資料 | 水準 | 原典URL | 取得日・取得経路 |
 |---|---|---|---|
-| [[src_孝情天苑公式_飲食施設案内_convMD_2026-12-29]] | 公式案内、convMD保存 | https://hjcw.org/ | 2026-12-29、convMD |
-| [[src_GapyeongCruise_HeavenGBurger_convMD_2026-12-29]] | 公式案内、convMD保存 | https://en.gapyeongcruise.com/unit_hgburger | 2026-12-29、convMD |
-| [[src_孝情天苑_飲食施設_世界日報2025_convMD_2026-12-29]] | 報道、convMD保存 | https://www.segye.com/newsView/20251210513131 | 2026-12-29、convMD |
-| [[src_HeavenGBurger_AERA2023_convMD_2026-12-29]] | 報道・現地取材、convMD保存 | https://dot.asahi.com/articles/-/12816?page=2 | 2026-12-29、convMD |
-| [[src_一和_カフェコナクイーンズ進出_ニューストマト_convMD_2026-12-29]] | 報道、convMD保存 | http://www.newstomato.com/RealTime/RealTimeDetail.aspx?no=274766 | 2026-12-29、convMD |
-| [[src_世界平和統一家庭連合と飲食_KCI2015_convMD_2026-12-29]] | 学術論文の書誌・要旨、convMD保存。本文全文は未取得 | https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001986751 | 2026-12-29、convMD |
-| [[資料/01_系譜・団体/06_キリスト教系/src_世界平和統一家庭連合_Heaven_G_Burger奉献式\|src_世界平和統一家庭連合_Heaven_G_Burger奉献式]] | 要約・所在調査。原典URLは本文内に記録 | https://history.familyfed.org/tm-sermons/heaven-g-burger-offering-ceremony-true-mother-bestows-the-restaurant-the-title-a-happy-place-where-people-get-together-and-unite | 2026-12-07確認と記録。convMD保存ではない |
+| [[src_孝情天苑公式_飲食施設案内_convMD_2026-12-29|src_孝情天苑公式_飲食施設案内_保存ツール_2026-12-29]] | 公式案内、保存済み | https://hjcw.org/ | 2026-12-29、保存ツール |
+| [[src_GapyeongCruise_HeavenGBurger_convMD_2026-12-29|src_GapyeongCruise_HeavenGBurger_保存ツール_2026-12-29]] | 公式案内、保存済み | https://en.gapyeongcruise.com/unit_hgburger | 2026-12-29、保存ツール |
+| [[src_孝情天苑_飲食施設_世界日報2025_convMD_2026-12-29|src_孝情天苑_飲食施設_世界日報2025_保存ツール_2026-12-29]] | 報道、保存済み | https://www.segye.com/newsView/20251210513131 | 2026-12-29、保存ツール |
+| [[src_HeavenGBurger_AERA2023_convMD_2026-12-29|src_HeavenGBurger_AERA2023_保存ツール_2026-12-29]] | 報道・現地取材、保存済み | https://dot.asahi.com/articles/-/12816?page=2 | 2026-12-29、保存ツール |
+| [[src_一和_カフェコナクイーンズ進出_ニューストマト_convMD_2026-12-29|src_一和_カフェコナクイーンズ進出_ニューストマト_保存ツール_2026-12-29]] | 報道、保存済み | http://www.newstomato.com/RealTime/RealTimeDetail.aspx?no=274766 | 2026-12-29、保存ツール |
+| [[src_世界平和統一家庭連合と飲食_KCI2015_convMD_2026-12-29|src_世界平和統一家庭連合と飲食_KCI2015_保存ツール_2026-12-29]] | 学術論文の書誌・要旨、保存済み。本文全文は未取得 | https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001986751 | 2026-12-29、保存ツール |
+| [[資料/01_系譜・団体/06_キリスト教系/src_世界平和統一家庭連合_Heaven_G_Burger奉献式\|src_世界平和統一家庭連合_Heaven_G_Burger奉献式]] | 要約・所在調査。原典URLは本文内に記録 | https://history.familyfed.org/tm-sermons/heaven-g-burger-offering-ceremony-true-mother-bestows-the-restaurant-the-title-a-happy-place-where-people-get-together-and-unite | 2026-12-07確認と記録。保存済みではない |
 
-| [[src_統一飲食追加_Entenmanns噂否定_Mashed_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.mashed.com/714328/entenmanns-wants-you-to-stop-believing-this-unification-church-myth/ | 2026-12-29、convMD |
-| [[src_統一飲食追加_HJ디오션_비즈한국_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://bizhankook.com/articles/32346.html | 2026-12-29、convMD |
-| [[src_統一飲食追加_HJ일화푸드_사람인企業情報_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.saramin.co.kr/zf_user/company-info/view/csn/QWg4RWFNUW95ZWFDeUVyUzRjUnQxZz09/company_nm/%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%9D%BC%ED%99%94%ED%91%B8%EB%93%9C | 2026-12-29、convMD |
-| [[src_統一飲食追加_HawaiianQueenCoffee_公式Contact_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.hawaiianqueencoffee.com/pages/contact | 2026-12-29、convMD |
-| [[src_統一飲食追加_HawaiianQueenCoffee_家庭連合史料_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://history.familyfed.org/tm-sermons/we-must-speak-out-the-messiah-is-here-true-parents-are-here | 2026-12-29、convMD |
-| [[src_統一飲食追加_NewYorkerHotel_WikipediaEN_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://en.wikipedia.org/wiki/New_Yorker_Hotel | 2026-12-29、convMD |
-| [[src_統一飲食追加_OceanWorld_Kirkus_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.kirkusreviews.com/book-reviews/ali-mahjoub/why-me-lord/ | 2026-12-29、convMD |
-| [[src_統一飲食追加_SonoBana_公式_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.sonobanact.com/ | 2026-12-29、convMD |
-| [[src_統一飲食追加_TensukeMarket_公式プレスリリース_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.tensuke.com/post/press-release-tensuke-market-opens-grocery-online-shopping-with-tensukejapan-com | 2026-12-29、convMD |
-| [[src_統一飲食追加_TrueWorldGroup_WikipediaEN_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://en.wikipedia.org/wiki/True_World_Group | 2026-12-29、convMD |
-| [[src_統一飲食追加_ウルグアイVictoriaPlaza_ChristianityToday1997_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.christianitytoday.com/1997/11/venezuela-restricts-unification-church/ | 2026-12-29、convMD |
-| [[src_統一飲食追加_タイ映像センター飲食1988_教団史料_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.tparents.org/Library/Unification/Publications/Tongil/CH7/CH72/ch722.htm | 2026-12-29、convMD |
-| [[src_統一飲食追加_ブラジルパン屋1987_教団史料_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.tparent.org/Library/Unification/Talks2/Cipriani/Cipriani-871021.htm | 2026-12-29、convMD |
-| [[src_統一飲食追加_北朝鮮普通江ホテル木蘭安山館_現代ビジネス_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://gendai.media/articles/-/99544 | 2026-12-29、convMD |
-| [[src_統一飲食追加_孝情ファミリーコーポレーション_時事ジャーナル_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.sisajournal.com/news/articleView.html?idxno=289265 | 2026-12-29、convMD |
-| [[src_統一飲食追加_新宿焼肉店噂_デイリー新潮2022_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.dailyshincho.jp/article/2022/08150558/?all=1&page=2 | 2026-12-29、convMD |
-| [[src_統一飲食追加_日本関連企業_京都プリンス・アラスカ_WikipediaJA_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://ja.wikipedia.org/wiki/%E7%B5%B1%E4%B8%80%E6%95%99%E4%BC%9A%E9%96%A2%E9%80%A3%E3%81%AE%E4%BC%81%E6%A5%AD%E3%81%A8%E5%9B%A3%E4%BD%93 | 2026-12-29、convMD |
-| [[src_統一飲食追加_거문도관광호텔_세계일보2011_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.segye.com/newsView/20110913002471 | 2026-12-29、convMD |
-| [[src_統一飲食追加_관련단체목록_현대종교_안양대転載_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.anyang.ac.kr/christian/community/notice.do?articleNo=28663&mode=view&title=%EC%9D%B4%EB%8B%A8 | 2026-12-29、convMD |
-| [[src_統一飲食追加_모나용평FB_스포츠서울20251218_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.sportsseoul.com/news/read/1572236 | 2026-12-29、convMD |
-| [[src_統一飲食追加_모나용평_KRX분기보고서2024Q1_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://kind.krx.co.kr/external/2024/05/16/000311/20240516000709/11013.htm | 2026-12-29、convMD |
-| [[src_統一飲食追加_부흥백화점효정부흥키즈카페_HJCBT公式_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://hjcbt.org/additionalFacilities/departmentStore?lang=en | 2026-12-29、convMD |
-| [[src_統一飲食追加_선문대HJ푸드_아시아투데이2026_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.asiatoday.co.kr/kn/view.php?key=20260409010002958 | 2026-12-29、convMD |
-| [[src_統一飲食追加_선문코나킹_鮮文学則_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://rule.sunmoon.ac.kr/service/law/detailArticlePrint.do?seq=9&historySeq=1374&contentSeq=73320 | 2026-12-29、convMD |
-| [[src_統一飲食追加_여수아쿠아가든_HJ디오션_여수시_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.yeosu.go.kr/www/govt/news/release/press?idx=544821&mode=view&category_1=%EC%82%B0%EC%97%85%EA%B2%BD%EC%A0%9C | 2026-12-29、convMD |
-| [[src_統一飲食追加_천복궁카페_세계일보2010_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | http://www.segye.com/newsView/20100221001978 | 2026-12-29、convMD |
-| [[src_統一飲食追加_코나킹카페_鮮文入試案内_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://ilove.sunmoon.ac.kr/detail.do?board_seq=3950&categoryid=0&menuurl=k8b%2FCUaWlntKYwhT%2Fh%2BKUA%3D%3D&pageNo=1 | 2026-12-29、convMD |
-| [[src_統一飲食追加_한원집_노컷뉴스2025_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://m.nocutnews.co.kr/news/6380529 | 2026-12-29、convMD |
-| [[src_統一飲食追加_효정천원_세계일보20251210_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://www.segye.com/newsView/20251210513131 | 2026-12-29、convMD |
-| [[src_統一飲食追加_효정천원공식_한원집등_convMD_2026-12-29]] | convMD保存（水準は各ファイル冒頭に記録） | https://hjcw.org/ | 2026-12-29、convMD |
+| [[src_統一飲食追加_Entenmanns噂否定_Mashed_convMD_2026-12-29|src_統一飲食追加_Entenmanns噂否定_Mashed_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.mashed.com/714328/entenmanns-wants-you-to-stop-believing-this-unification-church-myth/ | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_HJ디오션_비즈한국_convMD_2026-12-29|src_統一飲食追加_HJ디오션_비즈한국_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://bizhankook.com/articles/32346.html | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_HJ일화푸드_사람인企業情報_convMD_2026-12-29|src_統一飲食追加_HJ일화푸드_사람인企業情報_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.saramin.co.kr/zf_user/company-info/view/csn/QWg4RWFNUW95ZWFDeUVyUzRjUnQxZz09/company_nm/%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%9D%BC%ED%99%94%ED%91%B8%EB%93%9C | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_HawaiianQueenCoffee_公式Contact_convMD_2026-12-29|src_統一飲食追加_HawaiianQueenCoffee_公式Contact_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.hawaiianqueencoffee.com/pages/contact | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_HawaiianQueenCoffee_家庭連合史料_convMD_2026-12-29|src_統一飲食追加_HawaiianQueenCoffee_家庭連合史料_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://history.familyfed.org/tm-sermons/we-must-speak-out-the-messiah-is-here-true-parents-are-here | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_NewYorkerHotel_WikipediaEN_convMD_2026-12-29|src_統一飲食追加_NewYorkerHotel_WikipediaEN_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://en.wikipedia.org/wiki/New_Yorker_Hotel | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_OceanWorld_Kirkus_convMD_2026-12-29|src_統一飲食追加_OceanWorld_Kirkus_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.kirkusreviews.com/book-reviews/ali-mahjoub/why-me-lord/ | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_SonoBana_公式_convMD_2026-12-29|src_統一飲食追加_SonoBana_公式_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.sonobanact.com/ | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_TensukeMarket_公式プレスリリース_convMD_2026-12-29|src_統一飲食追加_TensukeMarket_公式プレスリリース_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.tensuke.com/post/press-release-tensuke-market-opens-grocery-online-shopping-with-tensukejapan-com | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_TrueWorldGroup_WikipediaEN_convMD_2026-12-29|src_統一飲食追加_TrueWorldGroup_WikipediaEN_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://en.wikipedia.org/wiki/True_World_Group | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_ウルグアイVictoriaPlaza_ChristianityToday1997_convMD_2026-12-29|src_統一飲食追加_ウルグアイVictoriaPlaza_ChristianityToday1997_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.christianitytoday.com/1997/11/venezuela-restricts-unification-church/ | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_タイ映像センター飲食1988_教団史料_convMD_2026-12-29|src_統一飲食追加_タイ映像センター飲食1988_教団史料_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.tparents.org/Library/Unification/Publications/Tongil/CH7/CH72/ch722.htm | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_ブラジルパン屋1987_教団史料_convMD_2026-12-29|src_統一飲食追加_ブラジルパン屋1987_教団史料_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.tparent.org/Library/Unification/Talks2/Cipriani/Cipriani-871021.htm | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_北朝鮮普通江ホテル木蘭安山館_現代ビジネス_convMD_2026-12-29|src_統一飲食追加_北朝鮮普通江ホテル木蘭安山館_現代ビジネス_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://gendai.media/articles/-/99544 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_孝情ファミリーコーポレーション_時事ジャーナル_convMD_2026-12-29|src_統一飲食追加_孝情ファミリーコーポレーション_時事ジャーナル_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.sisajournal.com/news/articleView.html?idxno=289265 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_新宿焼肉店噂_デイリー新潮2022_convMD_2026-12-29|src_統一飲食追加_新宿焼肉店噂_デイリー新潮2022_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.dailyshincho.jp/article/2022/08150558/?all=1&page=2 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_日本関連企業_京都プリンス・アラスカ_WikipediaJA_convMD_2026-12-29|src_統一飲食追加_日本関連企業_京都プリンス・アラスカ_WikipediaJA_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://ja.wikipedia.org/wiki/%E7%B5%B1%E4%B8%80%E6%95%99%E4%BC%9A%E9%96%A2%E9%80%A3%E3%81%AE%E4%BC%81%E6%A5%AD%E3%81%A8%E5%9B%A3%E4%BD%93 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_거문도관광호텔_세계일보2011_convMD_2026-12-29|src_統一飲食追加_거문도관광호텔_세계일보2011_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.segye.com/newsView/20110913002471 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_관련단체목록_현대종교_안양대転載_convMD_2026-12-29|src_統一飲食追加_관련단체목록_현대종교_안양대転載_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.anyang.ac.kr/christian/community/notice.do?articleNo=28663&mode=view&title=%EC%9D%B4%EB%8B%A8 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_모나용평FB_스포츠서울20251218_convMD_2026-12-29|src_統一飲食追加_모나용평FB_스포츠서울20251218_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.sportsseoul.com/news/read/1572236 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_모나용평_KRX분기보고서2024Q1_convMD_2026-12-29|src_統一飲食追加_모나용평_KRX분기보고서2024Q1_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://kind.krx.co.kr/external/2024/05/16/000311/20240516000709/11013.htm | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_부흥백화점효정부흥키즈카페_HJCBT公式_convMD_2026-12-29|src_統一飲食追加_부흥백화점효정부흥키즈카페_HJCBT公式_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://hjcbt.org/additionalFacilities/departmentStore?lang=en | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_선문대HJ푸드_아시아투데이2026_convMD_2026-12-29|src_統一飲食追加_선문대HJ푸드_아시아투데이2026_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.asiatoday.co.kr/kn/view.php?key=20260409010002958 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_선문코나킹_鮮文学則_convMD_2026-12-29|src_統一飲食追加_선문코나킹_鮮文学則_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://rule.sunmoon.ac.kr/service/law/detailArticlePrint.do?seq=9&historySeq=1374&contentSeq=73320 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_여수아쿠아가든_HJ디오션_여수시_convMD_2026-12-29|src_統一飲食追加_여수아쿠아가든_HJ디오션_여수시_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.yeosu.go.kr/www/govt/news/release/press?idx=544821&mode=view&category_1=%EC%82%B0%EC%97%85%EA%B2%BD%EC%A0%9C | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_천복궁카페_세계일보2010_convMD_2026-12-29|src_統一飲食追加_천복궁카페_세계일보2010_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | http://www.segye.com/newsView/20100221001978 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_코나킹카페_鮮文入試案内_convMD_2026-12-29|src_統一飲食追加_코나킹카페_鮮文入試案内_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://ilove.sunmoon.ac.kr/detail.do?board_seq=3950&categoryid=0&menuurl=k8b%2FCUaWlntKYwhT%2Fh%2BKUA%3D%3D&pageNo=1 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_한원집_노컷뉴스2025_convMD_2026-12-29|src_統一飲食追加_한원집_노컷뉴스2025_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://m.nocutnews.co.kr/news/6380529 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_효정천원_세계일보20251210_convMD_2026-12-29|src_統一飲食追加_효정천원_세계일보20251210_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://www.segye.com/newsView/20251210513131 | 2026-12-29、保存ツール |
+| [[src_統一飲食追加_효정천원공식_한원집등_convMD_2026-12-29|src_統一飲食追加_효정천원공식_한원집등_保存ツール_2026-12-29]] | 保存済み（水準は各ファイル冒頭に記録） | https://hjcw.org/ | 2026-12-29、保存ツール |
 
 検索抜粋のみで扱ったものは、孝情ファミリアカフェ、龍平リゾート内のHeaven G Burger、アクアガーデンカフェの運営会社、孝情カフェの事業者情報である。これらは確定根拠にしていない。

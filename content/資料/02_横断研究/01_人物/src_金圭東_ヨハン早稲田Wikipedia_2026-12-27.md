@@ -7,7 +7,7 @@ tags:
   - "ja"
 ---
 
-> エビデンス水準: 二次資料（Wikipedia日本語版）。原典URL: https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%8F%E3%83%B3%E6%97%A9%E7%A8%B2%E7%94%B0%E3%82%AD%E3%83%AA%E3%82%B9%E3%83%88%E6%95%99%E4%BC%9A。取得日: 2026-12-27。取得経路: convMD（convMD変換テキストであり原典そのものではない）。画像は保存対象外として除去した。 留保: 沿革の照合用。
+> エビデンス水準: 二次資料（Wikipedia日本語版）。原典URL: https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%8F%E3%83%B3%E6%97%A9%E7%A8%B2%E7%94%B0%E3%82%AD%E3%83%AA%E3%82%B9%E3%83%88%E6%95%99%E4%BC%9A。取得日: 2026-12-27。取得経路: 保存ツール（変換テキストであり原典そのものではない）。画像は保存対象外として除去した。 留保: 沿革の照合用。
 
 [座標](https://ja.wikipedia.org/wiki/地理座標系 "地理座標系"): [北緯35度42分21.5秒 東経139度41分25.2秒﻿ / ﻿北緯35.705972度 東経139.690333度﻿ / 35.705972; 139.690333](https://geohack.toolforge.org/geohack.php?language=ja&pagename=%E3%83%A8%E3%83%8F%E3%83%B3%E6%97%A9%E7%A8%B2%E7%94%B0%E3%82%AD%E3%83%AA%E3%82%B9%E3%83%88%E6%95%99%E4%BC%9A&params=35_42_21.5_N_139_41_25.2_E_type:landmark_region:JP)
 

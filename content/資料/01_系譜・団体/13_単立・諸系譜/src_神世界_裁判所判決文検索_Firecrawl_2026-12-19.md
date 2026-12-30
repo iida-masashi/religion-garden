@@ -1,9 +1,9 @@
 ---
 title: "裁判所ウェブサイト判決文検索（神世界）"
 source_url: "https://www.courts.go.jp/"
-retrieved_via: "Firecrawl scrape/search (api.firecrawl.dev/v2)"
+retrieved_via: "Web取得サービス scrape/search (api.firecrawl.dev/v2)"
 retrieved_at: "2026-12-19"
-note: "Firecrawl経由のテキストは原典ではない。原典URLは source_url を参照。"
+note: "Web取得サービス経由のテキストは原典ではない。原典URLは source_url を参照。"
 evidence_level: "経由取得テキスト（原典ではない。取得経路はretrieved_via参照）"
 evidence_flags: "スタブ候補（1KB未満）。未作成・要約・所在調査のみの可能性；同一source URLの重複3件（近似重複として保持。完全重複かは別途判定）"
 ---
@@ -14,7 +14,7 @@ evidence_flags: "スタブ候補（1KB未満）。未作成・要約・所在調
 # 裁判所ウェブサイト判決文検索（神世界）
 
 - 原典URL: https://www.courts.go.jp/
-- 取得経路: Firecrawl経由（2026-12-19）
+- 取得経路: Web取得サービス経由（2026-12-19）
 - Firecrawl経由のテキストは原典ではない。原典は上記URLで確認すること。
 
 ---

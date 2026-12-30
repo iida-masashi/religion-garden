@@ -5,7 +5,7 @@ created_at: "2026-11-15"
 tags:
   - "web_clip"
   - "general"
-note: "convMD変換がShift_JIS文字化けしたため、公式ページHTMLを機械的にUTF-8変換・表抽出した記録（直接閲覧でも照合済み）"
+note: "保存ツール変換がShift_JIS文字化けしたため、公式ページHTMLを機械的にUTF-8変換・表抽出した記録（直接閲覧でも照合済み）"
 evidence_level: "Webクリップ（取得経路未記録。原典ではない）"
 evidence_flags: "同一source URLの重複2件（近似重複として保持。完全重複かは別途判定）"
 ---

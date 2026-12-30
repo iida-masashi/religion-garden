@@ -13,9 +13,9 @@ quality_flags:
 > [!note] エビデンス記録
 > - 原典URL: https://ih.snu.ac.kr/wp-content/uploads/mangboard/journal/982372802_HwJE2WRM_02-EAB8B0ED9A8D_Alena_Kulinich_13-50_.pdf
 > - 取得日: 2026-12-27
-> - 取得経路: convMD（PDF変換）
-> - エビデンス水準: 学術論文PDFのconvMD抽出テキスト（原典そのものではない）
-> - convMD取得テキストであり原典そのものではない。
+> - 取得経路: 保存ツール（PDF変換）
+> - エビデンス水準: 学術論文PDFの保存ツールで抽出テキスト（原典そのものではない）
+> - 保存ツールで取得テキストであり原典そのものではない。
 
 
 <u>인문논총 제75권 제4호 (2018.11.30), pp. 13~50</u> [DOI] [https://doi.org/10.17326/jhsnu.75.4.201811.13](https://doi.org/10.17326/jhsnu.75.4.201811.13)

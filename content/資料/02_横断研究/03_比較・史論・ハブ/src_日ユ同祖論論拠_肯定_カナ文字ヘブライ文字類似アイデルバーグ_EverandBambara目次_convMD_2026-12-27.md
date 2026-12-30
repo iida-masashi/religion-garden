@@ -12,9 +12,9 @@ published_at: "2021-07-02"
 > [!info] エビデンス情報
 > 原典URL: https://www.everand.com/book/528997916/BAMBARA-Uncovering-The-Hidden-Footsteps-From-the-Pillar-of-Fire-to-the-Rising-Sun
 > 取得日: 2026-12-27
-> 取得経路: convMD
+> 取得経路: 保存ツール
 > 水準: 主張側原典の電子書籍プレビュー（目次・表一覧・序文抜粋）
-> 留保: 有料本文は購入せず、プレビュー範囲のみ。 convMD取得テキストは原典そのものではない。主張側の解釈であり事実として扱わない。
+> 留保: 有料本文は購入せず、プレビュー範囲のみ。 保存ツールで取得テキストは原典そのものではない。主張側の解釈であり事実として扱わない。
 
 
 # BAMBARA: Uncovering The Hidden Footsteps From the Pillar of Fire to the Rising Sun

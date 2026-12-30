@@ -2,14 +2,14 @@
 evidence_for: 失われた十支族（イスラエル側の調査・制度）
 original_url: "https://www.ono.ac.il/eng/international-center-for-the-study-of-ethiopian-jewry/"
 retrieved: "2026-12-27"
-route: "convMD（一般Web抽出）"
+route: "保存ツール（一般Web抽出）"
 level: "大学公式紹介ページ原文"
 ---
 
 > [!note] エビデンス水準
 > 原典URL: https://www.ono.ac.il/eng/international-center-for-the-study-of-ethiopian-jewry/
-> 取得日: 2026-12-27／取得経路: convMD（一般Web抽出）／水準: 大学公式紹介ページ原文。
-> 本ファイルはconvMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール（一般Web抽出）／水準: 大学公式紹介ページ原文。
+> 本ファイルは保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 ---
 title: "The International Center for the Study of Ethiopian Jewry"

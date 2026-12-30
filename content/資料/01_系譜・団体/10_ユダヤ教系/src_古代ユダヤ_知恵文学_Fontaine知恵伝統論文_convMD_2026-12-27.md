@@ -10,9 +10,9 @@ quality_score: 100
 > [!note] エビデンス情報
 > - 原典URL: https://www.dialoguejournal.com/wp-content/uploads/sbi/articles/Dialogue_V33N01_123.pdf
 > - 取得日: 2026-12-27
-> - 取得経路: convMD
-> - エビデンス水準: 学術誌論文PDFのconvMD取得テキスト（Dialogue誌）。3書の成立年代記述を含む。OCR由来の文字化け・分綴を含む
-> - convMD取得テキストであり原典そのものではない。画像参照行は除去した。
+> - 取得経路: 保存ツール
+> - エビデンス水準: 学術誌論文PDFの保存ツールで取得テキスト（Dialogue誌）。3書の成立年代記述を含む。OCR由来の文字化け・分綴を含む
+> - 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去した。
 
 
 # Wisdom Traditions in the Hebrew Bible

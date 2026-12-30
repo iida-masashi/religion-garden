@@ -9,8 +9,8 @@ author: "Redaksi PCINU Jepang"
 published_at: "2024-02-05"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／原典URL: https://pcinujepang.org/pbnu-resmi-lantik-pcinu-jepang-2023-2025-di-pesantren-nu-ibaraki/
-> convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得日: 2026-12-27／取得経路: 保存ツール／原典URL: https://pcinujepang.org/pbnu-resmi-lantik-pcinu-jepang-2023-2025-di-pesantren-nu-ibaraki/
+> 保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 # PBNU Resmi Lantik PCINU Jepang 2023-2025 di Pesantren NU Ibaraki
 

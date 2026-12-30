@@ -10,7 +10,7 @@ quality_flags:
   - "表の崩れの疑い（7 箇所）"
 ---
 
-> 取得記録：原典URL https://texts.earlyprint.org/downloads/A39/A39795_standard.pdf／取得日 2026-12-28／取得経路 convMD／水準 一次資料（Giles Fletcher稿、Samuel Lee編1677年刊Israel Redux）PDFの抽出テキスト。対象はカスピ海近傍タタールでありシベリアそのものではない。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://texts.earlyprint.org/downloads/A39/A39795_standard.pdf／取得日 2026-12-28／取得経路 保存ツール／水準 一次資料（Giles Fletcher稿、Samuel Lee編1677年刊Israel Redux）PDFの抽出テキスト。対象はカスピ海近傍タタールでありシベリアそのものではない。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 
 # Isræl redux, or, The restauration of Isræl, exhibited in two short

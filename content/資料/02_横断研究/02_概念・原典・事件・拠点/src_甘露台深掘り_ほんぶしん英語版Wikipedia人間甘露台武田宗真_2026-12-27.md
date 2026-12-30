@@ -1,9 +1,9 @@
 ---
 title: "src_甘露台深掘り_ほんぶしん英語版Wikipedia人間甘露台武田宗真_2026-12-27"
-evidence_level: "convMD抽出テキスト（原典そのものではない）"
+evidence_level: "保存ツールで抽出テキスト（原典そのものではない）"
 ---
 
-> エビデンス水準: 二次資料（英語版Wikipedia）convMD抽出。大西玉没後武田宗真が甘露台様、神山石造甘露台・南無甘露台。公式直接説明ではない。原典URL: https://en.wikipedia.org/wiki/Honbushin ／ 取得日: 2026-12-27 ／ 取得経路: convMD（no_proxy指定、画像は未保存）
+> エビデンス水準: 二次資料（英語版Wikipedia）保存ツールで抽出。大西玉没後武田宗真が甘露台様、神山石造甘露台・南無甘露台。公式直接説明ではない。原典URL: https://en.wikipedia.org/wiki/Honbushin ／ 取得日: 2026-12-27 ／ 取得経路: 保存ツール（no_proxy指定、画像は未保存）
 
 ---
 title: "Honbushin"

@@ -9,7 +9,7 @@ author: "Fukuoka Now"
 published_at: "2009-06-01"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: 原文全文（地域英字メディア取材、convMD）。MSAJの募金・講師招聘は取材先発言として扱う／原典URLはfrontmatterのsource参照。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: 原文全文（地域英字メディア取材、保存ツール）。MSAJの募金・講師招聘は取材先発言として扱う／原典URLは冒頭記録の原典URL参照。
 
 
 This month Fukuoka Now reports on a significant landmark of internationalization in Fukuoka: the opening of Kyushu’s first mosque, Fukuoka Masjid and Al-Nour Islamic Cultural Center in Higashi-ku. The mosque’s opening ceremony last month marked the culmination of more than ten years of work by Kyushu’s Muslim students and residents towards a center for worship and a focal point for relations between Muslims and non-Muslims in the area. The center is now fully open to the public, and Fukuoka Now was taken on a tour inside and out and spoke to some of the leading figures in Fukuoka’s Muslim community, who were eager to illuminate us on the work of the masjid and its position in the community.

@@ -9,7 +9,7 @@ author: "Shavei Israel"
 published_at: "2012-03-29"
 ---
 
-> 取得記録：原典URL https://www.shavei.org/blog/2012/03/29/indias-lost-tribe-dreams-of-return-to-israel/／取得日 2026-12-27／取得経路 convMD／水準 主張側団体Shavei Israel公式サイト掲載の転載記事（主張側資料として扱う）。convMD取得テキストであり原典そのものではない。画像参照は除去した。
+> 取得記録：原典URL https://www.shavei.org/blog/2012/03/29/indias-lost-tribe-dreams-of-return-to-israel/／取得日 2026-12-27／取得経路 保存ツール／水準 主張側団体Shavei Israel公式サイト掲載の転載記事（主張側資料として扱う）。保存ツールで取得テキストであり原典そのものではない。画像参照は除去した。
 
 ## India’s ‘lost tribe’ dreams of return to Israel
 

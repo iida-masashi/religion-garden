@@ -1,8 +1,8 @@
 > 原典URL: https://www.worldhistory.org/Masada/
 > 取得日: 2026-12-27
-> 取得経路: convMD
-> 水準: 事典記事本文のconvMD取得テキスト
-> 注: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得経路: 保存ツール
+> 水準: 事典記事本文の保存ツールで取得テキスト
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Masada"
@@ -15,7 +15,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://www.worldhistory.org/Masada/
+> Web取得サービス経由（原典ではない）。原典URL: https://www.worldhistory.org/Masada/
 
 ---
 description: Masada (“fortress” in Hebrew) is a mountain complex in Israel in the Judean desert that overlooks the Dead Sea. It is famous for the last stand of the Zealots...

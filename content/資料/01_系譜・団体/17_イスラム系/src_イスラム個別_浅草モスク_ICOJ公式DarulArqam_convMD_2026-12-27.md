@@ -7,12 +7,12 @@ tags:
   - "parallel"
 published_at: "2021-04-25"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: 団体公式ページ。convMD直接取得ができずParallel web_fetch経由テキスト（原典ではない）。本文の表（所在地・担当者等）は抽出できておらず、フッターの自己説明と連絡先住所のみ。原典URLはfrontmatterのsource参照。画像参照は除去済み。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: 団体公式ページ。保存ツール直接取得ができずWeb取得サービス経由テキスト（原典ではない）。本文の表（所在地・担当者等）は抽出できておらず、フッターの自己説明と連絡先住所のみ。原典URLは冒頭記録の原典URL参照。画像参照は除去済み。
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://islaminjapan.org/masajid-under-management-of-islamic-circle-of-japan/masjid-darul-arqam/
+> Web取得サービス経由（原典ではない）。原典URL: https://islaminjapan.org/masajid-under-management-of-islamic-circle-of-japan/masjid-darul-arqam/
 
 ##### About Us
 

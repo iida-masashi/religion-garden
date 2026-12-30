@@ -2,10 +2,10 @@
 evidence_header:
   原典URL: "https://www.yeosu.go.kr/www/govt/news/release/press?idx=544821&mode=view&category_1=%EC%82%B0%EC%97%85%EA%B2%BD%EC%A0%9C"
   取得日: "2026-12-29"
-  取得経路: "convMD（no_proxy指定、uv run python -m convmd.cli）"
+  取得経路: "保存ツール（no_proxy指定、uv run python -m convmd.cli）"
   エビデンス水準: "公的資料原文抽出"
   資料名: "麗水市公式報道資料（HJ디오션리조트・ア쿠아가든投資協約）"
-  注記: "convMD抽出テキストであり原典そのものではない。画像リンクは抽出先相対パスの場合がある"
+  注記: "保存ツールで抽出テキストであり原典そのものではない。画像リンクは抽出先相対パスの場合がある"
 ---
 
 ---

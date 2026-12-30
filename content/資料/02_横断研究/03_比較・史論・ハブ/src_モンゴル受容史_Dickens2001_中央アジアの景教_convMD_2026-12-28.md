@@ -13,9 +13,9 @@ quality_flags:
 > [!info] エビデンス情報
 > - 原典URL: http://Aina.org/articles/ncica.pdf
 > - 取得日: 2026-12-28
-> - 取得経路: convMD
+> - 取得経路: 保存ツール
 > - 水準: 概説論文（Mark Dickens, 2001年。著者は独立研究者と本文に明記。修正版と注記あり）
-> - 注意: convMD抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
+> - 注意: 保存ツールで抽出テキストは原典そのものではない。引用時は原典URLで照合すること。
 
 ## NESTORIAN CHRISTIANITY IN CENTRAL ASIA
 

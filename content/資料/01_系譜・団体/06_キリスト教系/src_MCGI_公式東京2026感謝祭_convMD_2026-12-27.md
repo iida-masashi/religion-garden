@@ -8,7 +8,7 @@ tags:
 published_at: "2026-04-19"
 ---
 
-> エビデンス水準: convMD取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 convMD。原典URLはfrontmatterのsource欄（ない場合は本文・ノート出典表参照）。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/11_フィリピン発系/MCGI日本|MCGI日本]]
+> エビデンス水準: 保存ツールで取得テキスト（原典そのものではなく抽出テキスト）。取得日 2026-12-27、取得経路 保存ツール。原典URLは冒頭記録の原典URL欄（ない場合は本文・ノート出典表参照）。画像参照は保存対象外のため除去した。対象ノート: [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/11_フィリピン発系/MCGI日本|MCGI日本]]
 
 The three-day celebration of the Special Thanksgiving of God’s People (translated as Special Pasalamat ng Buong Bayan in the vernacular) reached its inspiring conclusion in Tokyo, Japan. On this final day, the MCGI congregation—composed of Japanese brethren, Filipinos, and various nationalities who gathered from across the globe—offered a unified sacrifice of praise that filled the venue.
 

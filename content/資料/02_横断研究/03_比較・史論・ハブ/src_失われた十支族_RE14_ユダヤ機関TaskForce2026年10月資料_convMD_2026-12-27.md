@@ -2,15 +2,15 @@
 evidence_for: 失われた十支族（第14節未確認事項再調査 RE14）
 original_url: "https://bog.jewishagency.org/_files/ugd/b83ca8_d33897d4a3ec4d7a813b32127951a9ed.pdf"
 retrieved: "2026-12-27"
-route: "convMD"
-level: "実施主体（ユダヤ機関）Task Force資料PDFのconvMD取得テキスト（表崩れ疑いあり）"
+route: "保存ツール"
+level: "実施主体（ユダヤ機関）Task Force資料PDFの保存ツールで取得テキスト（表崩れ疑いあり）"
 ---
 
 > [!note] エビデンス水準
 > 原典URL: https://bog.jewishagency.org/_files/ugd/b83ca8_d33897d4a3ec4d7a813b32127951a9ed.pdf
-> 取得日: 2026-12-27／取得経路: convMD／水準: 実施主体（ユダヤ機関）Task Force資料PDFのconvMD取得テキスト（表崩れ疑いあり）。
+> 取得日: 2026-12-27／取得経路: 保存ツール／水準: 実施主体（ユダヤ機関）Task Force資料PDFの保存ツールで取得テキスト（表崩れ疑いあり）。
 > 2026年10月時点の計画・見通しを含む。第1波600人完了、第2波600人・2026年11月までに計1,200人という見通しであり、到着実数の確定値ではない。
-> 本ファイルはconvMD取得テキストであり原典そのものではない。
+> 本ファイルは保存ツールで取得テキストであり原典そのものではない。
 
 ---
 title: "b83ca8_d33897d4a3ec4d7a813b32127951a9ed.pdf"

@@ -2,13 +2,13 @@
 title: "src_統一飲食追加_NewYorkerHotel_WikipediaEN"
 source: "https://en.wikipedia.org/wiki/New_Yorker_Hotel"
 取得日: "2026-12-29"
-取得経路: "convMD（no_proxy指定、~/workspace/convMD）"
+取得経路: "保存ツール（no_proxy指定、~/workspace/保存ツール）"
 エビデンス水準: "二次資料（Wikipedia英語版）原文抽出"
-注記: "convMD抽出本文。画像ファイルは資料フォルダへ複写していない。検索抜粋ではなく保存本文の範囲で引用すること。"
+注記: "保存ツールで抽出本文。画像ファイルは資料フォルダへ複写していない。検索抜粋ではなく保存本文の範囲で引用すること。"
 ---
 
 > 原典URL: https://en.wikipedia.org/wiki/New_Yorker_Hotel
-> 取得日: 2026-12-29 / 取得経路: convMD / エビデンス水準: 二次資料（Wikipedia英語版）原文抽出
+> 取得日: 2026-12-29 / 取得経路: 保存ツール / エビデンス水準: 二次資料（Wikipedia英語版）原文抽出
 
 ---
 title: "New Yorker Hotel"

@@ -1,8 +1,8 @@
 > 原典URL: https://schechter.edu/adding-adar-bet-striking-a-balance/
 > 取得日: 2026-12-27
-> 取得経路: convMD（内部Parallel web_fetchフォールバック）
-> 水準: 研究機関解説本文。convMD内部Parallel経由取得テキスト
-> 注: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+> 取得経路: 保存ツール（内部Web取得サービスフォールバック）
+> 水準: 研究機関解説本文。保存ツール内部Web取得サービス経由取得テキスト
+> 注: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 title: "Adding Adar Bet: Striking a Balance - The Schechter Institutes"
@@ -15,7 +15,7 @@ extraction: "parallel_web_fetch"
 evidence_note: "Parallel web_fetch経由（原典ではない）"
 ---
 
-> Parallel web_fetch経由（原典ではない）。原典URL: https://schechter.edu/adding-adar-bet-striking-a-balance/
+> Web取得サービス経由（原典ではない）。原典URL: https://schechter.edu/adding-adar-bet-striking-a-balance/
 
 ### Thank you for supporting Schechter.
 

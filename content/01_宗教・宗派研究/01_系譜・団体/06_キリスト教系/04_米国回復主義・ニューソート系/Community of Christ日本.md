@@ -14,7 +14,7 @@ tags: [宗教, 教団, キリスト教]
 法人番号: "未確認"
 経典_機関紙: "未確認"
 事件_不祥事: false
-出典URL: "https://cofchrist.org/ ; [[src_CommunityOfChrist_公式日本設立年_convMD_2026-12-27]]、[[src_CommunityOfChrist_関根喜助講演案内_convMD_2026-12-27]]、[[src_CommunityOfChrist_公式歴史_convMD_2026-12-27]]"
+出典URL: "https://cofchrist.org/ ; [[src_CommunityOfChrist_公式日本設立年_convMD_2026-12-27|src_CommunityOfChrist_公式日本設立年_保存ツール_2026-12-27]]、[[src_CommunityOfChrist_関根喜助講演案内_convMD_2026-12-27|src_CommunityOfChrist_関根喜助講演案内_保存ツール_2026-12-27]]、[[src_CommunityOfChrist_公式歴史_convMD_2026-12-27|src_CommunityOfChrist_公式歴史_保存ツール_2026-12-27]]"
 検証日: "2026-12-27"
 evidence_type: primary_source_based
 confidence: 2
@@ -80,9 +80,9 @@ color: "#1565C0"
 
 | 出典 | 水準 | 備考 |
 | :--- | :--- | :--- |
-| [[src_CommunityOfChrist_公式日本設立年_convMD_2026-12-27]] | convMD取得テキスト（公式礼拝資料の抽出テキスト） | 取得日 2026-12-27。日本1960年の確認に使用 |
-| [[src_CommunityOfChrist_関根喜助講演案内_convMD_2026-12-27]] | convMD取得テキスト（Historic Sites Foundation講演案内の抽出テキスト） | 取得日 2026-12-27。関根喜助・シオン幼稚園の確認に使用 |
-| [[src_CommunityOfChrist_公式歴史_convMD_2026-12-27]] | convMD取得テキスト（公式歴史ページの抽出テキスト） | 取得日 2026-12-27。1830年・2001年の確認に使用 |
+| [[src_CommunityOfChrist_公式日本設立年_convMD_2026-12-27|src_CommunityOfChrist_公式日本設立年_保存ツール_2026-12-27]] | 保存ツールで取得テキスト（公式礼拝資料の抽出テキスト） | 取得日 2026-12-27。日本1960年の確認に使用 |
+| [[src_CommunityOfChrist_関根喜助講演案内_convMD_2026-12-27|src_CommunityOfChrist_関根喜助講演案内_保存ツール_2026-12-27]] | 保存ツールで取得テキスト（Historic Sites Foundation講演案内の抽出テキスト） | 取得日 2026-12-27。関根喜助・シオン幼稚園の確認に使用 |
+| [[src_CommunityOfChrist_公式歴史_convMD_2026-12-27|src_CommunityOfChrist_公式歴史_保存ツール_2026-12-27]] | 保存ツールで取得テキスト（公式歴史ページの抽出テキスト） | 取得日 2026-12-27。1830年・2001年の確認に使用 |
 | 検索結果 | 検索抜粋・二次資料 | 本文で二次資料と明記した主張はこの水準であり、原文確認とは書かない |
 
 ## 9. 留保（未確認事項）

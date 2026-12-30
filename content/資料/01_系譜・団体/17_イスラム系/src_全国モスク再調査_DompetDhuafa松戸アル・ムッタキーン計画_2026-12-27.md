@@ -9,7 +9,7 @@ author: "Syafira Putri"
 published_at: "2026-06-04"
 ---
 
-> 取得日: 2026-12-27／取得経路: convMD／エビデンス水準: 支援団体公式原文（convMD変換テキスト、画像は未保存のため参照除去）／原典URLはfrontmatterのsource参照。
+> 取得日: 2026-12-27／取得経路: 保存ツール／エビデンス水準: 支援団体公式原文（変換テキスト、画像は未保存のため参照除去）／原典URLは冒頭記録の原典URL参照。
 
 **JAPAN ——** Upholding Islamic values in a minority environment like Japan is a quiet struggle for the young Muslim generation there. To address this need, Dompet Dhuafa took the initiative to establish the Al-Muttaqin Mosque, which also serves as a “Converts & Islamic Cultural Center” in Chiba, Japan.
 

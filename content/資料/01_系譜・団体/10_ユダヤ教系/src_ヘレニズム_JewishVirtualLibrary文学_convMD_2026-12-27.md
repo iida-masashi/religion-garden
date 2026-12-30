@@ -1,10 +1,10 @@
-# エビデンス: src_ヘレニズム_JewishVirtualLibrary文学_convMD_2026-12-27.md
+# エビデンス: src_ヘレニズム_JewishVirtualLibrary文学_保存ツール_2026-12-27.md
 
 - 原典URL: https://jewishvirtuallibrary.org/hellenistic-jewish-literature
 - 取得日: 2026-12-27
-- 取得経路: convMD
+- 取得経路: 保存ツール
 - 水準: 事典転載本文（Encyclopaedia Judaica系、補助）
-- 注意: convMD取得テキストであり原典そのものではない。画像参照行は除去済み。
+- 注意: 保存ツールで取得テキストであり原典そのものではない。画像参照行は除去済み。
 
 ---
 
