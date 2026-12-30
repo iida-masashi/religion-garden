@@ -45,7 +45,7 @@ evidence_flags: "既存evidence_type: webfetch_summary_unverified"
 
 ---
 
-## 関連ノート (Vault内)
+## 関連ノート (サイト内)
 
 - [[src_wikipedia_omoto_full]]
 - [[01_宗教・宗派研究/01_系譜・団体/02_大本系/大本|大本]]

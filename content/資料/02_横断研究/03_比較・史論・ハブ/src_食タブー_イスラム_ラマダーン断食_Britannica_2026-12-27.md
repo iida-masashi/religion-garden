@@ -3,7 +3,7 @@
 > - 取得日: 2026-12-27
 > - 取得経路: 保存ツール（Web取得サービスフォールバック）
 > - エビデンス水準: 学術系事典（Britannica）記事全文
-> - 注意: 変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
+> - 注意: 変換テキストであり原典そのものではない。Web取得サービス経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
 
 ---
 title: "Islam - Prayer, Salat, Rituals | Britannica"
@@ -14,7 +14,7 @@ tags:
   - "parallel"
 published_at: "1998-09-30"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > Web取得サービス経由（原典ではない）。原典URL: https://www.britannica.com/topic/Islam/Prayer

@@ -52,7 +52,7 @@ color: "#4A148C"
 
 根拠とエビデンス水準（公式本文／公式検索抜粋／二次資料）は[[資料/01_系譜・団体/18_魔術・オカルト系/src_海外魔術団体A_セレマ・黄金の夜明け・学校_2026-12-26|src_海外魔術団体A_セレマ・黄金の夜明け・学校_2026-12-26]]に記録した。取得日は2026-12-26、取得経路はbrowser.searchおよびbrowser.openで、検索抜粋は原典そのものではない。逐語照合は未実施である。
 
-上記詳細の根拠は[[src_CollegeTemple_公式Temple_convMD_2026-12-27|src_CollegeTemple_公式Temple_保存ツール_2026-12-27]]（公式Temple案内、保存済み）と既存の[[src_AA諸系統_CollegeTemple公式_convMD_2026-12-27|src_AA諸系統_CollegeTemple公式_保存ツール_2026-12-27]]による。取得日は2026-12-27である。
+上記詳細の根拠は[[src_CollegeTemple_公式Temple_2026-12-27|src_CollegeTemple_公式Temple_保存ツール_2026-12-27]]（公式Temple案内、保存済み）と既存の[[src_AA諸系統_CollegeTemple公式_2026-12-27|src_AA諸系統_CollegeTemple公式_保存ツール_2026-12-27]]による。取得日は2026-12-27である。
 
 ## 6. 関連ノート
 

@@ -52,7 +52,7 @@ color: "#4A148C"
 
 根拠とエビデンス水準（公式本文／公式検索抜粋／二次資料）は[[資料/01_系譜・団体/18_魔術・オカルト系/src_海外魔術団体B_ウィッカ・ネオペイガン_2026-12-26|src_海外魔術団体B_ウィッカ・ネオペイガン_2026-12-26]]に記録した。取得日は2026-12-26、取得経路はbrowser.searchおよびbrowser.openで、検索抜粋は原典そのものではない。逐語照合は未実施である。
 
-根拠は[[src_CovenantOfTheGoddess_公式About_convMD_2026-12-27|src_CovenantOfTheGoddess_公式About_保存ツール_2026-12-27]]（公式About、保存済み）と[[src_CovenantOfTheGoddess_公式FAQ_convMD_2026-12-27|src_CovenantOfTheGoddess_公式FAQ_保存ツール_2026-12-27]]（公式FAQ、保存済み）による。取得日は2026-12-27である。
+根拠は[[src_CovenantOfTheGoddess_公式About_2026-12-27|src_CovenantOfTheGoddess_公式About_保存ツール_2026-12-27]]（公式About、保存済み）と[[src_CovenantOfTheGoddess_公式FAQ_2026-12-27|src_CovenantOfTheGoddess_公式FAQ_保存ツール_2026-12-27]]（公式FAQ、保存済み）による。取得日は2026-12-27である。
 
 ## 6. 関連ノート
 

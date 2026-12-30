@@ -14,7 +14,7 @@ tags: [宗教, 教団, キリスト教]
 法人番号: "日本の法人番号は未確認"
 経典_機関紙: "未確認"
 事件_不祥事: false
-出典URL: "[[src_ACC_Wikipedia英語版_convMD_2026-12-30|src_ACC_Wikipedia英語版_保存ツール_2026-12-30]]、[[src_ACC_ManilaTimes列聖2021_convMD_2026-12-30|src_ACC_ManilaTimes列聖2021_保存ツール_2026-12-30]]、[[src_ACC_GMAボロンガン司教声明2025_convMD_2026-12-30|src_ACC_GMAボロンガン司教声明2025_保存ツール_2026-12-30]]"
+出典URL: "[[src_ACC_Wikipedia英語版_2026-12-30|src_ACC_Wikipedia英語版_保存ツール_2026-12-30]]、[[src_ACC_ManilaTimes列聖2021_2026-12-30|src_ACC_ManilaTimes列聖2021_保存ツール_2026-12-30]]、[[src_ACC_GMAボロンガン司教声明2025_2026-12-30|src_ACC_GMAボロンガン司教声明2025_保存ツール_2026-12-30]]"
 検証日: "2026-12-30"
 evidence_type: secondary_source_based
 confidence: 2
@@ -104,10 +104,10 @@ color: "#1565C0"
 |---|---|---|
 | 公式サイト（acc.org.ph、acc-ingkong.com、acc-ingkong.org） | 未取得 | 2026年12月30日にいずれも取得できなかった（接続切断または本文抽出不可）。公式教理文の原文は未取得であり、教義記述は二次資料水準である |
 | フィリピン教会協議会の加盟教会紹介ページ | 未取得 | 保存ツールで本文を抽出できなかったため未取得。加盟の事実は二次資料の記載による |
-| [[src_ACC_ManilaTimes列聖2021_convMD_2026-12-30|src_ACC_ManilaTimes列聖2021_保存ツール_2026-12-30]] | https://www.manilatimes.net/2021/07/31/news/apostolic-church-patriarch-and-founding-bishop/1809211 | 報道（団体発表を伝える記事）。保存ツールで取得テキスト（原典そのものではなく抽出テキスト）、取得日2026-12-30 |
-| [[src_ACC_GMAボロンガン司教声明2025_convMD_2026-12-30|src_ACC_GMAボロンガン司教声明2025_保存ツール_2026-12-30]] | https://www.gmanetwork.com/regionaltv/news/108809/catholiclike-group-spotted-in-borongan-diocese-in-eastern-samar/story/ | 報道（ローマ・カトリック司教声明）。保存ツールで取得テキスト、取得日2026-12-30 |
-| [[src_ACC_Wikipedia英語版_convMD_2026-12-30|src_ACC_Wikipedia英語版_保存ツール_2026-12-30]] | https://en.wikipedia.org/wiki/Apostolic_Catholic_Church_(Philippines) | 二次資料。保存ツールで取得テキスト、取得日2026-12-30 |
-| [[src_ACC_フィリピン宗教Wikipedia英語版_convMD_2026-12-30|src_ACC_フィリピン宗教Wikipedia英語版_保存ツール_2026-12-30]] | https://en.wikipedia.org/wiki/Religion_in_the_Philippines | 二次資料（信徒数の根拠）。保存ツールで取得テキスト、取得日2026-12-30。国勢調査の原表は未取得 |
+| [[src_ACC_ManilaTimes列聖2021_2026-12-30|src_ACC_ManilaTimes列聖2021_保存ツール_2026-12-30]] | https://www.manilatimes.net/2021/07/31/news/apostolic-church-patriarch-and-founding-bishop/1809211 | 報道（団体発表を伝える記事）。保存ツールで取得テキスト（原典そのものではなく抽出テキスト）、取得日2026-12-30 |
+| [[src_ACC_GMAボロンガン司教声明2025_2026-12-30|src_ACC_GMAボロンガン司教声明2025_保存ツール_2026-12-30]] | https://www.gmanetwork.com/regionaltv/news/108809/catholiclike-group-spotted-in-borongan-diocese-in-eastern-samar/story/ | 報道（ローマ・カトリック司教声明）。保存ツールで取得テキスト、取得日2026-12-30 |
+| [[src_ACC_Wikipedia英語版_2026-12-30|src_ACC_Wikipedia英語版_保存ツール_2026-12-30]] | https://en.wikipedia.org/wiki/Apostolic_Catholic_Church_(Philippines) | 二次資料。保存ツールで取得テキスト、取得日2026-12-30 |
+| [[src_ACC_フィリピン宗教Wikipedia英語版_2026-12-30|src_ACC_フィリピン宗教Wikipedia英語版_保存ツール_2026-12-30]] | https://en.wikipedia.org/wiki/Religion_in_the_Philippines | 二次資料（信徒数の根拠）。保存ツールで取得テキスト、取得日2026-12-30。国勢調査の原表は未取得 |
 
 ## 8. 参考文献
 

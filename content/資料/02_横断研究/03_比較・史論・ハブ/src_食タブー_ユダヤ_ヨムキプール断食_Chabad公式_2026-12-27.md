@@ -3,7 +3,7 @@
 > - 取得日: 2026-12-27
 > - 取得経路: 保存ツール（Web取得サービスフォールバック）
 > - エビデンス水準: 教団系公式（Chabad）解説ページ全文。正統派の立場
-> - 注意: 変換テキストであり原典そのものではない。Parallel経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
+> - 注意: 変換テキストであり原典そのものではない。Web取得サービス経由の場合は経由テキストである。逐語照合は未実施。画像は保存していない。
 
 ---
 title: "\nHow to Celebrate Yom Kippur - Chabad.org\n"
@@ -14,7 +14,7 @@ tags:
   - "parallel"
 published_at: "2016-10-06"
 extraction: "parallel_web_fetch"
-evidence_note: "Parallel web_fetch経由（原典ではない）"
+evidence_note: "Web取得サービス経由（原典ではない）"
 ---
 
 > Web取得サービス経由（原典ではない）。原典URL: https://www.chabad.org/library/article_cdo/aid/995354/jewish/How-to-Celebrate-Yom-Kippur.htm

@@ -102,7 +102,7 @@ evidence_flags: "既存evidence_type: primary_source_based；同一source URLの
 
 ---
 
-## 関連ノート (Vault内)
+## 関連ノート (サイト内)
 
 - [[src_wikipedia_tenrikyo_bunpa_ichiran]]
 - [[01_宗教・宗派研究/02_横断研究/01_人物/01_天理教系/八島英雄|八島英雄]]

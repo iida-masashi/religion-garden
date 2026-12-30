@@ -65,9 +65,9 @@ Hellenion単独を対象とする査読論文は、今回の調査範囲では�
 
 | 出典 | 水準 |
 |---|---|
-| [[src_Hellenion_公式About_convMD_2026-12-27|src_Hellenion_公式About_保存ツール_2026-12-27]] | 団体公式本文（保存済み）。主張として分離 |
-| [[src_Hellenion_公式Mission_convMD_2026-12-27|src_Hellenion_公式Mission_保存ツール_2026-12-27]] | 団体公式本文（保存済み）。主張として分離 |
-| [[src_Hellenion_公式入会_convMD_2026-12-27|src_Hellenion_公式入会_保存ツール_2026-12-27]] | 団体公式本文（保存済み）。主張として分離 |
+| [[src_Hellenion_公式About_2026-12-27|src_Hellenion_公式About_保存ツール_2026-12-27]] | 団体公式本文（保存済み）。主張として分離 |
+| [[src_Hellenion_公式Mission_2026-12-27|src_Hellenion_公式Mission_保存ツール_2026-12-27]] | 団体公式本文（保存済み）。主張として分離 |
+| [[src_Hellenion_公式入会_2026-12-27|src_Hellenion_公式入会_保存ツール_2026-12-27]] | 団体公式本文（保存済み）。主張として分離 |
 
 報道・検索抜粋水準の項目は原典そのものではなく、逐語照合は未実施である。
 

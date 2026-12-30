@@ -14,7 +14,7 @@ tags: [宗教, 教団, キリスト教]
 法人番号: "日本国内の法人格・法人番号は未確認"
 経典_機関紙: "聖書。公式の信仰宣言は存在が検索抜粋で確認できるが本文は未取得"
 事件_不祥事: false
-出典URL: "https://jilworldwide.org/ ; [[src_JIL_EBSCO研究記事_convMD_2026-12-30|src_JIL_EBSCO研究記事_保存ツール_2026-12-30]]、[[src_JIL_IIAS学術記事_convMD_2026-12-30|src_JIL_IIAS学術記事_保存ツール_2026-12-30]]、[[src_JIL_米国教会公式自己紹介_convMD_2026-12-30|src_JIL_米国教会公式自己紹介_保存ツール_2026-12-30]]、[[src_JIL_メイン教会紹介_convMD_2026-12-30|src_JIL_メイン教会紹介_保存ツール_2026-12-30]]"
+出典URL: "https://jilworldwide.org/ ; [[src_JIL_EBSCO研究記事_2026-12-30|src_JIL_EBSCO研究記事_保存ツール_2026-12-30]]、[[src_JIL_IIAS学術記事_2026-12-30|src_JIL_IIAS学術記事_保存ツール_2026-12-30]]、[[src_JIL_米国教会公式自己紹介_2026-12-30|src_JIL_米国教会公式自己紹介_保存ツール_2026-12-30]]、[[src_JIL_メイン教会紹介_2026-12-30|src_JIL_メイン教会紹介_保存ツール_2026-12-30]]"
 検証日: "2026-12-30"
 evidence_type: secondary_source_based
 confidence: 2
@@ -110,10 +110,10 @@ color: "#1565C0"
 
 | 資料 | 原典URL | 水準 |
 | :--- | :--- | :--- |
-| [[src_JIL_米国教会公式自己紹介_convMD_2026-12-30|src_JIL_米国教会公式自己紹介_保存ツール_2026-12-30]] | https://www.jilusa.com/about | 保存ツールで取得テキスト（原典そのものではなく抽出テキスト）。関係教会の自己紹介 |
-| [[src_JIL_メイン教会紹介_convMD_2026-12-30|src_JIL_メイン教会紹介_保存ツール_2026-12-30]] | https://jesusislordchurch.org/main | 保存ツールで取得テキスト。同ページは公表前の確認が必要と記すため、公式性は未確認 |
-| [[src_JIL_EBSCO研究記事_convMD_2026-12-30|src_JIL_EBSCO研究記事_保存ツール_2026-12-30]] | https://www.ebsco.com/research-starters/religion-and-philosophy/jesus-lord-church-worldwide-jilcw/ | 保存ツールで取得テキスト。二次資料 |
-| [[src_JIL_IIAS学術記事_convMD_2026-12-30|src_JIL_IIAS学術記事_保存ツール_2026-12-30]] | https://www.iias.Asia/sites/iias/files/nwl_article/2019-05/IIAS_NL75_17-2.pdf | 保存ツールで取得テキスト。学術記事（2016年）。後続の別記事も抽出に含まれる |
+| [[src_JIL_米国教会公式自己紹介_2026-12-30|src_JIL_米国教会公式自己紹介_保存ツール_2026-12-30]] | https://www.jilusa.com/about | 保存ツールで取得テキスト（原典そのものではなく抽出テキスト）。関係教会の自己紹介 |
+| [[src_JIL_メイン教会紹介_2026-12-30|src_JIL_メイン教会紹介_保存ツール_2026-12-30]] | https://jesusislordchurch.org/main | 保存ツールで取得テキスト。同ページは公表前の確認が必要と記すため、公式性は未確認 |
+| [[src_JIL_EBSCO研究記事_2026-12-30|src_JIL_EBSCO研究記事_保存ツール_2026-12-30]] | https://www.ebsco.com/research-starters/religion-and-philosophy/jesus-lord-church-worldwide-jilcw/ | 保存ツールで取得テキスト。二次資料 |
+| [[src_JIL_IIAS学術記事_2026-12-30|src_JIL_IIAS学術記事_保存ツール_2026-12-30]] | https://www.iias.Asia/sites/iias/files/nwl_article/2019-05/IIAS_NL75_17-2.pdf | 保存ツールで取得テキスト。学術記事（2016年）。後続の別記事も抽出に含まれる |
 | 公式サイト創始者紹介・信仰宣言・Prayer Garden記事 | https://jilworldwide.org/bro-eddie/ 、https://jilworldwide.org/church/declaration-of-faith/ 、https://jilworldwide.org/news/jil-worship-spearheads-worship-symposium-2021/ | 未取得。保存ツールへ403応答が返り、本文を保存できなかった。検索抜粋で確認できる範囲だけを本文に書いた |
 | フィリピン統計当局の宗教別人口公表 | https://psa.gov.ph/content/religious-affiliation-philippines-2020-census-population-and-housing | 未取得。保存ツールへ403応答が返った。国勢調査の数値は検索抜粋水準にとどまる |
 

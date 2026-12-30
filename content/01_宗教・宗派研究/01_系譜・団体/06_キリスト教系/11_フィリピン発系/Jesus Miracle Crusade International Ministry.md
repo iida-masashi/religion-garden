@@ -14,7 +14,7 @@ tags: [宗教, 教団, キリスト教]
 法人番号: "日本国内の法人格・法人番号は未確認"
 経典_機関紙: "聖書（公式FAQは聖書を最高の権威とする）"
 事件_不祥事: false
-出典URL: "https://jmcim.org/ ; [[src_JMCIM_公式FAQ_convMD_2026-12-30|src_JMCIM_公式FAQ_保存ツール_2026-12-30]]、[[src_JMCIM_公式声明後継_convMD_2026-12-30|src_JMCIM_公式声明後継_保存ツール_2026-12-30]]、[[src_JMCIM_公式創始者紹介_convMD_2026-12-30|src_JMCIM_公式創始者紹介_保存ツール_2026-12-30]]、[[src_JMCIM_公式沿革_convMD_2026-12-30|src_JMCIM_公式沿革_保存ツール_2026-12-30]]、[[src_JMCIM_公式集会予定_convMD_2026-12-30|src_JMCIM_公式集会予定_保存ツール_2026-12-30]]"
+出典URL: "https://jmcim.org/ ; [[src_JMCIM_公式FAQ_2026-12-30|src_JMCIM_公式FAQ_保存ツール_2026-12-30]]、[[src_JMCIM_公式声明後継_2026-12-30|src_JMCIM_公式声明後継_保存ツール_2026-12-30]]、[[src_JMCIM_公式創始者紹介_2026-12-30|src_JMCIM_公式創始者紹介_保存ツール_2026-12-30]]、[[src_JMCIM_公式沿革_2026-12-30|src_JMCIM_公式沿革_保存ツール_2026-12-30]]、[[src_JMCIM_公式集会予定_2026-12-30|src_JMCIM_公式集会予定_保存ツール_2026-12-30]]"
 検証日: "2026-12-30"
 evidence_type: primary_source_based
 confidence: 3
@@ -100,13 +100,13 @@ color: "#1565C0"
 
 | 資料 | 原典URL | 水準 |
 | :--- | :--- | :--- |
-| [[src_JMCIM_公式FAQ_convMD_2026-12-30|src_JMCIM_公式FAQ_保存ツール_2026-12-30]] | https://jmcim.org/frequently-asked-questions/ | 保存ツールで取得テキスト（原典そのものではなく抽出テキスト）。公式の教義・実践説明 |
-| [[src_JMCIM_公式声明後継_convMD_2026-12-30|src_JMCIM_公式声明後継_保存ツール_2026-12-30]] | https://jmcim.org/notice/ | 保存ツールで取得テキスト。創始者の死去と後継に関する公式声明 |
-| [[src_JMCIM_公式創始者紹介_convMD_2026-12-30|src_JMCIM_公式創始者紹介_保存ツール_2026-12-30]] | https://jmcim.org/a-pastor-from-gods-heart/ | 保存ツールで取得テキスト。公式の創始者紹介 |
-| [[src_JMCIM_公式沿革_convMD_2026-12-30|src_JMCIM_公式沿革_保存ツール_2026-12-30]] | https://jmcim.org/humble-beginnings/ | 保存ツールで取得テキスト。抽出は途中から始まっており、冒頭部は未取得である |
-| [[src_JMCIM_公式集会予定_convMD_2026-12-30|src_JMCIM_公式集会予定_保存ツール_2026-12-30]] | https://jmcim.org/upcoming-crusades/ | 保存ツールで取得テキスト。公式の集会予定 |
-| [[src_JMCIM_ChristianityToday人質事件2000_convMD_2026-12-30|src_JMCIM_ChristianityToday人質事件2000_保存ツール_2026-12-30]] | http://www.christianitytoday.com/ct/2000/december4/22.25.html | 保存ツールで取得テキスト。二次資料（2000年の報道） |
-| [[src_JMCIM_最高裁判決ソリアーノ名誉毀損_convMD_2026-12-30|src_JMCIM_最高裁判決ソリアーノ名誉毀損_保存ツール_2026-12-30]] | https://batas.org/library/g-r-no-225010/ | 保存ツールで取得テキスト。最高裁判決の転載（公的資料の二次掲載） |
+| [[src_JMCIM_公式FAQ_2026-12-30|src_JMCIM_公式FAQ_保存ツール_2026-12-30]] | https://jmcim.org/frequently-asked-questions/ | 保存ツールで取得テキスト（原典そのものではなく抽出テキスト）。公式の教義・実践説明 |
+| [[src_JMCIM_公式声明後継_2026-12-30|src_JMCIM_公式声明後継_保存ツール_2026-12-30]] | https://jmcim.org/notice/ | 保存ツールで取得テキスト。創始者の死去と後継に関する公式声明 |
+| [[src_JMCIM_公式創始者紹介_2026-12-30|src_JMCIM_公式創始者紹介_保存ツール_2026-12-30]] | https://jmcim.org/a-pastor-from-gods-heart/ | 保存ツールで取得テキスト。公式の創始者紹介 |
+| [[src_JMCIM_公式沿革_2026-12-30|src_JMCIM_公式沿革_保存ツール_2026-12-30]] | https://jmcim.org/humble-beginnings/ | 保存ツールで取得テキスト。抽出は途中から始まっており、冒頭部は未取得である |
+| [[src_JMCIM_公式集会予定_2026-12-30|src_JMCIM_公式集会予定_保存ツール_2026-12-30]] | https://jmcim.org/upcoming-crusades/ | 保存ツールで取得テキスト。公式の集会予定 |
+| [[src_JMCIM_ChristianityToday人質事件2000_2026-12-30|src_JMCIM_ChristianityToday人質事件2000_保存ツール_2026-12-30]] | http://www.christianitytoday.com/ct/2000/december4/22.25.html | 保存ツールで取得テキスト。二次資料（2000年の報道） |
+| [[src_JMCIM_最高裁判決ソリアーノ名誉毀損_2026-12-30|src_JMCIM_最高裁判決ソリアーノ名誉毀損_保存ツール_2026-12-30]] | https://batas.org/library/g-r-no-225010/ | 保存ツールで取得テキスト。最高裁判決の転載（公的資料の二次掲載） |
 | THE JESUS CHURCHへの改称を伝える公式発表 | 未確認 | 未取得。公式サイトの保存ページ（FAQ、公式声明、集会予定）はいずれもJMCIMの名称で書かれており、改称の公式発表は確認できなかった |
 
 取得日はいずれも2026-12-30、取得経路は保存ツールである。画像参照は保存対象外のため除去した。

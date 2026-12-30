@@ -35,7 +35,7 @@ evidence_flags: "既存evidence_type: primary_source_based"
 
 ---
 
-## 関連ノート (Vault内)
+## 関連ノート (サイト内)
 
 - PL教団
 - [[宗教・宗派研究ポータル]]

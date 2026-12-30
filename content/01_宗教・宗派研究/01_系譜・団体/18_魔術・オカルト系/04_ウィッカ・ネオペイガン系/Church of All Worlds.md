@@ -49,9 +49,9 @@ color: "#4A148C"
 
 ## 5. 出典
 
-根拠は[[src_ChurchOfAllWorlds_公式Beltaine2025_convMD_2026-12-27|src_ChurchOfAllWorlds_公式Beltaine2025_保存ツール_2026-12-27]]（公式ページ、保存済み）と公式サイト検索抜粋による。取得日は2026-12-27である。検索抜粋水準の項目は原典そのものではなく、逐語照合は未実施である。
+根拠は[[src_ChurchOfAllWorlds_公式Beltaine2025_2026-12-27|src_ChurchOfAllWorlds_公式Beltaine2025_保存ツール_2026-12-27]]（公式ページ、保存済み）と公式サイト検索抜粋による。取得日は2026-12-27である。検索抜粋水準の項目は原典そのものではなく、逐語照合は未実施である。
 
-根拠は[[src_ChurchOfAllWorlds_公式トップ_convMD_2026-12-27|src_ChurchOfAllWorlds_公式トップ_保存ツール_2026-12-27]]（公式トップ、保存済み）と[[src_ChurchOfAllWorlds_公式会員制度_convMD_2026-12-27|src_ChurchOfAllWorlds_公式会員制度_保存ツール_2026-12-27]]（公式会員ページ、保存済み）による。取得日は2026-12-27である。
+根拠は[[src_ChurchOfAllWorlds_公式トップ_2026-12-27|src_ChurchOfAllWorlds_公式トップ_保存ツール_2026-12-27]]（公式トップ、保存済み）と[[src_ChurchOfAllWorlds_公式会員制度_2026-12-27|src_ChurchOfAllWorlds_公式会員制度_保存ツール_2026-12-27]]（公式会員ページ、保存済み）による。取得日は2026-12-27である。
 
 ## 6. 関連ノート
 

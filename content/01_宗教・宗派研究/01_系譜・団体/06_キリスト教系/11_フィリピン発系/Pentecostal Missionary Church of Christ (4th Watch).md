@@ -14,7 +14,7 @@ tags: [宗教, 教団, キリスト教]
 法人番号: "日本の法人番号は未確認"
 経典_機関紙: "聖書を唯一の権威とする（公式教理声明）。機関誌・放送は二次資料がThe Word誌、Oras ng Katotohanan等を挙げる"
 事件_不祥事: false
-出典URL: "https://pmcc4thwatch.org/ ; [[src_PMCC_公式歴史_convMD_2026-12-30|src_PMCC_公式歴史_保存ツール_2026-12-30]]、[[src_PMCC_公式教理声明_convMD_2026-12-30|src_PMCC_公式教理声明_保存ツール_2026-12-30]]"
+出典URL: "https://pmcc4thwatch.org/ ; [[src_PMCC_公式歴史_2026-12-30|src_PMCC_公式歴史_保存ツール_2026-12-30]]、[[src_PMCC_公式教理声明_2026-12-30|src_PMCC_公式教理声明_保存ツール_2026-12-30]]"
 検証日: "2026-12-30"
 evidence_type: primary_source_based
 confidence: 3
@@ -102,11 +102,11 @@ color: "#1565C0"
 
 | 保存資料 | 原典URL | 水準 |
 |---|---|---|
-| [[src_PMCC_公式歴史_convMD_2026-12-30|src_PMCC_公式歴史_保存ツール_2026-12-30]] | https://pmcc4thwatch.org/church/church-history/ | 一次（公式）。保存ツールで取得テキスト（原典そのものではなく抽出テキスト）、取得日2026-12-30 |
-| [[src_PMCC_公式教理声明_convMD_2026-12-30|src_PMCC_公式教理声明_保存ツール_2026-12-30]] | https://pmcc4thwatch.org/church/about-us/ | 一次（公式教理声明）。保存ツールで取得テキスト、取得日2026-12-30 |
-| [[src_PMCC_公式イムスとマリキナ本部2026_convMD_2026-12-30|src_PMCC_公式イムスとマリキナ本部2026_保存ツール_2026-12-30]] | https://pmcc4thwatch.org/news/pmcc-4th-watch-apostle-arsenio-t-ferriol-2nd-death-anniversary/ | 一次（公式記事）。保存ツールで取得テキスト、取得日2026-12-30 |
-| [[src_PMCC_公式AATFスポーツ複合施設2026_convMD_2026-12-30|src_PMCC_公式AATFスポーツ複合施設2026_保存ツール_2026-12-30]] | https://pmcc4thwatch.org/news/adult-month-2026-opening-service/ | 一次（公式記事）。保存ツールで取得テキスト、取得日2026-12-30 |
-| [[src_PMCC_Wikipedia英語版_convMD_2026-12-30|src_PMCC_Wikipedia英語版_保存ツール_2026-12-30]] | https://en.wikipedia.org/wiki/Pentecostal_Missionary_Church_of_Christ_(4th_Watch) | 二次資料。保存ツールで取得テキスト、取得日2026-12-30。典拠要確認の注記がある主張はその旨を明記した |
+| [[src_PMCC_公式歴史_2026-12-30|src_PMCC_公式歴史_保存ツール_2026-12-30]] | https://pmcc4thwatch.org/church/church-history/ | 一次（公式）。保存ツールで取得テキスト（原典そのものではなく抽出テキスト）、取得日2026-12-30 |
+| [[src_PMCC_公式教理声明_2026-12-30|src_PMCC_公式教理声明_保存ツール_2026-12-30]] | https://pmcc4thwatch.org/church/about-us/ | 一次（公式教理声明）。保存ツールで取得テキスト、取得日2026-12-30 |
+| [[src_PMCC_公式イムスとマリキナ本部2026_2026-12-30|src_PMCC_公式イムスとマリキナ本部2026_保存ツール_2026-12-30]] | https://pmcc4thwatch.org/news/pmcc-4th-watch-apostle-arsenio-t-ferriol-2nd-death-anniversary/ | 一次（公式記事）。保存ツールで取得テキスト、取得日2026-12-30 |
+| [[src_PMCC_公式AATFスポーツ複合施設2026_2026-12-30|src_PMCC_公式AATFスポーツ複合施設2026_保存ツール_2026-12-30]] | https://pmcc4thwatch.org/news/adult-month-2026-opening-service/ | 一次（公式記事）。保存ツールで取得テキスト、取得日2026-12-30 |
+| [[src_PMCC_Wikipedia英語版_2026-12-30|src_PMCC_Wikipedia英語版_保存ツール_2026-12-30]] | https://en.wikipedia.org/wiki/Pentecostal_Missionary_Church_of_Christ_(4th_Watch) | 二次資料。保存ツールで取得テキスト、取得日2026-12-30。典拠要確認の注記がある主張はその旨を明記した |
 | フィリピン証券取引委員会の登録原簿 | 未取得 | 登録日は公式・二次資料の記載による。原簿そのものは未取得 |
 
 ## 8. 参考文献

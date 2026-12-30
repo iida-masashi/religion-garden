@@ -51,7 +51,7 @@ Foundation Centre系は2025年の季節祭報告を複数公表し、FOI Central
 
 根拠とエビデンス水準（公式本文／公式検索抜粋／二次資料）は[[資料/01_系譜・団体/18_魔術・オカルト系/src_海外魔術団体B_ウィッカ・ネオペイガン_2026-12-26|src_海外魔術団体B_ウィッカ・ネオペイガン_2026-12-26]]に記録した。取得日は2026-12-26、取得経路はbrowser.searchおよびbrowser.openで、検索抜粋は原典そのものではない。逐語照合は未実施である。
 
-根拠は[[src_FellowshipOfIsis_公式Manifesto_convMD_2026-12-27|src_FellowshipOfIsis_公式Manifesto_保存ツール_2026-12-27]]、[[src_FellowshipOfIsis_公式CenterGuidelines_convMD_2026-12-27|src_FellowshipOfIsis_公式CenterGuidelines_保存ツール_2026-12-27]]、[[src_FOICentral_公式Manifesto入会_convMD_2026-12-27|src_FOICentral_公式Manifesto入会_保存ツール_2026-12-27]]（いずれも公式本文、保存済み）による。取得日は2026-12-27である。
+根拠は[[src_FellowshipOfIsis_公式Manifesto_2026-12-27|src_FellowshipOfIsis_公式Manifesto_保存ツール_2026-12-27]]、[[src_FellowshipOfIsis_公式CenterGuidelines_2026-12-27|src_FellowshipOfIsis_公式CenterGuidelines_保存ツール_2026-12-27]]、[[src_FOICentral_公式Manifesto入会_2026-12-27|src_FOICentral_公式Manifesto入会_保存ツール_2026-12-27]]（いずれも公式本文、保存済み）による。取得日は2026-12-27である。
 
 ## 6. 関連ノート
 
