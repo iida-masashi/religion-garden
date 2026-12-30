@@ -34,7 +34,7 @@ jobs:
           nohup sh -c 'npm ci > "$RUNNER_TEMP/npm-ci.log" 2>&1; echo $? > "$RUNNER_TEMP/npm-ci.status"' >/dev/null 2>&1 &
       - name: Restore parse cache
         id: parse-cache
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .quartz-parse-cache
           key: quartz-parse-cache-${{ hashFiles('quartz.config.ts', 'package-lock.json', 'quartz/**/*.ts') }}-${{ github.sha }}
@@ -52,7 +52,7 @@ jobs:
         run: node ./quartz/bootstrap-cli.mjs build --concurrency=1 --parse-cache .quartz-parse-cache
       - name: Save parse cache
         if: success() && steps.parse-cache.outputs.cache-hit != 'true'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: .quartz-parse-cache
           key: quartz-parse-cache-${{ hashFiles('quartz.config.ts', 'package-lock.json', 'quartz/**/*.ts') }}-${{ github.sha }}
