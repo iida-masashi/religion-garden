@@ -56,7 +56,7 @@ color: "#1565C0"
 |---|---|---|
 | 1918年 | アロミンがクヤポでSambahang Rizalを設立したとされる | 教科書要約（Foronda 2001を引く） |
 | 年代未確認 | 最盛期にヌエバ・エシハとパンガシナンで約7,000人の信徒がいたとされる | 教科書要約（Foronda 2001を引く） |
-| その後 | 後継者と組織の存続は未確認。2023年の学生作成の比較表は「現存しない」と記すが、根拠は示されていないため確定しない | 学生表（根拠未提示） |
+| その後 | 後継者と組織の存続は未確認。2023年の学生作成の比較表は「現存しない」と記すが、根拠は示されていないため確定しない。2026年12月31日の再探索でも、現在の活動を裏づける公式資料・報道は確認できなかった | 学生表（根拠未提示）・探索記録 |
 
 古い記録を現在の事実として書かない。現在の活動は未確認である。
 
@@ -92,12 +92,13 @@ color: "#1565C0"
 | [[src_Adarnista_学生ノート教科書要約_2026-12-31|src_Adarnista_学生ノート教科書要約_保存ツール_2026-12-31]] | https://docs.google.com/document/d/1iWOI17ki15U7eVq5hc_GgA3yqMYxumMkAdWCDFk3FPI/mobilebasic | 保存ツールで取得テキスト（学生ノート、教科書記述の要約。二次資料） |
 | [[src_リサリスタ_Inquirer報道2022_2026-12-31|src_リサリスタ_Inquirer報道2022_保存ツール_2026-12-31]] | https://newsinfo.inquirer.net/1710519/rizal-and-the-enduring-faith-of-his-followers-believers-2 | 保存ツールで取得テキスト（新聞報道。団体名の列挙のみ） |
 | [[src_リサリスタ_学生表RizalCults2023_2026-12-31|src_リサリスタ_学生表RizalCults2023_保存ツール_2026-12-31]] | https://www.slideshare.net/slideshow/grizal-rizal-cultspdf/261473088 | 保存ツールで取得テキスト（学生作成の比較表、二次資料。補助的に使用） |
-| Foronda 1961の原典 | 未取得 | 原典の所在を確定できなかったため未取得。教科書要約経由の水準にとどまる |
+| [[src_リサリスタ_Foronda1961_eLib書誌記録_2026-12-31]] | https://www.elib.gov.ph/details.php?uid=aba4118e14189ba2c49d806899a174fc&tab=3 | 保存ツールで取得テキスト（図書館書誌記録。デジタル複製なしと表示） |
+| Foronda 1961の原典 | 未取得 | 所在は図書館所蔵記録で確認できたが、デジタル複製はなく、転載サイトはボット判定のため保存できなかった。有料取得は行っていない |
 | 団体の公式資料 | 未取得 | 公式サイトの所在を確定できなかったため未取得 |
 
 ## 8. 参考文献
 
-- Marcelino A. Foronda Jr., *Cults Honoring Rizal*, Manila, 1961年。教科書要約が引く研究で、原典は未取得。題名の「カルト」は当時の研究者の呼称である。
+- Marcelino A. Foronda Jr., *Cults Honoring Rizal*, Manila, 1961年（vii、98頁）。図書館書誌記録で所在を確認したが、原典本文は未取得。題名の「カルト」は当時の研究者の呼称であり、批判側の評価として両論併記する。
 - Nilo Ocampo, *Kristong Pilipino: Pananampalataya kay Jose Rizal*。報道が引く著書で、原典は未取得。
 
 ## 9. 関連ノート
@@ -105,6 +106,7 @@ color: "#1565C0"
 - [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/11_フィリピン発系/リサリスタ|リサリスタ]]（総覧と比較表）
 - [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/11_フィリピン発系/Adarnista|Adarnista]]
 - [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/11_フィリピン発系/Bathalismo|Bathalismo]]
+- [[01_宗教・宗派研究/01_系譜・団体/06_キリスト教系/11_フィリピン発系/Samahan ng Tatlong Persona Solo Dios|Samahan ng Tatlong Persona Solo Dios]]
 
 ## 10. 留保・未確認事項
 
