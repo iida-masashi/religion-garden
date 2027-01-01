@@ -131,3 +131,10 @@ description: "宗教・宗派を対象とする学術的構造分析ノート群
 | バハイ教 | 九芒星。広く使われる紋章だが教義上の公式象徴ではない | 作者情報なし | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bahai_star.svg) | Public domain（単純幾何学図形） |
 | ネーション・オブ・イスラム | 旗。第三者再描画で、意匠の変種がある | Oren neu dag | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nation_of_Islam_flag.svg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.en) |
 
+
+---
+
+## 📩 連絡先
+
+> [!important] ご連絡・ご指摘はこちらへ
+> 本サイトの内容に関するご連絡、誤りのご指摘、情報提供は、**[kurt@neetbsd.org](mailto:kurt@neetbsd.org)** までお寄せください。
